@@ -1,0 +1,6 @@
+{
+  "name": "CryptoCare",
+  "description": "Archivio sanitario personale e familiare cifrato localmente, offline-first e conforme a GDPR e normativa italiana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

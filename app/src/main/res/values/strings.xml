@@ -1,0 +1,1437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CryptoCare</string>
+
+    <!-- Common Actions & Labels -->
+    <string name="common_save">Salva</string>
+    <string name="common_cancel">Annulla</string>
+    <string name="common_close">Chiudi</string>
+    <string name="common_add">Aggiungi</string>
+    <string name="common_ok">Ok</string>
+    <string name="common_understood">Ho capito</string>
+    <string name="common_back">Indietro</string>
+    <string name="common_continue">Continua</string>
+    <string name="common_edit">Modifica</string>
+    <string name="common_unlock">Sblocca</string>
+    <string name="common_yes">Sì</string>
+    <string name="common_no">No</string>
+    <string name="common_active">Attivo</string>
+    <string name="common_inactive">Non attiva</string>
+    <string name="common_active_f">Attiva</string>
+    <string name="common_not_available">N/D</string>
+    <string name="common_not_specified">Non indicato</string>
+    <string name="common_not_specified_f">Non indicata</string>
+    <string name="common_not_entered">Non inserito</string>
+    <string name="common_not_entered_f">Non inserita</string>
+    <string name="common_not_registered">Non registrato</string>
+    <string name="common_none">Nessuno</string>
+    <string name="common_none_f">Nessuna</string>
+    <string name="common_all">Tutti</string>
+    <string name="common_all_f">Tutte</string>
+    <string name="common_unlimited">Illimitata</string>
+    <string name="common_unknown">Non noto</string>
+    <string name="common_remove_item">Rimuovi %1$s</string>
+    <string name="common_plus">+</string>
+    <string name="common_hour_sep">ore</string>
+    <string name="common_select_date">Seleziona data</string>
+    <string name="common_select_date_btn">Seleziona</string>
+    <string name="common_clear_date">Pulisci data</string>
+    <string name="common_open_calendar_for">Apri calendario per %1$s</string>
+    <string name="common_unlimited_expiry">Scadenza Illimitata</string>
+    <string name="common_confirm_date">Conferma Data</string>
+    <string name="common_select_time">Seleziona Orario</string>
+    <string name="common_confirm_time">Conferma Ora</string>
+    <string name="common_show_suggestions_for">Mostra suggerimenti per %1$s</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_record">Cartella</string>
+    <string name="tab_calendar">Calendario</string>
+    <string name="tab_assistant">Assistente</string>
+    <string name="tab_privacy">Config &amp; GDPR</string>
+
+    <!-- Domain Enums -->
+    <string name="legal_basis_titolare_label">Titolare (Io)</string>
+    <string name="legal_basis_titolare_note">Gestione diretta dei propri dati sanitari ex Art. 9, par. 2, lett. a) GDPR.</string>
+    <string name="legal_basis_minor_label">Figlio/a minore</string>
+    <string name="legal_basis_minor_note">Inserimento effettuato nell\'esercizio della responsabilità genitoriale (Art. 8 GDPR &amp; Art. 2-quinquies Codice Privacy).</string>
+    <string name="legal_basis_delegated_label">Familiare / Coniuge consenziente</string>
+    <string name="legal_basis_delegated_note">Gestione su delega e consenso esplicito dell\'interessato adulto (Art. 9 GDPR).</string>
+    <string name="legal_basis_guardian_label">Tutore / Amministratore di sostegno</string>
+    <string name="legal_basis_guardian_note">Gestione in qualità di tutore o amministratore di sostegno legalmente nominato.</string>
+
+    <string name="severity_critical">Critica / Anafilassi</string>
+    <string name="severity_moderate">Moderata</string>
+    <string name="severity_mild">Lieve / Intolleranza</string>
+
+    <string name="appt_cat_cup_ssn">Prenotazione CUP / SSN</string>
+    <string name="appt_cat_private">Visita Specialistica Privata</string>
+    <string name="appt_cat_diagnostic">Esame Diagnostico / Prelievo / Vaccino</string>
+
+    <string name="recurrence_none">Nessuna ricorrenza</string>
+    <string name="recurrence_single">Singola</string>
+    <string name="recurrence_weekly">Ogni settimana</string>
+    <string name="recurrence_monthly">Ogni mese</string>
+    <string name="recurrence_every_3_months">Ogni 3 mesi</string>
+    <string name="recurrence_every_6_months">Ogni 6 mesi</string>
+    <string name="recurrence_yearly">Ogni anno</string>
+
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+
+    <!-- Family Switcher -->
+    <string name="family_open_glossary">Apri Glossario Medico e sigle SSN</string>
+    <string name="family_open_emergency">Apri Modalità Emergenza</string>
+    <string name="family_lock_vault">Blocca Vault</string>
+    <string name="family_add_member_chip">Familiare</string>
+    <string name="family_protected_profile_title">Profilo Protetto: %1$s</string>
+    <string name="family_protected_profile_prompt">Inserisci il PIN personale impostato per questo familiare adulto.</string>
+    <string name="family_profile_pin_label">PIN Profilo</string>
+    <string name="family_pin_wrong">PIN errato</string>
+    <string name="family_new_record_title">Nuova Cartella Familiare</string>
+    <string name="family_full_name_label">Nome e Cognome</string>
+    <string name="family_relation_label">Grado di parentela</string>
+    <string name="family_birth_year_range_label">Anno di nascita (1900-2026)</string>
+    <string name="family_birth_year_validator_label">Anno di nascita</string>
+    <string name="family_legal_basis_title">Base Giuridica (GDPR Art. 8/9):</string>
+    <string name="family_protect_adult_pin">Proteggi questo profilo adulto con PIN separato</string>
+    <string name="family_optional_pin_label">PIN opzionale (4-6 cifre)</string>
+    <string name="family_create_record_btn">Crea Cartella</string>
+    <string name="family_default_relation_spouse">Coniuge / Partner</string>
+    <string name="family_default_relation_child">Figlio/a</string>
+    <string name="family_default_relation_holder">Titolare</string>
+
+    <!-- Onboarding Wizard -->
+    <string name="onboarding_logo_cd">Logo CryptoCare</string>
+    <string name="onboarding_title">CryptoCare — Configurazione Iniziale</string>
+    <string name="onboarding_step_subtitle">Step %1$d di 4 • Privacy by Design (100%% Locale)</string>
+    <string name="onboarding_restore_card_title">Cambio smartphone o ripristino backup?</string>
+    <string name="onboarding_restore_card_desc">Puoi importare subito un file .enc esportato da CryptoCare usando la password del backup oppure la tua Recovery Key offline.</string>
+    <string name="onboarding_restore_enc_btn">Ripristina Backup Cifrato (.enc)</string>
+    <string name="onboarding_restore_empty_error">File di backup vuoto o non leggibile.</string>
+    <string name="onboarding_create_vault_cd">Crea Vault</string>
+    <string name="onboarding_create_vault_btn">Crea Vault Cifrato</string>
+    <string name="onboarding_restore_dialog_title">Ripristina Vault da Backup (.enc)</string>
+    <string name="onboarding_restore_dialog_desc">Scegli come decifrare il file .enc e imposta un nuovo PIN locale a 6 cifre su questo dispositivo.</string>
+    <string name="onboarding_chip_password">Password</string>
+    <string name="onboarding_chip_recovery_key">Recovery Key</string>
+    <string name="onboarding_label_recovery_key">Recovery Key (XXXX-XXXX-...)</string>
+    <string name="onboarding_label_backup_password">Password backup</string>
+    <string name="onboarding_label_new_local_pin">Nuovo PIN locale (6 cifre)</string>
+    <string name="onboarding_decrypt_restore_btn">Decifra e Ripristina</string>
+    <string name="onboarding_decrypt_fallback_error">Impossibile decifrare il backup.</string>
+    <string name="onboarding_backup_error_title">Errore Backup</string>
+    <string name="onboarding_disclaimer_title">Disclaimer Clinico e Regolatorio</string>
+    <string name="onboarding_disclaimer_mdr_ref">Regolamento (UE) 2017/745 (MDR)</string>
+    <string name="onboarding_disclaimer_body">CryptoCare è un progetto didattico open source (Licenza MIT) concepito come archivio personale passivo cifrato sul dispositivo. NON è un dispositivo medico ai sensi del Regolamento (UE) 2017/745 (MDR), non effettua diagnosi, triage né valutazioni cliniche.</string>
+    <string name="onboarding_disclaimer_alert_title">Non sostituisce FSE 2.0 né il 112 / 118</string>
+    <string name="onboarding_disclaimer_alert_body">CryptoCare non sostituisce il Fascicolo Sanitario Elettronico (FSE 2.0) né i servizi di emergenza sanitaria (112/118). In caso di emergenza medica chiama immediatamente il 112. L\'utente è l\'unico responsabile della correttezza e dell\'aggiornamento dei dati inseriti.</string>
+    <string name="onboarding_disclaimer_license_title">Licenza Open Source (MIT) &amp; Progetto Didattico</string>
+    <string name="onboarding_disclaimer_license_body">Software open source distribuito sotto Licenza MIT («così com\'è», senza garanzie) esclusivamente a scopo didattico e dimostrativo. L\'autore si esonera espressamente da qualsiasi responsabilità derivante da uso scorretto, improprio o diverso dalle finalità illustrative dell\'app, nonché da decisioni sanitarie o perdite di dati.</string>
+    <string name="onboarding_privacy_notice_title">Informativa Privacy (Artt. 13-14 GDPR &amp; Codice Privacy)</string>
+    <string name="onboarding_privacy_bullet_1">• Dati sanitari e biometrici (Art. 9 GDPR &amp; Art. 2-septies D.Lgs. 196/2003 novellato D.Lgs. 101/2018): salvataggio 100% locale cifrato con chiave derivata dal tuo PIN. Divieto assoluto di diffusione (Art. 2-septies, c. 8); nessun invio a server esterni o cloud di terze parti.</string>
+    <string name="onboarding_privacy_bullet_2">• Base giuridica Nucleo Familiare (Art. 8 GDPR): per i dati di figli minori dichiari di esercitare la responsabilità genitoriale; per coniuge, genitori anziani o altri adulti dichiari di agire su delega/consenso esplicito dell\'interessato o in qualità di tutore/amministratore di sostegno.</string>
+    <string name="onboarding_consents_header">Consensi Granulari (Art. 7 GDPR)</string>
+    <string name="onboarding_consent_disclaimer_title">[Obbligatorio] Disclaimer clinico, Licenza MIT e Condizioni d\'Uso</string>
+    <string name="onboarding_consent_disclaimer_sub">Confermo che CryptoCare è un progetto didattico open source (Licenza MIT), che non sostituisce FSE 2.0 o 112/118 e che l\'autore è esonerato da qualsiasi responsabilità per uso scorretto.</string>
+    <string name="onboarding_consent_art9_title">[Obbligatorio] Trattamento locale cifrato dati sanitari (Art. 9.2.a GDPR)</string>
+    <string name="onboarding_consent_art9_sub">Acconsento alla conservazione cifrata sul dispositivo delle categorie particolari di dati personali.</string>
+    <string name="onboarding_consent_emergency_title">[Facoltativo] Modalità Emergenza anonimizzata dalla Lock Screen</string>
+    <string name="onboarding_consent_emergency_sub">Consente ai soccorritori di leggere gruppo sanguigno, allergie critiche, dispositivi (alert RMN) e ICE senza PIN, nascondendo dati identificativi.</string>
+    <string name="onboarding_consent_llm_title">[Facoltativo] Assistente IA Locale 100% Offline (AI Act UE 2024/1689)</string>
+    <string name="onboarding_consent_llm_sub">Abilita la sintesi e consultazione interamente offline dei dati clinici. Modelli locali scaricabili nelle Configurazioni, zero server o indirizzi esterni (Art. 50 &amp; Art. 14 AI Act).</string>
+    <string name="onboarding_security_title">Sicurezza Locale &amp; Cifratura (Art. 32 GDPR)</string>
+    <string name="onboarding_security_desc">Dal tuo PIN a 6 cifre viene derivata una chiave tramite PBKDF2-HMAC-SHA256 (120.000 iterazioni) per cifrare la Master Key AES-256-GCM.</string>
+    <string name="onboarding_pin_label">PIN locale a 6 cifre</string>
+    <string name="onboarding_pin_confirm_label">Conferma PIN (6 cifre)</string>
+    <string name="onboarding_pin_mismatch">I due PIN non coincidono</string>
+    <string name="onboarding_biometric_title">Sblocco Biometrico Locale</string>
+    <string name="onboarding_biometric_sub">Impronta / Face ID dispositivo (con fallback)</string>
+    <string name="onboarding_autolock_title">Timer Auto-Lock inattività</string>
+    <string name="onboarding_autolock_bg">Background</string>
+    <string name="onboarding_autolock_1m">1 min</string>
+    <string name="onboarding_autolock_2m">2 min</string>
+    <string name="onboarding_autolock_5m">5 min</string>
+    <string name="onboarding_recovery_card_title">Recovery Key Offline (Recupero Vault)</string>
+    <string name="onboarding_recovery_card_desc">Conserva questa chiave in un luogo sicuro (carta o password manager). Permette di decifrare il vault e reimpostare il PIN offline se lo dimentichi.</string>
+    <string name="onboarding_copy_recovery_cd">Copia Recovery Key</string>
+    <string name="onboarding_copied">Copiata!</string>
+    <string name="onboarding_copy_key">Copia Chiave</string>
+    <string name="onboarding_recovery_saved_confirm">Confermo di aver salvato la Recovery Key offline.</string>
+    <string name="onboarding_sample_family_title">Test Rapido Consigliato</string>
+    <string name="onboarding_sample_family_desc">Popola subito CryptoCare con un nucleo familiare italiano completo (Titolare Mario + Figlia minore Sofia + Papà Antonio) con prenotazioni CUP/NRE, esenzioni, allergie e terapie di esempio.</string>
+    <string name="onboarding_sample_family_btn">Carica Nucleo Familiare di Esempio</string>
+    <string name="onboarding_default_demo_holder_name">Mario Rossi</string>
+    <string name="onboarding_create_holder_title">Oppure crea il tuo Profilo Titolare</string>
+    <string name="onboarding_holder_name_label">Nome e Cognome Titolare</string>
+    <string name="onboarding_birth_year_hint">Anno di nascita (es. 1985)</string>
+    <string name="onboarding_other_members_count">Altri membri del nucleo (%1$d)</string>
+    <string name="onboarding_remove_member_cd">Rimuovi familiare</string>
+    <string name="onboarding_add_member_title">Aggiungi Familiare</string>
+    <string name="onboarding_member_full_name">Nome completo</string>
+    <string name="onboarding_member_relation_hint">Grado parentela (es. Figlio, Coniuge, Genitore)</string>
+    <string name="onboarding_member_birth_year_label">Anno di nascita (1900–2026)</string>
+    <string name="onboarding_legal_basis_prompt">Base giuridica (Art. 8/9 GDPR):</string>
+
+    <!-- Lock Screen & Biometrics -->
+    <string name="lock_emergency_cd">Emergenza</string>
+    <string name="lock_emergency_btn">MODALITÀ EMERGENZA (1 TOCCO)</string>
+    <string name="lock_vault_cd">Vault cifrato</string>
+    <string name="lock_title">CryptoCare Protetto</string>
+    <string name="lock_subtitle">Inserisci il PIN a 6 cifre per decifrare l\'archivio</string>
+    <string name="lock_biometric_cd">Sblocco biometrico</string>
+    <string name="lock_biometric_invalidated">Biometria di sistema modificata: sblocca con il PIN per riassociare la chiave.</string>
+    <string name="lock_biometric_unavailable">Sblocco biometrico hardware non disponibile o non configurato. Usa il PIN.</string>
+    <string name="lock_pin_backspace_cd">Cancella cifra</string>
+    <string name="lock_forgot_pin_btn">PIN dimenticato? Usa Recovery Key offline</string>
+    <string name="lock_recovery_dialog_title">Recupero Vault con Recovery Key</string>
+    <string name="lock_recovery_dialog_desc">Inserisci la tua Recovery Key offline e scegli un nuovo PIN a 6 cifre.</string>
+    <string name="lock_recovery_new_pin_label">Nuovo PIN (6 cifre)</string>
+    <string name="lock_recovery_confirm_btn">Sblocca e Reimposta</string>
+    <string name="biometric_prompt_title">Sblocco Biometrico CryptoCare</string>
+    <string name="biometric_prompt_subtitle">Verifica la tua identità per sbloccare la chiave nel Keystore hardware</string>
+    <string name="biometric_prompt_negative">Usa PIN</string>
+    <string name="biometric_fallback_pin_msg">Inserisci il PIN a 6 cifre.</string>
+    <string name="biometric_cipher_null_msg">Oggetto crittografico biometrico non restituito dal sistema. Usa il PIN.</string>
+    <string name="biometric_cancelled_msg">Autenticazione annullata</string>
+    <string name="biometric_strong_unavailable_msg">Biometria hardware forte non disponibile o non configurata. Usa il PIN a 6 cifre.</string>
+
+    <!-- Emergency 112 View (also localized into values-en) -->
+    <string name="emergency_back_cd">Chiudi emergenza</string>
+    <string name="emergency_header_title">SCHEDA EMERGENZA 112</string>
+    <string name="emergency_lang_switch_btn">IT → EN</string>
+    <string name="emergency_anonymization_notice">Vista Anonimizzata (Art. 5.1.c GDPR): Nome, Codice Fiscale, Tessera Sanitaria, Indirizzo e Referti sono rigorosamente nascosti.</string>
+    <string name="emergency_no_data">Nessuna scheda di emergenza configurata.</string>
+    <string name="emergency_blood_group_label">GRUPPO SANGUIGNO</string>
+    <string name="emergency_birth_year_label">ANNO DI NASCITA</string>
+    <string name="emergency_implanted_devices_title">DISPOSITIVI IMPIANTATI (ALERT RMN)</string>
+    <string name="emergency_critical_allergies_title">ALLERGIE CRITICHE</string>
+    <string name="emergency_none_reported">Nessuna segnalata</string>
+    <string name="emergency_life_conditions_title">PATOLOGIE SALVAVITA / RISCHIO</string>
+    <string name="emergency_critical_meds_title">TERAPIE CRITICHE ATTIVE</string>
+    <string name="emergency_no_critical_meds">Nessuna terapia critica</string>
+    <string name="emergency_ice_contacts_title">CONTATTI ICE CHIAMABILI (ANONIMIZZATI)</string>
+    <string name="emergency_no_ice_contacts">Nessun contatto ICE salvato</string>
+    <string name="emergency_ice_contact_fallback">Contatto ICE %1$d</string>
+    <string name="emergency_call_112_btn">CHIAMA EMERGENZE 112</string>
+    <string name="emergency_tab_minor">Emergenza Minore a carico</string>
+    <string name="emergency_tab_holder">Emergenza Titolare</string>
+
+    <!-- Health Record Dashboard -->
+    <string name="filter_all">Tutte</string>
+    <string name="filter_admin">Amministrativi</string>
+    <string name="filter_clinical">Quadro Clinico</string>
+    <string name="filter_therapies">Terapie</string>
+    <string name="filter_vaccines">Vaccini</string>
+    <string name="filter_documents">Referti</string>
+    <string name="filter_vitals">Parametri Vitali</string>
+    <string name="filter_donation_ice">Donazione &amp; ICE</string>
+    <string name="dashboard_search_placeholder">Cerca farmaci, referti, allergie, esenzioni...</string>
+    <string name="dashboard_clear_search_cd">Pulisci ricerca</string>
+    <string name="dashboard_open_wizard_cd">Apri Wizard Compilazione</string>
+    <string name="dashboard_wizard_chip">Wizard</string>
+    <string name="dashboard_wizard_banner_title">Compilazione Guidata (%1$d/%2$d)</string>
+    <string name="dashboard_wizard_banner_skip">Salta / Nascondi</string>
+    <string name="dashboard_wizard_banner_complete">Tutte le 6 aree principali di %1$s contengono dati. Puoi comunque riaprire il wizard guidato per aggiungere o aggiornare voci.</string>
+    <string name="dashboard_wizard_banner_incomplete">Compila passo dopo passo SSN, allergie, farmaci, parametri e contatti ICE di %1$s. Ogni passo è facoltativo e skippabile.</string>
+    <string name="dashboard_wizard_btn_start">Avvia Wizard Compilazione</string>
+    <string name="dashboard_wizard_btn_update">Aggiorna con Wizard Guidato</string>
+    <string name="dashboard_wizard_btn_resume">Riprendi Wizard (%1$d/%2$d)</string>
+    <string name="dashboard_glossary_banner">Dubbi su sigle mediche o SSN (TEAM, NRE, SpO2, DAT)? Tocca (?) accanto ai termini o apri il Glossario.</string>
+
+    <string name="section_admin_title">1. Dati Amministrativi &amp; Assistenziali</string>
+    <string name="admin_cf_label">Codice Fiscale</string>
+    <string name="admin_team_label">Tessera Sanitaria (TEAM)</string>
+    <string name="admin_team_value">%1$s (Scad: %2$s)</string>
+    <string name="admin_asl_label">ASL di appartenenza</string>
+    <string name="admin_mmg_label">Medico (MMG/PLS)</string>
+    <string name="admin_hours_value">Orari: %1$s</string>
+    <string name="admin_exemptions_title">Codici Esenzione Ticket</string>
+    <string name="admin_add_exemption_btn">+ Esenzione</string>
+    <string name="admin_no_exemptions">Nessuna esenzione registrata.</string>
+    <string name="admin_exemption_row">• [%1$s] %2$s (Scad: %3$s)</string>
+    <string name="admin_delete_exemption_cd">Elimina esenzione</string>
+    <string name="banner_exemption_removed">Esenzione rimossa</string>
+
+    <string name="section_clinical_title">2. Quadro Clinico &amp; Anamnesi</string>
+    <string name="clinical_action_anamnesis">Anamnesi</string>
+    <string name="clinical_blood_group_label">Gruppo Sanguigno / Rh</string>
+    <string name="clinical_chronic_label">Patologie Croniche</string>
+    <string name="clinical_past_surgeries_label">Pregresse / Interventi</string>
+    <string name="clinical_family_history_label">Anamnesi Familiare</string>
+    <string name="clinical_allergies_title">Allergie &amp; Intolleranze</string>
+    <string name="clinical_add_allergy_btn">+ Allergia</string>
+    <string name="clinical_no_allergies">Nessuna allergia registrata.</string>
+    <string name="clinical_delete_allergy_cd">Rimuovi allergia</string>
+    <string name="banner_allergy_removed">Allergia rimossa</string>
+    <string name="clinical_devices_title">Dispositivi Impiantati &amp; Protesi</string>
+    <string name="clinical_add_device_btn">+ Dispositivo</string>
+    <string name="clinical_device_mri_tag"> [ALERT RMN]</string>
+    <string name="clinical_delete_device_cd">Rimuovi dispositivo</string>
+    <string name="banner_device_removed">Dispositivo rimosso</string>
+
+    <string name="section_therapies_title">3. Terapie Farmacologiche &amp; Integratori</string>
+    <string name="therapies_add_btn">+ Farmaco</string>
+    <string name="therapies_empty">Nessuna terapia registrata.</string>
+    <string name="therapies_lifesaving_tag"> [SALVAVITA]</string>
+    <string name="therapies_notes_prefix">Note: %1$s</string>
+    <string name="therapies_delete_cd">Elimina terapia</string>
+    <string name="banner_therapy_removed">Terapia rimossa</string>
+
+    <string name="section_vaccines_title">4. Libretto Vaccinale</string>
+    <string name="vaccines_add_btn">+ Vaccino</string>
+    <string name="vaccines_empty">Nessuna vaccinazione registrata.</string>
+    <string name="vaccines_mandatory_tag">(Obbligatorio)</string>
+    <string name="vaccines_optional_tag">(Facoltativo)</string>
+    <string name="vaccines_administered">Somministrato: %1$s</string>
+    <string name="vaccines_booster_suffix"> • Richiamo: %1$s</string>
+    <string name="vaccines_delete_cd">Elimina vaccino</string>
+    <string name="banner_vaccine_removed">Vaccinazione rimossa</string>
+
+    <string name="section_documents_title">5. Archivio Referti &amp; Documenti</string>
+    <string name="documents_add_btn">+ Referto</string>
+    <string name="documents_empty">Nessun referto trovato.</string>
+
+    <string name="section_vitals_title">6. Diario Parametri Vitali &amp; Sintomi</string>
+    <string name="vitals_add_btn">+ Misurazione</string>
+    <string name="vitals_legend_label">Legenda valori:</string>
+    <string name="vitals_legend_pa_fc">PA/FC</string>
+    <string name="vitals_legend_glucose">Glicemia</string>
+    <string name="vitals_legend_spo2_bmi">SpO2/BMI</string>
+    <string name="vitals_empty">Nessun parametro vitale registrato. Aggiungi pressione, glicemia, peso o SpO2.</string>
+    <string name="vitals_bmi_fmt"> • BMI %1$.1f</string>
+    <string name="vitals_row_fmt">• [%1$s] PA: %2$s/%3$s | FC: %4$s | Glic: %5$s | SpO2: %6$s%%%7$s%8$s</string>
+    <string name="vitals_chart_title">Andamento Pressione Arteriosa (mmHg)</string>
+
+    <string name="section_donation_ice_title">7. Volontà, Donazione &amp; Contatti ICE</string>
+    <string name="donation_edit_btn">Modifica DAT</string>
+    <string name="donation_organs_label">Donazione Organi/Tessuti</string>
+    <string name="donation_card_ref_label">Rif. Tessera</string>
+    <string name="donation_dat_notes_label">Note DAT</string>
+    <string name="ice_section_title">Contatti ICE (Emergenza)</string>
+    <string name="ice_add_btn">+ ICE</string>
+    <string name="ice_delete_cd">Rimuovi ICE</string>
+    <string name="banner_ice_removed">Contatto ICE rimosso</string>
+
+    <!-- Health Record Banners & Dialogs -->
+    <string name="banner_admin_saved">Dati amministrativi salvati.</string>
+    <string name="banner_exemption_added">Esenzione aggiunta.</string>
+    <string name="banner_allergy_added">Allergia aggiunta.</string>
+    <string name="banner_device_added">Dispositivo aggiunto.</string>
+    <string name="banner_therapy_added">Terapia aggiunta.</string>
+    <string name="banner_vaccine_added">Vaccinazione aggiunta.</string>
+    <string name="banner_document_archived">Referto archiviato.</string>
+    <string name="banner_vital_saved">Parametro vitale registrato.</string>
+    <string name="banner_ice_saved">Contatto ICE salvato.</string>
+    <string name="banner_clinical_updated">Quadro clinico aggiornato.</string>
+    <string name="banner_donation_saved">Volontà e DAT salvate.</string>
+
+    <string name="dialog_add_ice_title">Aggiungi Contatto ICE</string>
+    <string name="dialog_ice_role_anonymized">Ruolo (anonimizzato in emergenza)</string>
+    <string name="dialog_ice_phone_hint">Numero di telefono (es. +39 000 0000000)</string>
+    <string name="dialog_edit_clinical_title">Modifica Quadro Clinico</string>
+    <string name="dialog_chronic_list_label">Patologie croniche:</string>
+    <string name="dialog_add_chronic_label">Aggiungi patologia</string>
+    <string name="dialog_family_history_input">Anamnesi familiare (separate da virgola)</string>
+    <string name="dialog_edit_donation_title">Donazione Organi &amp; DAT</string>
+    <string name="dialog_donation_declaration_label">Dichiarazione volontà</string>
+    <string name="dialog_donation_card_ref_input">Riferimento Tessera AIDO / CIE</string>
+    <string name="dialog_dat_notes_input">Note DAT (Disposizioni Anticipate)</string>
+
+    <string name="dialog_admin_title">Dati Amministrativi &amp; MMG/PLS</string>
+    <string name="dialog_cf_input">Codice Fiscale (16 caratteri)</string>
+    <string name="dialog_team_input">Numero Tessera Sanitaria (TEAM)</string>
+    <string name="dialog_team_exp_input">Scadenza TEAM</string>
+    <string name="dialog_asl_input">ASL / Distretto</string>
+    <string name="dialog_mmg_input">Medico (MMG) / Pediatra (PLS)</string>
+    <string name="dialog_mmg_phone_input">Telefono Ambulatorio</string>
+    <string name="dialog_mmg_hours_input">Orari Ambulatorio</string>
+
+    <string name="dialog_exemption_title">Aggiungi Esenzione Ticket</string>
+    <string name="dialog_exemption_code_input">Codice (es. E01, 026, 048)</string>
+    <string name="dialog_exemption_desc_input">Descrizione patologia / reddito</string>
+    <string name="dialog_exemption_exp_input">Scadenza esenzione</string>
+
+    <string name="dialog_allergy_title">Nuova Allergia / Intolleranza</string>
+    <string name="dialog_allergy_allergen_input">Allergene (seleziona o scrivi)</string>
+    <string name="dialog_allergy_cat_input">Categoria allergene</string>
+    <string name="dialog_allergy_severity_label">Gravità clinica:</string>
+    <string name="dialog_allergy_reaction_input">Reazione clinica osservata</string>
+
+    <string name="dialog_device_title">Dispositivo Impiantato / Protesi</string>
+    <string name="dialog_device_name_input">Nome dispositivo (seleziona o scrivi)</string>
+    <string name="dialog_device_lot_input">Modello / Lotto</string>
+    <string name="dialog_device_mri_checkbox">Segnala ALLERTA RMN in Modalità Emergenza</string>
+
+    <string name="dialog_medication_title">Nuova Terapia / Integratore</string>
+    <string name="dialog_medication_drug_input">Nome farmaco</string>
+    <string name="dialog_medication_ingredient_input">Principio attivo</string>
+    <string name="dialog_medication_dosage_input">Dosaggio (es. 1 compressa)</string>
+    <string name="dialog_medication_schedule_input">Posologia / Orari</string>
+    <string name="dialog_medication_notes_input">Note o effetti avversi</string>
+    <string name="dialog_medication_critical_checkbox">Farmaco salvavita / critico (es. anticoagulante, insulina)</string>
+
+    <string name="dialog_vaccine_title">Nuova Vaccinazione</string>
+    <string name="dialog_vaccine_name_input">Nome vaccino</string>
+    <string name="dialog_vaccine_date_input">Data somministrazione</string>
+    <string name="dialog_vaccine_booster_input">Scadenza richiamo (opzionale)</string>
+    <string name="dialog_vaccine_mandatory_checkbox">Vaccinazione obbligatoria (PNPV)</string>
+
+    <string name="dialog_document_title">Archivia Referto / Documento</string>
+    <string name="dialog_document_title_input">Titolo referto</string>
+    <string name="dialog_document_specialty_input">Specialità medica</string>
+    <string name="dialog_document_type_input">Tipologia documento</string>
+    <string name="dialog_document_date_input">Data referto</string>
+    <string name="dialog_document_facility_input">Struttura / Medico</string>
+    <string name="dialog_document_summary_input">Testo / Esito referto (ricercabile)</string>
+    <string name="dialog_document_archive_btn">Archivia</string>
+    <string name="dialog_document_default_specialty">Cardiologia</string>
+
+    <string name="dialog_vital_title">Registra Parametri Vitali</string>
+    <string name="dialog_vital_sys_input">PA Sist. (50-260)</string>
+    <string name="dialog_vital_dia_input">PA Diast. (30-160)</string>
+    <string name="dialog_vital_hr_input">FC bpm (25-240)</string>
+    <string name="dialog_vital_glucose_input">Glicemia (20-600)</string>
+    <string name="dialog_vital_weight_input">Peso kg</string>
+    <string name="dialog_vital_height_input">Altezza cm</string>
+    <string name="dialog_vital_spo2_input">SpO2 %% (50-100)</string>
+    <string name="dialog_vital_temp_input">Temp °C (33-43)</string>
+    <string name="dialog_vital_notes_input">Sintomi / Episodi acuti</string>
+    <string name="validator_label_sys">PA Sistolica</string>
+    <string name="validator_label_dia">PA Diastolica</string>
+    <string name="validator_label_sys_short">PA Sist.</string>
+    <string name="validator_label_dia_short">PA Diast.</string>
+    <string name="validator_label_hr">FC</string>
+    <string name="validator_label_glucose">Glicemia</string>
+    <string name="validator_label_weight">Peso</string>
+    <string name="validator_label_height">Altezza</string>
+    <string name="validator_label_spo2">SpO2</string>
+    <string name="validator_label_temp">Temp.</string>
+    <string name="validator_label_pa">PA</string>
+
+    <!-- Health Record Compilation Wizard -->
+    <string name="wizard_step_admin">Dati SSN &amp; Medico</string>
+    <string name="wizard_step_clinical">Gruppo &amp; Patologie</string>
+    <string name="wizard_step_allergies">Allergie &amp; Dispositivi</string>
+    <string name="wizard_step_therapies">Terapie Attive</string>
+    <string name="wizard_step_vitals">Parametri &amp; Vaccini</string>
+    <string name="wizard_step_ice">Emergenza ICE &amp; Esenzioni</string>
+    <string name="wizard_header_title">Compilazione Guidata • %1$s</string>
+    <string name="wizard_header_step">Passo %1$d di %2$d — %3$s</string>
+    <string name="wizard_skip_all_btn">Salta tutto</string>
+    <string name="wizard_prev_step_cd">Passo precedente</string>
+    <string name="wizard_skip_step_btn">Salta passo</string>
+    <string name="wizard_save_continue_btn">Salva e continua</string>
+    <string name="wizard_save_finish_btn">Salva e fine</string>
+    <string name="wizard_saved_banner">Compilazione guidata salvata per %1$s.</string>
+    <string name="wizard_step0_hint">Inserisci i tuoi riferimenti SSN e il medico curante. Puoi saltare questo passo e compilarlo in seguito.</string>
+    <string name="wizard_team_20_label">Numero Tessera TEAM (20 cifre)</string>
+    <string name="wizard_chronic_add_label">Aggiungi patologia cronica</string>
+    <string name="wizard_family_history_hint">Anamnesi familiare (es. Diabete, Cardiopatia)</string>
+    <string name="wizard_allergies_registered">Allergie registrate (%1$d):</string>
+    <string name="wizard_new_allergy_label">Nuova allergia / intolleranza</string>
+    <string name="wizard_category_label">Categoria</string>
+    <string name="wizard_reaction_label">Reazione osservata</string>
+    <string name="wizard_add_allergy_to_list">+ Aggiungi Allergia alla lista</string>
+    <string name="wizard_devices_registered">Dispositivi impiantati (%1$d):</string>
+    <string name="wizard_new_device_label">Nuovo dispositivo / protesi</string>
+    <string name="wizard_mri_alert_emergency">Allerta RMN in emergenza</string>
+    <string name="wizard_therapies_registered">Terapie attive registrate (%1$d):</string>
+    <string name="wizard_drug_name_hint">Nome farmaco (seleziona o scrivi)</string>
+    <string name="wizard_dosage_label">Dosaggio</string>
+    <string name="wizard_critical_drug">Farmaco salvavita / critico</string>
+    <string name="wizard_add_another_drug">+ Aggiungi altro farmaco</string>
+    <string name="wizard_first_vitals_label">Prima rilevazione parametri vitali (opzionale):</string>
+    <string name="wizard_sys_short">PA Sist.</string>
+    <string name="wizard_dia_short">PA Diast.</string>
+    <string name="wizard_hr_short">FC bpm</string>
+    <string name="wizard_glucose_short">Glicemia</string>
+    <string name="wizard_spo2_short">SpO2 %%</string>
+    <string name="wizard_weight_short">Peso kg</string>
+    <string name="wizard_temp_short">Temp °C</string>
+    <string name="wizard_vaccine_optional">Vaccinazione (opzionale):</string>
+    <string name="wizard_ice_section_label">Contatto di Emergenza (ICE):</string>
+    <string name="wizard_ice_role_label">Ruolo contatto ICE</string>
+    <string name="wizard_ice_phone_label">Telefono ICE</string>
+    <string name="wizard_organ_donation_label">Donazione Organi / Tessuti</string>
+    <string name="wizard_dat_notes_optional">Note DAT (opzionale)</string>
+    <string name="wizard_exemption_optional">Esenzione Ticket (opzionale):</string>
+    <string name="wizard_exemption_code_hint">Codice esenzione (es. E01, 026)</string>
+    <string name="wizard_exemption_desc_label">Descrizione esenzione</string>
+
+    <!-- Appointments Calendar & Export/Share -->
+    <string name="calendar_fab_new">Nuova Visita / CUP</string>
+    <string name="calendar_family_unified">Vista Unificata Famiglia</string>
+    <string name="calendar_only_profile">Solo %1$s</string>
+    <string name="calendar_import_ics_btn">Importa .ics</string>
+    <string name="calendar_export_btn">Esporta</string>
+    <string name="calendar_all_count">Tutti (%1$d)</string>
+    <string name="calendar_empty_title">Nessun appuntamento in agenda.</string>
+    <string name="calendar_empty_sub">Aggiungi una prenotazione CUP/SSN, visita privata o esame.</string>
+    <string name="calendar_import_ics_success">Importati %1$d appuntamenti dal calendario (.ics).</string>
+    <string name="calendar_import_ics_empty">Nessun evento .ics valido trovato nel file selezionato.</string>
+    <string name="calendar_notif_perm_granted">Permesso notifiche concesso. Puoi ricevere i promemoria locali.</string>
+    <string name="calendar_notif_perm_denied">Permesso notifiche negato: puoi comunque esportare gli eventi nel calendario (.ics).</string>
+    <string name="calendar_notif_reminder_title">Promemoria: %1$s</string>
+    <string name="calendar_notif_body_dt">%1$s (%2$s)</string>
+    <string name="calendar_notif_body_cup"> • CUP: %1$s</string>
+    <string name="calendar_notif_body_prep"> • Prep: %1$s</string>
+    <string name="calendar_notif_sent">Notifica promemoria locale inviata!</string>
+    <string name="calendar_notif_check_perm">Controlla i permessi notifiche.</string>
+    <string name="calendar_date_time_line">Data e ora: %1$s • %2$s</string>
+    <string name="calendar_cup_nre_line">CUP: %1$s  |  NRE: %2$s</string>
+    <string name="calendar_facility_line">Struttura: %1$s (%2$s)</string>
+    <string name="calendar_ticket_line">Ticket/Esenzione: %1$s</string>
+    <string name="calendar_specialist_line">Specialista: %1$s — %2$s</string>
+    <string name="calendar_clinic_line">Studio: %1$s • Tel: %2$s</string>
+    <string name="calendar_cost_line">Costo stimato: %1$s</string>
+    <string name="calendar_prep_checklist_title">Checklist Preparazione Esame:</string>
+    <string name="calendar_export_ics_btn">Calendario (.ics)</string>
+    <string name="calendar_notify_btn">Notifica</string>
+    <string name="calendar_delete_cd">Elimina appuntamento</string>
+    <string name="dialog_appt_title">Nuovo Appuntamento Sanitario</string>
+    <string name="dialog_appt_visit_title">Titolo visita / esame</string>
+    <string name="dialog_appt_datetime_label">Data e ora appuntamento</string>
+    <string name="dialog_appt_category_label">Tipologia prenotazione:</string>
+    <string name="dialog_appt_cup_code">Codice Prenotazione CUP</string>
+    <string name="dialog_appt_nre_code">Numero Ricetta Elettronica (NRE)</string>
+    <string name="dialog_appt_facility">Ospedale / Distretto ASL</string>
+    <string name="dialog_appt_department">Reparto / Ambulatorio</string>
+    <string name="dialog_appt_ticket">Importo Ticket / Esenzione</string>
+    <string name="dialog_appt_specialist">Nome Specialista</string>
+    <string name="dialog_appt_specialty">Specializzazione</string>
+    <string name="dialog_appt_address">Studio Medico / Indirizzo</string>
+    <string name="dialog_appt_sec_phone">Telefono Segreteria</string>
+    <string name="dialog_appt_cost">Costo stimato (€)</string>
+    <string name="dialog_appt_recurrence">Ricorrenza:</string>
+    <string name="dialog_appt_prep_label">Preparazione esame (separa con punto e virgola)</string>
+    <string name="dialog_appt_default_prep">Portare impegnativa NRE e referti precedenti</string>
+    <string name="dialog_appt_reminders_label">Promemoria multipli (.ics &amp; notifiche):</string>
+    <string name="dialog_appt_rem_7d">7 gg</string>
+    <string name="dialog_appt_rem_24h">24 h</string>
+    <string name="dialog_appt_rem_2h">2 h</string>
+
+    <string name="share_add_to_calendar">Aggiungi al Calendario</string>
+    <string name="share_export_ics">Esporta evento calendario (.ics)</string>
+    <string name="notif_channel_name">Promemoria Visite ed Esami</string>
+    <string name="notif_channel_desc">Notifiche locali cifrate per appuntamenti CUP, specialisti e vaccinazioni</string>
+
+    <!-- Local LLM Assistant Screen & Service -->
+    <string name="assistant_disabled_title">Assistente IA Locale Disattivato</string>
+    <string name="assistant_disabled_desc">Non hai abilitato il consenso facoltativo per l\'Assistente Sanitario Locale 100% Offline (Art. 7 GDPR &amp; Reg. UE 2024/1689). I tuoi dati restano comunque cifrati nella Cartella.</string>
+    <string name="assistant_enable_btn">Attiva Assistente Offline</string>
+    <string name="assistant_quick_prompt_1">Prepara il riepilogo clinico per la prossima visita</string>
+    <string name="assistant_quick_prompt_2">Aggiungi allergia Penicillina grave</string>
+    <string name="assistant_quick_prompt_3">Aggiungi pressione 125/80</string>
+    <string name="assistant_quick_prompt_4">Aggiungi farmaco Eutirox</string>
+    <string name="assistant_quick_prompt_5">Quali appuntamenti CUP o specialistici ho in programma?</string>
+    <string name="assistant_quick_prompt_6">Verifica allergie, esenzioni ticket e terapie attive</string>
+    <string name="assistant_ai_act_badge_cd">Conformità AI Act Offline</string>
+    <string name="assistant_offline_header">100%% Offline • %1$s</string>
+    <string name="assistant_ai_act_header_sub">AI Act Art. 50: supporto passivo, nessuna diagnosi</string>
+    <string name="assistant_filter_sections_cd">Filtra sezioni della cartella (%1$d)</string>
+    <string name="assistant_ai_act_info_cd">Informativa conformità AI Act</string>
+    <string name="assistant_manage_models_cd">Gestisci o scarica modelli locali</string>
+    <string name="assistant_included_sections">Sezioni incluse (%1$d/%2$d) per %3$s:</string>
+    <string name="assistant_welcome_title">Assistente Offline — %1$s</string>
+    <string name="assistant_welcome_desc">Consulta i dati sul dispositivo o chiedi di aggiungere informazioni (es. \"Aggiungi allergia...\", \"Aggiungi pressione 125/80\"). Ogni inserimento richiede tua conferma prima del salvataggio cifrato.</string>
+    <string name="assistant_saved_chip">Salvato nella cartella di %1$s</string>
+    <string name="assistant_open_form_btn">Apri modulo: %1$s</string>
+    <string name="assistant_confirm_save_btn">Conferma e Salva</string>
+    <string name="assistant_edit_btn">Modifica</string>
+    <string name="assistant_thinking">Elaborazione locale offline in corso...</string>
+    <string name="assistant_input_placeholder">Chiedi o aggiungi dati per %1$s...</string>
+    <string name="assistant_send_cd">Invia domanda offline</string>
+    <string name="assistant_ai_act_dialog_title">Conformità %1$s</string>
+    <string name="assistant_ice_dialog_title">Contatto Emergenza (ICE)</string>
+    <string name="assistant_ice_relation_input">Nome / Relazione</string>
+    <string name="assistant_ice_phone_input">Numero di telefono</string>
+    <string name="assistant_chronic_dialog_title">Aggiungi Patologia Cronica</string>
+    <string name="assistant_chronic_input_label">Patologia cronica</string>
+    <string name="assistant_banner_allergy_added">Allergia \'%1$s\' aggiunta.</string>
+    <string name="assistant_banner_med_saved">Terapia \'%1$s\' salvata.</string>
+    <string name="assistant_banner_vital_saved">Parametri vitali salvati.</string>
+    <string name="assistant_banner_exemption_added">Esenzione %1$s aggiunta.</string>
+    <string name="assistant_banner_vaccine_saved">Vaccinazione \'%1$s\' salvata.</string>
+    <string name="assistant_banner_device_added">Dispositivo \'%1$s\' aggiunto.</string>
+    <string name="assistant_banner_chronic_saved">Patologia \'%1$s\' salvata.</string>
+
+    <string name="assistant_sec_anamnesis">Quadro Clinico &amp; Allergie</string>
+    <string name="assistant_sec_therapies">Terapie Farmacologiche</string>
+    <string name="assistant_sec_admin">Esenzioni &amp; MMG/PLS</string>
+    <string name="assistant_sec_documents">Referti &amp; Documenti</string>
+    <string name="assistant_sec_vitals">Parametri Vitali</string>
+    <string name="assistant_sec_appointments">Appuntamenti CUP / Specialistici</string>
+
+    <string name="assistant_form_allergy">Nuova Allergia / Intolleranza</string>
+    <string name="assistant_form_medication">Nuova Terapia / Farmaco</string>
+    <string name="assistant_form_vital">Nuovi Parametri Vitali</string>
+    <string name="assistant_form_exemption">Nuova Esenzione Ticket</string>
+    <string name="assistant_form_vaccination">Nuova Vaccinazione</string>
+    <string name="assistant_form_device">Nuovo Dispositivo Impiantato</string>
+    <string name="assistant_form_appointment">Nuovo Appuntamento Sanitario</string>
+    <string name="assistant_form_ice">Nuovo Contatto Emergenza ICE</string>
+    <string name="assistant_form_clinical">Patologia Cronica</string>
+
+    <string name="ai_act_regulation_ref">Regolamento (UE) 2024/1689 (EU AI Act)</string>
+    <string name="ai_act_risk_classification">Sistema a rischio limitato / supporto organizzativo passivo. NON è un dispositivo medico (MDR UE 2017/745) né un sistema ad alto rischio di diagnosi/triage (Allegato III AI Act).</string>
+    <string name="ai_act_transparency_art50">Trasparenza (Art. 50 AI Act): stai interagendo con un assistente automatizzato 100% offline. Ogni risposta indica esplicitamente il modello locale attivo e le sezioni della cartella da cui provengono i dati.</string>
+    <string name="ai_act_human_oversight_art14">Sorveglianza Umana (Art. 14 AI Act): i riepiloghi e le proposte di inserimento servono esclusivamente a supportare l\'utente; nessuna modifica viene salvata senza tua esplicita conferma umana.</string>
+    <string name="ai_act_air_gapped">Elaborazione 100% Offline (Air-Gapped): nessuna porta di rete aperta, nessun indirizzo URL/server e 0 byte di dati sanitari inviati all\'esterno durante le interrogazioni.</string>
+
+    <!-- Local LLM Service Responses -->
+    <string name="llm_engine_offline_label">100%% Offline • %1$s</string>
+    <string name="llm_engine_fallback_label">100%% Offline • %1$s (fallback)</string>
+    <string name="llm_notice_art14">Art. 14 AI Act (Sorveglianza Umana): controlla i campi rilevati e premi \'Conferma e Salva\' o \'Modifica / Completa\'.</string>
+    <string name="llm_source_assisted_input">Inserimento Assistito Locale</string>
+    <string name="llm_notice_art50">Art. 50 AI Act: Output generato offline sui tuoi dati locali — non costituisce parere medico.</string>
+    <string name="llm_action_header">INSERIMENTO ASSISTITO OFFLINE — %1$s</string>
+    <string name="llm_action_source_line">[Fonte: Inserimento Assistito Locale]</string>
+    <string name="llm_action_allergy_intro">Ho preparato la nuova allergia da aggiungere alla cartella:</string>
+    <string name="llm_action_allergy_allergen">• Allergene: %1$s</string>
+    <string name="llm_action_allergy_cat">• Categoria: %1$s</string>
+    <string name="llm_action_allergy_sev">• Gravità: %1$s</string>
+    <string name="llm_action_allergy_react">• Reazione: %1$s</string>
+    <string name="llm_action_med_intro">Ho preparato la nuova terapia farmacologica:</string>
+    <string name="llm_action_med_drug">• Farmaco: %1$s</string>
+    <string name="llm_action_med_ing">• Principio attivo: %1$s</string>
+    <string name="llm_action_med_dosage">• Dosaggio: %1$s</string>
+    <string name="llm_action_med_sched">• Posologia: %1$s</string>
+    <string name="llm_action_med_crit">• Classificazione: Farmaco salvavita / critico</string>
+    <string name="llm_action_vital_intro">Ho rilevato questi parametri vitali:</string>
+    <string name="llm_action_vital_bp">• Pressione Arteriosa: %1$s/%2$s mmHg</string>
+    <string name="llm_action_vital_hr">• Frequenza Cardiaca: %1$d bpm</string>
+    <string name="llm_action_vital_glucose">• Glicemia: %1$d mg/dL</string>
+    <string name="llm_action_vital_spo2">• Saturazione SpO2: %1$d %%</string>
+    <string name="llm_action_vital_temp">• Temperatura: %1$s °C</string>
+    <string name="llm_action_vital_weight">• Peso: %1$s kg</string>
+    <string name="llm_action_exemption_intro">Ho preparato il codice di esenzione ticket:</string>
+    <string name="llm_action_exemption_code">• Codice: %1$s</string>
+    <string name="llm_action_exemption_desc">• Descrizione: %1$s</string>
+    <string name="llm_action_exemption_exp">• Scadenza: %1$s</string>
+    <string name="llm_action_vac_intro">Ho preparato la nuova vaccinazione:</string>
+    <string name="llm_action_vac_name">• Vaccino: %1$s</string>
+    <string name="llm_action_vac_date">• Data somministrazione: %1$s</string>
+    <string name="llm_action_vac_mandatory">• Obbligatorio PNPV: %1$s</string>
+    <string name="llm_action_dev_intro">Ho preparato il dispositivo impiantato:</string>
+    <string name="llm_action_dev_name">• Dispositivo: %1$s</string>
+    <string name="llm_action_dev_mri">• Allerta RMN: %1$s</string>
+    <string name="llm_action_appt_intro">Ho preparato il nuovo appuntamento sanitario:</string>
+    <string name="llm_action_appt_title">• Prestazione: %1$s</string>
+    <string name="llm_action_appt_type">• Tipologia: %1$s</string>
+    <string name="llm_action_appt_dt">• Data e ora: %1$s</string>
+    <string name="llm_action_ice_intro">Ho preparato il nuovo contatto ICE:</string>
+    <string name="llm_action_ice_rel">• Relazione: %1$s</string>
+    <string name="llm_action_ice_phone">• Telefono: %1$s</string>
+    <string name="llm_action_chronic_intro">Ho preparato la patologia cronica:</string>
+    <string name="llm_action_chronic_name">• Patologia: %1$s</string>
+    <string name="llm_action_open_form_hint">Per inserire \'%1$s\' con tutti i controlli di validazione e i selettori guidati (date/menu a tendina), apri il modulo guidato qui sotto oppure scrivi i dettagli direttamente in chat (es. \"Aggiungi allergia Penicillina grave\" o \"Aggiungi pressione 125/80\").</string>
+    <string name="llm_action_footer">— Elaborato localmente (%1$s) • Conferma sotto per salvare nella cartella cifrata.</string>
+    <string name="llm_ctx_profile">Profilo: %1$s (%2$s, anno nascita %3$d)</string>
+    <string name="llm_ctx_mmg">- MMG/PLS: %1$s %2$s</string>
+    <string name="llm_ctx_exemption_item">%1$s (%2$s, scad: %3$s)</string>
+    <string name="llm_ctx_exemptions">- Esenzioni ticket: %1$s</string>
+    <string name="llm_ctx_blood">- Gruppo sanguigno: %1$s</string>
+    <string name="llm_ctx_allergies">- Allergie: %1$s</string>
+    <string name="llm_ctx_allergies_none">Nessuna registrata</string>
+    <string name="llm_ctx_chronic">- Patologie croniche: %1$s</string>
+    <string name="llm_ctx_devices">- Dispositivi impiantati: %1$s</string>
+    <string name="llm_ctx_therapies">- Terapie attive: %1$s</string>
+    <string name="llm_ctx_docs">- Ultimi referti: %1$s</string>
+    <string name="llm_ctx_vitals">- Ultimi parametri (%1$s): PA %2$s/%3$s mmHg, FC %4$s bpm, Glicemia %5$s mg/dL, SpO2 %6$s%%</string>
+    <string name="llm_ctx_appts">- Prossimi appuntamenti: %1$s</string>
+    <string name="llm_summary_title">RIEPILOGO CLINICO PER LA PROSSIMA VISITA — %1$s (%2$d)</string>
+    <string name="llm_source_fmt">[Fonte: %1$s]</string>
+    <string name="llm_summary_blood">• Gruppo Sanguigno: %1$s</string>
+    <string name="llm_summary_allergies">• Allergie critiche/note: %1$s</string>
+    <string name="llm_summary_chronic">• Patologie croniche: %1$s</string>
+    <string name="llm_summary_mri_alerts">• AVVISO RMN / DISPOSITIVI: %1$s</string>
+    <string name="llm_summary_active_meds">• Terapie attive (%1$d):</string>
+    <string name="llm_summary_no_active_meds">  - Nessuna terapia attiva</string>
+    <string name="llm_summary_latest_vitals">• Ultimi parametri (%1$s): PA %2$s/%3$s mmHg | FC %4$s bpm | Glicemia %5$s mg/dL</string>
+    <string name="llm_summary_recent_docs">• Referti recenti da portare:</string>
+    <string name="llm_appts_title">AGENDA APPUNTAMENTI CUP &amp; SPECIALISTICI — %1$s</string>
+    <string name="llm_appts_excluded">La sezione \'Appuntamenti\' è attualmente esclusa dal contesto selezionato. Attivala sopra per consultarla.</string>
+    <string name="llm_appts_none">Nessun appuntamento futuro registrato per questo profilo.</string>
+    <string name="llm_appts_type">  Tipo: %1$s</string>
+    <string name="llm_appts_codes">  CUP: %1$s | NRE: %2$s | Ticket: %3$s</string>
+    <string name="llm_appts_facility">  Sede: %1$s (%2$s)</string>
+    <string name="llm_appts_specialist">  Specialista: %1$s - %2$s</string>
+    <string name="llm_appts_prep">  Preparazione: %1$s</string>
+    <string name="llm_check_title">VERIFICA ALLERGIE, ESENZIONI E TERAPIE — %1$s</string>
+    <string name="llm_check_no_allergies">• Nessuna allergia registrata.</string>
+    <string name="llm_check_no_exemptions">• Nessun codice di esenzione registrato.</string>
+    <string name="llm_check_exemption_item">• Cod. %1$s: %2$s (Scadenza: %3$s)</string>
+    <string name="llm_check_no_meds">• Nessuna terapia attiva.</string>
+    <string name="llm_check_med_crit"> [SALVAVITA/CRITICA]</string>
+    <string name="llm_vitals_title">ANDAMENTO PARAMETRI VITALI — %1$s</string>
+    <string name="llm_vitals_excluded">La sezione \'Parametri Vitali\' è esclusa dal contesto selezionato.</string>
+    <string name="llm_vitals_none">Nessun parametro vitale registrato per questo profilo.</string>
+    <string name="llm_vitals_latest">• Ultima rilevazione (%1$s): PA %2$s/%3$s mmHg | FC %4$s bpm | Glicemia %5$s mg/dL | SpO2 %6$s%%</string>
+    <string name="llm_vitals_avg_bp">• Media pressione (%1$d misurazioni): %2$d/%3$d mmHg</string>
+    <string name="llm_vitals_avg_glu">• Media glicemia (%1$d misurazioni): %2$d mg/dL</string>
+    <string name="llm_docs_title">RICERCA REFERTI &amp; VACCINI — %1$s</string>
+    <string name="llm_docs_excluded">La sezione \'Referti &amp; Documenti\' è esclusa dal contesto selezionato.</string>
+    <string name="llm_docs_none">Nessun referto salvato.</string>
+    <string name="llm_docs_vacs_header">Vaccinazioni registrate:</string>
+    <string name="llm_docs_vac_booster"> — Richiamo: %1$s</string>
+    <string name="llm_default_title">SCHEDA SINTETICA LOCALE — %1$s (%2$s)</string>
+    <string name="llm_default_source">[Fonte: Sezioni selezionate: %1$s]</string>
+    <string name="llm_default_tip">Suggerimento: puoi chiedere riepiloghi o inserire dati scrivendo es. \'Aggiungi allergia Penicillina grave\', \'Aggiungi pressione 125/80\' o \'Aggiungi farmaco Eutirox\'.</string>
+    <string name="llm_analyze_footer">— Elaborato localmente (%1$s) • Nota AI Act: verifica sempre i dati originali con il medico.</string>
+    <string name="llm_ice_default_rel">Familiare ICE</string>
+    <string name="llm_exemption_default_desc">Esenzione codice %1$s</string>
+    <string name="llm_default_dosage">1 compressa</string>
+
+    <!-- Local Models & System Requirements -->
+    <string name="model_builtin_name">Motore Clinico Offline Integrato</string>
+    <string name="model_builtin_quant">Deterministico • Zero Download</string>
+    <string name="model_builtin_license">Integrato in CryptoCare</string>
+    <string name="model_builtin_desc">Motore di sintesi e ricerca strutturata 100% offline già incluso nell\'app. Estrae dati dalla cartella cifrata senza alcuna connessione di rete.</string>
+    <string name="model_llama_desc">Modello compatto a pesi aperti ottimizzato per smartphone con almeno 3-4 GB di RAM e CPU 64-bit.</string>
+    <string name="model_qwen_desc">Modello multilingue italiano/inglese ad alta fedeltà per riepiloghi strutturati di referti e terapie in locale.</string>
+    <string name="model_gemma_desc">Modello avanzato 2B quantizzato a 4 bit per dispositivi con almeno 5-6 GB di RAM e ampio spazio libero.</string>
+    <string name="model_custom_quant">File locale importato</string>
+    <string name="model_custom_license">Importato dall\'utente</string>
+    <string name="model_custom_desc">Modello offline importato manualmente dalla memoria del dispositivo (%1$s).</string>
+    <string name="model_custom_label">%1$s (Locale)</string>
+    <string name="model_err_requirements">Requisiti di sistema non soddisfatti — %1$s</string>
+    <string name="model_err_incompatible">dispositivo non compatibile</string>
+    <string name="model_err_no_url">Modello privo di URL di scaricamento.</string>
+    <string name="model_err_invalid_name">Nome file non valido.</string>
+    <string name="model_err_http">Download non riuscito (HTTP %1$d). Verifica la connessione o importa un file locale .gguf/.task.</string>
+    <string name="model_err_empty_body">Risposta vuota dal repository pesi.</string>
+    <string name="model_err_offline">Dispositivo offline o download interrotto (%1$s). Puoi continuare col Motore Offline Integrato o importare un file locale.</string>
+    <string name="model_err_unsupported_ext">Formato non supportato: scegli un file di pesi offline (.gguf, .task, .bin o .tflite).</string>
+    <string name="model_err_cannot_open">Impossibile aprire il file selezionato.</string>
+    <string name="model_err_empty_file">Il file selezionato è vuoto.</string>
+
+    <string name="sysreq_unknown_abi">sconosciuta</string>
+    <string name="sysreq_ready_title">Pronto in locale</string>
+    <string name="sysreq_ready_detail">Non richiede download né requisiti aggiuntivi.</string>
+    <string name="sysreq_storage_title">Spazio di archiviazione</string>
+    <string name="sysreq_storage_detail">Disponibili %1$s • Richiesti min. %2$s (peso ~%3$d MB + margine)</string>
+    <string name="sysreq_ram_title">Memoria RAM</string>
+    <string name="sysreq_ram_detail">Totale %1$s (liberi %2$d MB)%3$s • Minimo %4$s (consigliati %5$s)</string>
+    <string name="sysreq_cpu_title">Processore &amp; ABI 64-bit</string>
+    <string name="sysreq_cpu_detail">%1$s • %2$d core (%3$s)</string>
+    <string name="sysreq_cpu_64bit">64-bit supportato</string>
+    <string name="sysreq_cpu_32bit">solo 32-bit</string>
+    <string name="sysreq_os_title">Sistema Operativo Android</string>
+    <string name="sysreq_os_detail">API %1$d • Richiesto API %2$d+</string>
+    <string name="sysreq_net_title">Rete per il download</string>
+    <string name="sysreq_net_offline">Dispositivo offline: connettiti a Internet per scaricare i pesi (~%1$d MB).</string>
+    <string name="sysreq_net_metered">Rete mobile / a consumo rilevata: consigliato Wi-Fi per ~%1$d MB.</string>
+    <string name="sysreq_net_wifi">Connessione Wi-Fi / non a consumo attiva per il download iniziale.</string>
+
+    <!-- Privacy, Accessibility & GDPR Center -->
+    <string name="privacy_file_empty_error">Il file selezionato è vuoto o non leggibile.</string>
+    <string name="privacy_a11y_title">Accessibilità &amp; Leggibilità (WCAG)</string>
+    <string name="privacy_a11y_desc">Personalizza dimensione del testo, contrasto elevato, area dei pulsanti e animazioni.</string>
+    <string name="privacy_a11y_font_label">Dimensione testo:</string>
+    <string name="privacy_a11y_font_std">Standard</string>
+    <string name="privacy_a11y_font_large">Grande</string>
+    <string name="privacy_a11y_font_xlarge">Molto grande</string>
+    <string name="privacy_a11y_font_extra">Extra</string>
+    <string name="privacy_a11y_contrast_title">Contrasto Elevato (WCAG AAA)</string>
+    <string name="privacy_a11y_contrast_sub">Massimizza il contrasto cromatico di testi, bordi e schede sanitarie.</string>
+    <string name="privacy_a11y_targets_title">Pulsanti Amplificati (≥ 58 dp)</string>
+    <string name="privacy_a11y_targets_sub">Aumenta l\'altezza minima dei pulsanti principali per facilitare il tocco.</string>
+    <string name="privacy_a11y_motion_title">Riduci Animazioni</string>
+    <string name="privacy_a11y_motion_sub">Disabilita le transizioni animate tra passaggi e pannelli.</string>
+    <string name="privacy_a11y_theme_label">Tema Aspetto:</string>
+
+    <string name="privacy_llm_title">LLM Locale Offline &amp; AI Act (Reg. UE 2024/1689)</string>
+    <string name="privacy_llm_ai_act_box_title">Conformità EU AI Act &amp; Privacy by Design</string>
+    <string name="privacy_sys_caps_title">Requisiti Dispositivo Rilevati</string>
+    <string name="privacy_refresh_btn">Aggiorna</string>
+    <string name="privacy_net_offline">Offline</string>
+    <string name="privacy_net_wifi">Wi-Fi / Illimitata</string>
+    <string name="privacy_net_mobile">Rete Mobile (a consumo)</string>
+    <string name="privacy_sys_caps_summary">• RAM: %1$s totali (%2$d MB liberi)%3$s\n• Spazio libero: %4$s\n• CPU: %5$s (%6$d core • %7$s) • Android API %8$d\n• Rete attuale: %9$s</string>
+    <string name="privacy_llm_select_prompt">Seleziona, verifica i requisiti e scarica un modello sul dispositivo (nessun indirizzo/server):</string>
+    <string name="privacy_import_local_model_btn">Importa Modello da File Locale (.gguf / .task / .bin)</string>
+
+    <string name="privacy_wizard_title">Wizard Compilazione Cartella</string>
+    <string name="privacy_wizard_banner_toggle">Mostra banner guida in Cartella</string>
+    <string name="privacy_wizard_banner_sub">Mostra o nasconde la scheda di avanzamento e avvio rapido per compilare i dati passo dopo passo.</string>
+    <string name="privacy_wizard_launch_btn">Avvia Wizard per %1$s</string>
+
+    <string name="privacy_consents_title">Gestione &amp; Revoca Consensi (Art. 7.3 GDPR)</string>
+    <string name="privacy_consent_emergency_title">Modalità Emergenza (Lock Screen)</string>
+    <string name="privacy_consent_emergency_sub">Se disattivata, la scheda emergenza viene eliminata subito.</string>
+    <string name="privacy_consent_llm_title">Assistente IA Locale (100% Offline)</string>
+    <string name="privacy_consent_llm_sub">Consultazione esclusivamente offline sui dati salvati (AI Act Reg. UE 2024/1689).</string>
+    <string name="privacy_consent_bio_title">Sblocco Biometrico Locale</string>
+    <string name="privacy_consent_bio_sub">Impronta digitale / riconoscimento locale.</string>
+    <string name="privacy_autolock_label">Timer Auto-Lock:</string>
+    <string name="privacy_autolock_1m">1m</string>
+    <string name="privacy_autolock_2m">2m</string>
+    <string name="privacy_autolock_5m">5m</string>
+
+    <string name="privacy_portability_title">Portabilità: Export &amp; Import Clinico (Art. 15 &amp; 20 GDPR)</string>
+    <string name="privacy_export_whole_family">Esporta intero Nucleo Familiare (%1$d)</string>
+    <string name="privacy_export_single_profile">Esporta solo: %1$s</string>
+    <string name="privacy_preview_json_title">Anteprima JSON Strutturato</string>
+    <string name="privacy_preview_fhir_title">Anteprima HL7 FHIR R4 Bundle</string>
+    <string name="privacy_preview_hl7_title">Anteprima HL7 v2.x</string>
+    <string name="privacy_btn_json">JSON</string>
+    <string name="privacy_btn_fhir">FHIR R4</string>
+    <string name="privacy_btn_hl7">HL7 v2</string>
+    <string name="privacy_import_hint">Importa file esportati in precedenza (JSON CryptoCare, HL7 FHIR R4, HL7 v2.x o Calendario .ics):</string>
+    <string name="privacy_import_clinical_btn">Importa Dati (JSON / FHIR R4 / HL7 v2 / .ics)</string>
+
+    <string name="privacy_enc_backup_title">Backup Cifrato Portatile (.enc)</string>
+    <string name="privacy_enc_backup_desc">Esporta o ripristina l\'intero vault protetto da cifratura AES-256-GCM. Ogni file .enc può essere decifrato sia con la password scelta che con la tua Recovery Key offline.</string>
+    <string name="privacy_export_enc_btn">Esporta .enc</string>
+    <string name="privacy_import_enc_btn">Importa .enc</string>
+
+    <string name="privacy_audit_title">Registro Operazioni Consensi &amp; Modelli (Audit Log Locale)</string>
+    <string name="privacy_audit_empty">Nessun evento registrato.</string>
+
+    <string name="privacy_oblio_title">Diritto all\'Oblio (Art. 17 GDPR)</string>
+    <string name="privacy_delete_profile_btn">Elimina Dati Profilo (%1$s)</string>
+    <string name="privacy_wipe_app_btn">Svuota i dati dell\'applicazione</string>
+    <string name="privacy_license_title">Licenza Open Source (MIT) &amp; Disclaimer Didattico</string>
+    <string name="privacy_license_body">CryptoCare è un progetto didattico open source rilasciato sotto Licenza MIT («così com\'è», senza alcuna garanzia). Non è un dispositivo medico né sostituisce FSE 2.0 o 112/118. L\'autore si esonera espressamente da qualsiasi responsabilità per uso scorretto, improprio o per eventuali danni e perdite di dati.</string>
+
+    <string name="privacy_share_export_chooser">Condividi / Salva Export CryptoCare</string>
+    <string name="privacy_download_share_btn">Scarica / Condividi</string>
+    <string name="privacy_export_enc_dialog_title">Esporta Backup Cifrato (.enc)</string>
+    <string name="privacy_export_enc_dialog_desc">Scegli una password (min 6 caratteri) per cifrare il file portatile AES-256-GCM. Il backup includerà anche una busta sicura per poterlo decifrare in futuro tramite la tua Recovery Key offline.</string>
+    <string name="privacy_export_enc_pwd_label">Password (min 6 caratteri)</string>
+    <string name="privacy_save_enc_chooser">Salva Backup Cifrato CryptoCare (.enc)</string>
+    <string name="privacy_encrypt_export_btn">Cifra ed Esporta</string>
+    <string name="privacy_import_enc_dialog_title">Decifra Backup Cifrato (.enc)</string>
+    <string name="privacy_import_enc_method_label">Scegli il metodo di decifratura:</string>
+    <string name="privacy_import_enc_recovery_label">Recovery Key offline (XXXX-XXXX-...)</string>
+    <string name="privacy_import_enc_pwd_label">Password del backup</string>
+    <string name="privacy_import_enc_recovery_note">La chiave privata di ripristino nel file .enc viene sbloccata localmente dalla tua Recovery Key senza password.</string>
+    <string name="privacy_import_clinical_title">Importa %1$s</string>
+    <string name="privacy_import_ics_note">Gli appuntamenti trovati verranno aggiunti al calendario di %1$s (evitando duplicati).</string>
+    <string name="privacy_import_profiles_note">Puoi unire i dati clinici nella cartella attiva (%1$s) evitando duplicati, oppure aggiungerli come nuovo/i profilo/i familiare/i.</string>
+    <string name="privacy_import_ics_confirm">Importa nel Calendario</string>
+    <string name="privacy_import_merge_confirm">Unisci a %1$s</string>
+    <string name="privacy_import_new_profiles_confirm">Aggiungi come Nuovo/i Profilo/i</string>
+    <string name="privacy_import_error_title">Importazione non riuscita</string>
+    <string name="privacy_delete_profile_dialog_title">Elimina Profilo %1$s?</string>
+    <string name="privacy_delete_profile_dialog_body">Tutti i dati clinici, referti e appuntamenti di questo familiare verranno eliminati definitivamente (Art. 17 GDPR).</string>
+    <string name="privacy_delete_forever_btn">Elimina Definitivamente</string>
+    <string name="privacy_wipe_dialog_body">Verranno rimossi dal dispositivo tutti i profili salvati, i documenti cifrati, i modelli locali scaricati, la scheda emergenza e le preferenze dell\'app. Questa operazione non è reversibile.</string>
+    <string name="privacy_wipe_confirm_word">SVUOTA</string>
+    <string name="privacy_wipe_confirm_label">Digita SVUOTA per confermare</string>
+    <string name="privacy_wipe_execute_btn">Svuota dati</string>
+
+    <string name="privacy_req_dialog_title">Verifica Requisiti — %1$s</string>
+    <string name="privacy_req_dialog_subtitle">Controllo hardware, memoria e archiviazione prima di autorizzare il download (~%1$d MB):</string>
+    <string name="privacy_req_blocked_banner">Download bloccato: il dispositivo non soddisfa i requisiti minimi richiesti. Usa il Motore Clinico Offline Integrato (0 MB) oppure libera spazio / verifica la connessione.</string>
+    <string name="privacy_req_start_download">Avvia Download Offline</string>
+    <string name="privacy_req_insufficient">Requisiti Insufficienti</string>
+    <string name="privacy_req_retry">Riesegui</string>
+
+    <string name="model_row_builtin_size">Integrato (0 MB)</string>
+    <string name="model_row_meta_fmt">%1$s • %2$s • %3$s</string>
+    <string name="model_row_badge_fail">Requisiti non soddisfatti</string>
+    <string name="model_row_badge_warn">Compatibile con avvisi</string>
+    <string name="model_row_badge_ok">Requisiti OK</string>
+    <string name="model_row_reqs_line">Requisiti min.: RAM %1$s • Spazio %2$s • 64-bit → %3$s</string>
+    <string name="model_row_activate_builtin">Attiva Motore Integrato</string>
+    <string name="model_row_verify_blocked">Verifica Requisiti (Bloccato)</string>
+    <string name="model_row_verify_download">Verifica Requisiti &amp; Scarica</string>
+    <string name="model_row_downloading">Scaricamento in corso: %1$d MB%2$s</string>
+    <string name="model_row_installed_sandbox">Installato in sandbox privata (%1$d MB)</string>
+    <string name="model_row_use_offline">Usa Offline</string>
+    <string name="model_row_delete_cd">Elimina modello %1$s</string>
+    <string name="model_row_retry_verify">Riesegui Verifica &amp; Download</string>
+
+    <!-- DataImporter Formats & Summaries -->
+    <string name="import_fmt_json">JSON Strutturato CryptoCare</string>
+    <string name="import_fmt_fhir">HL7 FHIR R4 Bundle</string>
+    <string name="import_fmt_hl7">HL7 v2.x</string>
+    <string name="import_fmt_ics">Calendario (.ics)</string>
+    <string name="import_fmt_enc">Backup Cifrato (.enc)</string>
+    <string name="import_fmt_unknown">Formato non riconosciuto</string>
+    <string name="import_empty_file">File vuoto.</string>
+    <string name="import_enc_detected">Backup cifrato AES-256-GCM rilevato.</string>
+    <string name="import_ics_count_one">%1$d appuntamento da calendario .ics</string>
+    <string name="import_ics_count_many">%1$d appuntamenti da calendario .ics</string>
+    <string name="import_unknown_msg">Formato non riconosciuto. Usa file JSON, FHIR R4, HL7 v2, .ics o .enc esportati da CryptoCare.</string>
+    <string name="import_no_clinical_data">Nessun dato clinico rilevato.</string>
+    <string name="import_profiles_summary_one">%1$d profilo (%2$s) • %3$d allergie, %4$d terapie, %5$d vaccini, %6$d appuntamenti</string>
+    <string name="import_profiles_summary_many">%1$d profili (%2$s) • %3$d allergie, %4$d terapie, %5$d vaccini, %6$d appuntamenti</string>
+    <string name="import_default_profile_name">Profilo Importato</string>
+    <string name="import_default_holder">Titolare</string>
+    <string name="import_default_relative">Familiare</string>
+    <string name="import_default_hl7_name">Profilo HL7 %1$d</string>
+    <string name="import_default_allergy_cat">Farmaco</string>
+
+    <!-- ViewModel Banners & Audit Logs -->
+    <string name="vm_err_wrong_pin">PIN errato. Riprova.</string>
+    <string name="vm_err_biometric_decrypt">Impossibile decifrare tramite biometria. Usa il PIN a 6 cifre.</string>
+    <string name="vm_banner_vault_recovered">Vault recuperato con Recovery Key e nuovo PIN impostato.</string>
+    <string name="vm_err_invalid_recovery">Recovery Key non valida.</string>
+    <string name="vm_banner_profile_created">Cartella di %1$s creata.</string>
+    <string name="vm_banner_appt_recurring">Appuntamento salvato con %1$d occorrenze ricorrenti.</string>
+    <string name="vm_banner_appt_saved">Appuntamento salvato nel calendario locale.</string>
+    <string name="vm_banner_appt_removed">Appuntamento rimosso.</string>
+    <string name="vm_banner_privacy_updated">Preferenze privacy e registro consensi aggiornati.</string>
+    <string name="vm_banner_wizard_enabled">Suggerimento Wizard Compilazione attivato.</string>
+    <string name="vm_banner_wizard_disabled">Suggerimento Wizard nascosto (riattivabile da Config &amp; GDPR).</string>
+    <string name="vm_banner_a11y_applied">Preferenze di accessibilità applicate.</string>
+    <string name="vm_banner_model_missing">Scarica o importa prima il modello locale per attivarlo.</string>
+    <string name="vm_banner_model_active">Modello offline attivo: %1$s</string>
+    <string name="vm_banner_download_blocked">Download bloccato: %1$s</string>
+    <string name="vm_err_requirements_unmet">requisiti non soddisfatti</string>
+    <string name="vm_banner_model_downloaded">%1$s scaricato e attivato per uso 100%% offline.</string>
+    <string name="vm_err_download_failed">Download non riuscito: il motore offline integrato resta attivo.</string>
+    <string name="vm_banner_model_imported">Modello locale \'%1$s\' importato e attivato.</string>
+    <string name="vm_err_model_import_failed">Impossibile importare il file del modello.</string>
+    <string name="vm_banner_model_deleted">Modello \'%1$s\' rimosso dal dispositivo.</string>
+    <string name="vm_banner_profile_deleted">Profilo %1$s eliminato definitivamente.</string>
+    <string name="vm_banner_backup_imported">Backup cifrato importato tramite %1$s (%2$d profili).</string>
+    <string name="vm_err_backup_recovery">Impossibile decifrare il backup: Recovery Key errata o non associata a questo file .enc.</string>
+    <string name="vm_err_backup_password">Errore decifratura backup: password/chiave errata o file corrotto.</string>
+    <string name="vm_banner_vault_restored">Vault ripristinato dal backup .enc (%1$d profili).</string>
+    <string name="vm_err_onboarding_recovery">Recovery Key errata o non supportata da questo file .enc.</string>
+    <string name="vm_err_onboarding_password">Password errata o file .enc corrotto.</string>
+    <string name="vm_err_no_importable_clinical">Nessun dato clinico importabile trovato nel file.</string>
+    <string name="vm_fallback_active_profile">profilo attivo</string>
+    <string name="vm_banner_clinical_merged">Dati (%1$s) uniti nella cartella di %2$s.</string>
+    <string name="vm_banner_clinical_imported_one">Importato 1 profilo da %1$s.</string>
+    <string name="vm_banner_clinical_imported_many">Importati %1$d profili da %2$s.</string>
+    <string name="vm_err_no_valid_ics">Nessun evento valido trovato nel file .ics.</string>
+    <string name="vm_banner_ics_already_present">Tutti gli appuntamenti del file .ics erano già presenti.</string>
+    <string name="vm_banner_ics_imported">Importati %1$d appuntamenti dal file .ics.</string>
+    <string name="vm_banner_info_added">Informazione aggiunta alla cartella.</string>
+    <string name="vm_banner_appt_added_assistant">Appuntamento \'%1$s\' aggiunto.</string>
+    <string name="vm_method_recovery_key">Recovery Key</string>
+    <string name="vm_method_password">password</string>
+    <string name="vm_banner_ice_saved">Contatto ICE \'%1$s\' salvato.</string>
+
+    <string name="audit_onboarding_mdr">Accettato disclaimer MDR UE 2017/745</string>
+    <string name="audit_onboarding_art9">Consenso esplicito trattamento locale cifrato dati sanitari</string>
+    <string name="audit_onboarding_emergency_on">Scheda emergenza anonimizzata attivata</string>
+    <string name="audit_onboarding_emergency_off">Modalità emergenza non attivata</string>
+    <string name="audit_onboarding_llm_on">Assistente LLM locale abilitato</string>
+    <string name="audit_onboarding_llm_off">Assistente LLM locale non attivato</string>
+    <string name="audit_profile_added">Aggiunto profilo \'%1$s\' (%2$s)</string>
+    <string name="audit_emergency_enabled">Scheda emergenza anonimizzata abilitata.</string>
+    <string name="audit_emergency_revoked">Consenso revocato: scheda emergenza dalla lock screen eliminata immediatamente.</string>
+    <string name="audit_llm_enabled">Assistente LLM locale riattivato.</string>
+    <string name="audit_llm_revoked">Assistente LLM locale disattivato per revoca consenso.</string>
+    <string name="audit_bio_updated">Preferenza sblocco biometrico locale aggiornata.</string>
+    <string name="audit_autolock_bg">Auto-Lock immediato in background</string>
+    <string name="audit_autolock_min">Auto-Lock impostato a %1$d minuti</string>
+    <string name="audit_llm_selected">Attivato modello locale 100%% offline: %1$s (AI Act Art. 50).</string>
+    <string name="audit_llm_blocked">Download di \'%1$s\' bloccato per requisiti di sistema insufficienti: %2$s</string>
+    <string name="audit_llm_downloaded">Verifica requisiti superata e scaricato pacchetto offline \'%1$s\' (%2$s).</string>
+    <string name="audit_llm_imported">Importato modello locale \'%1$s\' (%2$s) per elaborazione offline.</string>
+    <string name="audit_llm_deleted">Rimosso modello locale \'%1$s\' dalla memoria del dispositivo.</string>
+    <string name="audit_profile_deleted">Eliminato definitivamente profilo \'%1$s\' (Diritto all\'oblio Art. 17 GDPR).</string>
+    <string name="audit_backup_imported">Ripristinato backup portatile cifrato (.enc) tramite %1$s con %2$d profili.</string>
+    <string name="audit_backup_restored">Vault inizializzato da backup .enc decifrato tramite %1$s (%2$d profili).</string>
+    <string name="audit_clinical_imported">%1$s — %2$s (%3$d profili sorgente).</string>
+    <string name="audit_clinical_merge">Unione su profilo attivo</string>
+    <string name="audit_clinical_new">Nuovi profili aggiunti</string>
+    <string name="audit_ics_imported">Importati %1$d nuovi appuntamenti da file .ics nella cartella di %2$s.</string>
+    <string name="audit_assistant_default">Inserimento assistito confermato dall\'utente.</string>
+    <string name="audit_assistant_allergy">Allergia \'%1$s\' (%2$s) aggiunta tramite Assistente.</string>
+    <string name="audit_assistant_med">Terapia \'%1$s\' aggiunta tramite Assistente.</string>
+    <string name="audit_assistant_vital">Parametri vitali registrati tramite Assistente.</string>
+    <string name="audit_assistant_exemption">Codice esenzione \'%1$s\' aggiunto tramite Assistente.</string>
+    <string name="audit_assistant_vaccine">Vaccinazione \'%1$s\' aggiunta tramite Assistente.</string>
+    <string name="audit_assistant_device">Dispositivo \'%1$s\' aggiunto tramite Assistente.</string>
+    <string name="audit_assistant_appt">Appuntamento \'%1$s\' (%2$s) aggiunto tramite Assistente.</string>
+    <string name="audit_assistant_ice">Contatto ICE \'%1$s\' aggiunto tramite Assistente.</string>
+    <string name="audit_assistant_chronic">Patologia cronica \'%1$s\' aggiunta tramite Assistente.</string>
+
+    <!-- Field Validators -->
+    <string name="val_cf_required">Codice Fiscale obbligatorio</string>
+    <string name="val_cf_length">Il Codice Fiscale deve avere 16 caratteri (%1$d/16)</string>
+    <string name="val_cf_format">Formato Codice Fiscale non valido (16 caratteri alfanumerici)</string>
+    <string name="val_cf_valid">Codice Fiscale formalmente valido</string>
+    <string name="val_cf_cin_warn">Struttura valida (CIN atteso: %1$s — verifica eventuali refusi)</string>
+    <string name="val_team_digits">Inserire solo cifre numeriche</string>
+    <string name="val_team_length">La Tessera TEAM richiede 20 cifre (%1$d/20)</string>
+    <string name="val_team_prefix">Le tessere italiane TEAM iniziano con 80380</string>
+    <string name="val_team_valid">Numero TEAM valido (20 cifre)</string>
+    <string name="val_nre_format">L\'NRE deve contenere esattamente 15 caratteri alfanumerici (%1$d/15)</string>
+    <string name="val_nre_valid">Codice NRE valido</string>
+    <string name="val_cup_format">Codice CUP non valido (min. 5 caratteri alfanumerici, senza spazi)</string>
+    <string name="val_exemption_required">Codice esenzione obbligatorio</string>
+    <string name="val_exemption_format">Usa 3-6 caratteri alfanumerici (es. E01, 026, 048, C01)</string>
+    <string name="val_phone_required">Numero di telefono obbligatorio</string>
+    <string name="val_phone_format">Formato telefono non valido (es. +39 000 0000000)</string>
+    <string name="val_date_required">Seleziona una data</string>
+    <string name="val_date_format">Seleziona una data valida (YYYY-MM-DD)</string>
+    <string name="val_date_month">Mese non valido</string>
+    <string name="val_date_day">Giorno non valido</string>
+    <string name="val_date_calendar">Data calendario non valida</string>
+    <string name="val_int_invalid">%1$s: inserisci un numero intero</string>
+    <string name="val_int_range">%1$s fuori intervallo plausibile (%2$d–%3$d)</string>
+    <string name="val_double_invalid">%1$s: inserisci un valore numerico</string>
+    <string name="val_double_range">%1$s fuori intervallo plausibile (%2$s–%3$s)</string>
+    <string name="val_bp_pair">La PA Sistolica deve essere maggiore della Diastolica</string>
+
+    <!-- Clinical Presets Arrays -->
+    <string-array name="preset_blood_groups">
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>0+</item>
+        <item>0-</item>
+        <item>Non noto</item>
+    </string-array>
+
+    <string-array name="preset_organ_donation_statuses">
+        <item>Sì - Consenso registrato (CIE / AIDO)</item>
+        <item>Sì - Dichiarazione scritta / ASL</item>
+        <item>No - Diniego espresso</item>
+        <item>Non espressa</item>
+    </string-array>
+
+    <string-array name="preset_allergy_categories">
+        <item>Farmaco</item>
+        <item>Alimento</item>
+        <item>Lattice</item>
+        <item>Puntura d\'insetto</item>
+        <item>Pollini / Acari</item>
+        <item>Mezzo di contrasto</item>
+        <item>Altro</item>
+    </string-array>
+
+    <string-array name="preset_common_allergens">
+        <item>Penicillina / Amoxicillina</item>
+        <item>FANS (Ibuprofene / Aspirina)</item>
+        <item>Sulfamidici</item>
+        <item>Mezzo di contrasto iodato</item>
+        <item>Lattice naturale</item>
+        <item>Arachidi</item>
+        <item>Frutta a guscio (Noci / Nocciole)</item>
+        <item>Crostacei / Pesce</item>
+        <item>Latte / Lattosio</item>
+        <item>Uovo</item>
+        <item>Glutine / Frumento</item>
+        <item>Veleno di imenotteri (Api / Vespe)</item>
+        <item>Nichel</item>
+        <item>Pollini / Graminacee</item>
+        <item>Acari della polvere</item>
+    </string-array>
+
+    <string-array name="preset_allergy_reactions">
+        <item>Anafilassi / Shock anafilattico</item>
+        <item>Edema della glottide / Difficoltà respiratoria</item>
+        <item>Orticaria diffusa / Angioedema</item>
+        <item>Rash cutaneo / Prurito</item>
+        <item>Broncospasmo / Asma</item>
+        <item>Disturbi gastrointestinali</item>
+    </string-array>
+
+    <string-array name="preset_common_dosages">
+        <item>1 compressa</item>
+        <item>1/2 compressa</item>
+        <item>2 compresse</item>
+        <item>1 bustina</item>
+        <item>2 erogazioni (spray)</item>
+        <item>10 gocce</item>
+        <item>1 flaconcino</item>
+        <item>Secondo schema INR</item>
+    </string-array>
+
+    <string-array name="preset_common_posologies">
+        <item>08:00 ogni mattina</item>
+        <item>07:00 a digiuno</item>
+        <item>21:00 ogni sera</item>
+        <item>Ogni 12 ore (08:00 - 20:00)</item>
+        <item>Ogni 8 ore</item>
+        <item>Dopo i pasti principali</item>
+        <item>Al bisogno (PRN)</item>
+    </string-array>
+
+    <string-array name="preset_medical_specialties">
+        <item>Medicina Generale</item>
+        <item>Pediatria</item>
+        <item>Cardiologia</item>
+        <item>Endocrinologia / Diabetologia</item>
+        <item>Ortopedia</item>
+        <item>Neurologia</item>
+        <item>Pneumologia</item>
+        <item>Oculistica</item>
+        <item>Otorinolaringoiatria</item>
+        <item>Dermatologia</item>
+        <item>Ginecologia</item>
+        <item>Urologia</item>
+        <item>Radiologia / Diagnostica</item>
+        <item>Laboratorio Analisi</item>
+    </string-array>
+
+    <string-array name="preset_document_types">
+        <item>Analisi del Sangue</item>
+        <item>Visita Specialistica</item>
+        <item>Diagnostica (RMN / TAC / RX)</item>
+        <item>Ecografia / Ecodoppler</item>
+        <item>Elettrocardiogramma (ECG)</item>
+        <item>Lettera di Dimissione</item>
+        <item>Pronto Soccorso</item>
+        <item>Certificato Medico</item>
+        <item>Altro</item>
+    </string-array>
+
+    <string-array name="preset_chronic_conditions">
+        <item>Ipertensione arteriosa essenziale</item>
+        <item>Diabete mellito tipo 2</item>
+        <item>Asma bronchiale</item>
+        <item>Ipotiroidismo</item>
+        <item>Dislipidemia / Ipercolesterolemia</item>
+        <item>Fibrillazione atriale</item>
+        <item>Reflusso gastroesofageo (MRGE)</item>
+        <item>Osteoporosi</item>
+        <item>BPCO</item>
+        <item>Celiachia</item>
+    </string-array>
+
+    <string-array name="preset_ice_relations">
+        <item>Coniuge / Partner</item>
+        <item>Figlio/a</item>
+        <item>Madre</item>
+        <item>Padre</item>
+        <item>Fratello / Sorella</item>
+        <item>Medico di fiducia</item>
+        <item>Caregiver / Tutore</item>
+    </string-array>
+
+    <string-array name="preset_family_relations">
+        <item>Figlio/a</item>
+        <item>Coniuge / Partner</item>
+        <item>Madre</item>
+        <item>Padre</item>
+        <item>Nonno/a</item>
+        <item>Familiare / Tutelato</item>
+    </string-array>
+
+    <string-array name="preset_appointment_titles">
+        <item>Controllo Cardiologico + ECG</item>
+        <item>Prelievo Ematico (Esami di routine)</item>
+        <item>Visita Endocrinologica / Diabetologica</item>
+        <item>Visita Oculistica</item>
+        <item>Ecografia Addome Completo</item>
+        <item>Visita Ortopedica</item>
+        <item>Bilancio di salute Pediatrico</item>
+        <item>Vaccinazione stagionale / richiamo</item>
+        <item>Visita Dermatologica (Mappa nei)</item>
+    </string-array>
+
+    <string-array name="preset_device_names">
+        <item>Pacemaker bicamerale</item>
+        <item>Defibrillatore impiantabile (ICD)</item>
+        <item>Impianto cocleare</item>
+        <item>Neurostimolatore midollare</item>
+        <item>Pompa impiantabile per insulina</item>
+        <item>Stent coronarico medicato</item>
+        <item>Valvola cardiaca meccanica</item>
+        <item>Protesi d\'anca / ginocchio in titanio</item>
+        <item>Placche / viti ortopediche</item>
+    </string-array>
+
+    <string-array name="preset_exemption_descriptions">
+        <item>Età &lt; 6 anni o &gt; 65 anni con reddito familiare &lt; 36.151,98 €</item>
+        <item>Disoccupato e familiari a carico (reddito &lt; soglia)</item>
+        <item>Titolare di assegno/pensione sociale</item>
+        <item>Titolare di pensione al minimo &gt; 60 anni</item>
+        <item>Diabete mellito</item>
+        <item>Ipertensione arteriosa con danno d\'organo</item>
+        <item>Ipertensione arteriosa senza danno d\'organo</item>
+        <item>Asma bronchiale</item>
+        <item>Soggetti affetti da patologie neoplastiche (oncologia)</item>
+        <item>Malattia infiammatoria cronica intestinale (Crohn / RCU)</item>
+        <item>Invalidità civile al 100% con diritto a indennità</item>
+    </string-array>
+
+    <string-array name="preset_vaccine_names">
+        <item>Esavalente (DTPa-IPV-HBV-Hib)</item>
+        <item>MPRV (Morbillo-Parotite-Rosolia-Varicella)</item>
+        <item>Antitetanica - Difterite - Pertosse (dTpa)</item>
+        <item>Anti-Meningococco B</item>
+        <item>Anti-Pneumococco (PCV20)</item>
+        <item>Antinfluenzale stagionale</item>
+        <item>Anti-COVID-19 mRNA</item>
+        <item>Anti-Herpes Zoster (Fuoco di Sant\'Antonio)</item>
+        <item>Anti-Papillomavirus (HPV)</item>
+        <item>Anti-Epatite B (HBV)</item>
+    </string-array>
+
+    <string-array name="preset_drug_active_ingredients">
+        <item>Paracetamolo</item>
+        <item>Acido acetilsalicilico</item>
+        <item>Ramipril</item>
+        <item>Levotiroxina</item>
+        <item>Metformina</item>
+        <item>Apixaban</item>
+        <item>Warfarin</item>
+        <item>Atorvastatina</item>
+        <item>Pantoprazolo</item>
+        <item>Furosemide</item>
+        <item>Salbutamolo</item>
+        <item>Insulina glargine</item>
+    </string-array>
+
+    <string-array name="preset_drug_dosages">
+        <item>1 compressa</item>
+        <item>1 compressa</item>
+        <item>1 compressa</item>
+        <item>1 compressa</item>
+        <item>1 compressa</item>
+        <item>1 compressa</item>
+        <item>Secondo schema INR</item>
+        <item>1 compressa</item>
+        <item>1 compressa</item>
+        <item>1 compressa</item>
+        <item>2 erogazioni</item>
+        <item>UI prescritte</item>
+    </string-array>
+
+    <string-array name="preset_drug_schedules">
+        <item>Al bisogno (max 3/die)</item>
+        <item>12:30 dopo pranzo</item>
+        <item>08:00 ogni mattina</item>
+        <item>07:00 a digiuno</item>
+        <item>Durante i pasti</item>
+        <item>08:00 e 20:00</item>
+        <item>18:00 ogni sera</item>
+        <item>21:00 ogni sera</item>
+        <item>07:30 prima di colazione</item>
+        <item>08:00 ogni mattina</item>
+        <item>Al bisogno per broncospasmo</item>
+        <item>22:00 ogni sera</item>
+    </string-array>
+
+    <!-- Medical Glossary UI & Categories -->
+    <string name="glossary_cat_all">Tutti</string>
+    <string name="glossary_cat_ssn_docs">SSN &amp; Documenti</string>
+    <string name="glossary_cat_lab_exams">Esami &amp; Lab</string>
+    <string name="glossary_cat_clinical_signs">Clinica &amp; Segni</string>
+    <string name="glossary_cat_medications">Farmaci &amp; Terapie</string>
+    <string name="glossary_cat_emergency">Emergenza</string>
+    <string name="glossary_explain_term_cd">Spiega il termine %1$s</string>
+    <string name="glossary_plain_words_label">In parole semplici</string>
+    <string name="glossary_where_why_label">A cosa serve / Dove si trova</string>
+    <string name="glossary_example_fmt">Esempio: %1$s</string>
+    <string name="glossary_dialog_title">Glossario Clinico (%1$d)</string>
+    <string name="glossary_close_cd">Chiudi glossario</string>
+    <string name="glossary_dialog_subtitle">Tocca un termine per leggere spiegazione, significato clinico ed esempi.</string>
+    <string name="glossary_search_placeholder">Cerca sigla o termine (es. HbA1c, eGFR, INR)...</string>
+
+    <!-- Medical Glossary Entries -->
+    <string name="gloss_mmg_pls_title">MMG / PLS (Medico o Pediatra di Base)</string>
+    <string name="gloss_mmg_pls_summary">MMG indica il Medico di Medicina Generale (il medico di famiglia per adulti). PLS indica il Pediatra di Libera Scelta (per bambini e ragazzi fino a 14-16 anni).</string>
+    <string name="gloss_mmg_pls_why">Averlo a portata di mano con orari e telefono semplifica la richiesta di ricette, visite e certificati.</string>
+    <string name="gloss_mmg_pls_example">Dott.ssa Elena Conti (MMG) — Lun-Ven 09:00-12:30</string>
+
+    <string name="gloss_team_title">Tessera Sanitaria (TEAM)</string>
+    <string name="gloss_team_summary">TEAM sta per Tessera Europea di Assicurazione Malattia: è la tessera azzurra con microchip rilasciata dall\'Agenzia delle Entrate.</string>
+    <string name="gloss_team_why">Il numero identificativo a 20 cifre (inizia con 80380) e la data di scadenza si trovano sul retro della tessera.</string>
+    <string name="gloss_team_example">80380000000000000000 (20 cifre, scad. YYYY-MM-DD)</string>
+
+    <string name="gloss_esenzione_title">Codice Esenzione Ticket</string>
+    <string name="gloss_esenzione_summary">È un codice alfanumerico assegnato dall\'ASL che dà diritto a non pagare (o pagare in misura ridotta) il ticket su visite, esami e farmaci.</string>
+    <string name="gloss_esenzione_why">Può dipendere da età/reddito (E01-E04), patologie croniche (013 diabete, 026 ipertensione, 048 oncologia) o invalidità (C01).</string>
+    <string name="gloss_esenzione_example">Cod. 026 (Ipertensione) oppure E01 (&gt;65 anni)</string>
+
+    <string name="gloss_cup_title">Codice Prenotazione CUP</string>
+    <string name="gloss_cup_summary">Il CUP (Centro Unico di Prenotazione) è il sistema pubblico regionale per prenotare visite ed esami con il Servizio Sanitario Nazionale (SSN).</string>
+    <string name="gloss_cup_why">Il codice prenotazione identifica il tuo appuntamento sul promemoria rilasciato in farmacia, sportello ASL o portale regionale.</string>
+    <string name="gloss_cup_example">DEMO-CUP-000001</string>
+
+    <string name="gloss_nre_title">NRE (Numero Ricetta Elettronica / Impegnativa)</string>
+    <string name="gloss_nre_summary">È il codice a 15 caratteri della ricetta dematerializzata emessa dal medico al posto della vecchia ricetta rossa cartacea.</string>
+    <string name="gloss_nre_why">Lo trovi in alto a destra sul promemoria cartaceo o nell\'SMS/PDF del medico, sotto i codici a barre.</string>
+    <string name="gloss_nre_example">0000A0000000000 (15 caratteri)</string>
+
+    <string name="gloss_impegnativa_title">Classi di Priorità Ricetta (U, B, D, P)</string>
+    <string name="gloss_impegnativa_summary">Indicano quanto rapidamente va eseguita la visita: U (Urgente, entro 72 ore), B (Breve, entro 10 giorni), D (Differibile, entro 30-60 giorni), P (Programmata, entro 120 giorni).</string>
+    <string name="gloss_impegnativa_why">La lettera è barrata dal medico sulla ricetta elettronica e determina i tempi massimi di attesa al CUP.</string>
+    <string name="gloss_impegnativa_example">Classe B = visita garantita entro 10 giorni</string>
+
+    <string name="gloss_fse_title">FSE 2.0 (Fascicolo Sanitario Elettronico)</string>
+    <string name="gloss_fse_summary">È l\'archivio digitale pubblico gestito dalla tua Regione che raccoglie referti, ricette, vaccinazioni e lettere di dimissione del SSN.</string>
+    <string name="gloss_fse_why">Vi si accede online con SPID o CIE; CryptoCare non lo sostituisce ma ti offre un archivio offline sempre disponibile.</string>
+    <string name="gloss_fse_example">Accesso tramite portale Salute della propria Regione con SPID/CIE</string>
+
+    <string name="gloss_dimissione_title">Lettera di Dimissione Ospedaliera</string>
+    <string name="gloss_dimissione_summary">Documento rilasciato al termine di un ricovero o accesso in Pronto Soccorso con diagnosi, esami eseguiti, terapia domiciliare e controlli (follow-up).</string>
+    <string name="gloss_dimissione_why">Va sempre consegnata al proprio medico di base e portata alle visite specialistiche successive.</string>
+    <string name="gloss_dimissione_example">Terapia alla dimissione + controllo cardiologico a 30 giorni</string>
+
+    <string name="gloss_dat_title">DAT (Disposizioni Anticipate di Trattamento)</string>
+    <string name="gloss_dat_summary">Chiamate anche \'testamento biologico\', sono le indicazioni che una persona maggiorenne esprime in anticipo sui trattamenti sanitari che accetta o rifiuta.</string>
+    <string name="gloss_dat_why">Possono essere depositate presso il proprio Comune di residenza o un notaio e annotate qui come promemoria.</string>
+    <string name="gloss_dat_example">DAT depositate presso Comune di residenza</string>
+
+    <string name="gloss_hl7_title">Export HL7 FHIR R4 &amp; HL7 v2</string>
+    <string name="gloss_hl7_summary">Sono formati sanitari internazionali standard usati da ospedali, laboratori e Fascicoli Sanitari Elettronici per scambiare referti e dati clinici.</string>
+    <string name="gloss_hl7_why">Ti garantiscono la portabilità dei dati (Art. 20 GDPR) in un formato leggibile da qualsiasi software medico compatibile.</string>
+    <string name="gloss_hl7_example">Bundle FHIR R4 (Patient, AllergyIntolerance, Appointment)</string>
+
+    <string name="gloss_emocromo_title">Emocromo Completo (GR, GB, Hb, PLT)</string>
+    <string name="gloss_emocromo_summary">Analisi base del sangue che misura globuli rossi (RBC/GR), emoglobina (Hb, trasporto ossigeno), globuli bianchi (WBC/GB, difese immunitarie) e piastrine (PLT, coagulazione).</string>
+    <string name="gloss_emocromo_why">È l\'esame di controllo più frequente per individuare anemia, infezioni o alterazioni delle piastrine.</string>
+    <string name="gloss_emocromo_example">Hb 14.2 g/dL • WBC 6.500/mm³ • PLT 240.000/mm³</string>
+
+    <string name="gloss_hba1c_title">Emoglobina Glicata (HbA1c)</string>
+    <string name="gloss_hba1c_summary">Esprime la media della glicemia degli ultimi 2-3 mesi in percentuale (%) o mmol/mol, a differenza della glicemia istantanea del mattino.</string>
+    <string name="gloss_hba1c_why">È l\'indice principale usato da medici e diabetologi per valutare l\'andamento del diabete nel medio periodo.</string>
+    <string name="gloss_hba1c_example">HbA1c 5.6% (38 mmol/mol)</string>
+
+    <string name="gloss_colesterolo_title">Profilo Lipidico (LDL, HDL, Trigliceridi)</string>
+    <string name="gloss_colesterolo_summary">LDL è il colesterolo \'cattivo\' che può accumularsi nelle arterie; HDL è quello \'buono\' che aiuta a ripulirle; i trigliceridi sono grassi legati anche a zuccheri e dieta.</string>
+    <string name="gloss_colesterolo_why">Serve al medico per calcolare e prevenire il rischio cardiovascolare.</string>
+    <string name="gloss_colesterolo_example">Colesterolo totale 185 • LDL 98 • HDL 58 mg/dL</string>
+
+    <string name="gloss_creatinina_title">Creatinina &amp; eGFR (Funzionalità Renale)</string>
+    <string name="gloss_creatinina_summary">La creatinina è una sostanza di scarto filtrata dai reni. L\'eGFR (velocità di filtrazione glomerulare) stima quanto lavorano bene i reni.</string>
+    <string name="gloss_creatinina_why">Richiesto spesso prima di esami TAC/RMN con mezzo di contrasto e per adattare il dosaggio di molti farmaci.</string>
+    <string name="gloss_creatinina_example">Creatinina 0.9 mg/dL • eGFR &gt; 90 mL/min</string>
+
+    <string name="gloss_transaminasi_title">Transaminasi (AST/GOT, ALT/GPT) &amp; Gamma-GT</string>
+    <string name="gloss_transaminasi_summary">Sono enzimi presenti soprattutto nel fegato. Un loro rialzo nel sangue può segnalare affaticamento epatico, steatosi, farmaci o infiammazione.</string>
+    <string name="gloss_transaminasi_why">Utili nei controlli periodici di salute o durante terapie farmacologiche prolungate.</string>
+    <string name="gloss_transaminasi_example">AST 22 U/L • ALT 24 U/L</string>
+
+    <string name="gloss_tsh_title">TSH, FT3 e FT4 (Esami Tiroide)</string>
+    <string name="gloss_tsh_summary">Il TSH è l\'ormone dell\'ipofisi che regola la tiroide; FT3 e FT4 sono gli ormoni tiroidei liberi nel sangue.</string>
+    <string name="gloss_tsh_why">Un TSH troppo alto suggerisce ipotiroidismo (tiroide lenta), mentre troppo basso suggerisce ipertiroidismo.</string>
+    <string name="gloss_tsh_example">TSH 2.1 mUI/L (nella norma)</string>
+
+    <string name="gloss_pcr_title">PCR (Proteina C Reattiva) &amp; VES</string>
+    <string name="gloss_pcr_summary">Sono indicatori generali di infiammazione o infezione nell\'organismo. La PCR sale e scende più rapidamente della VES.</string>
+    <string name="gloss_pcr_why">Aiutano il medico a capire se è in corso un processo infiammatorio acuto o cronico, senza indicarne da soli la causa esatta.</string>
+    <string name="gloss_pcr_example">PCR &lt; 0.5 mg/dL</string>
+
+    <string name="gloss_inr_title">PT / INR &amp; aPTT (Coagulazione)</string>
+    <string name="gloss_inr_summary">Misurano quanto tempo impiega il sangue a coagulare. L\'INR è fondamentale per chi assume anticoagulanti come il Warfarin (Coumadin).</string>
+    <string name="gloss_inr_why">Serve prima di interventi chirurgici/dentistici o per calibrare la dose della terapia anticoagulante.</string>
+    <string name="gloss_inr_example">INR 1.0 (normale senza terapia) oppure 2.0-3.0 (in TAO)</string>
+
+    <string name="gloss_ferritina_title">Sideremia &amp; Ferritina (Scorte di Ferro)</string>
+    <string name="gloss_ferritina_summary">La sideremia misura il ferro circolante in quel momento; la ferritina misura le riserve di ferro immagazzinate nel corpo.</string>
+    <string name="gloss_ferritina_why">Una ferritina bassa è il primo segnale di carenza di ferro, anche prima che cali l\'emoglobina.</string>
+    <string name="gloss_ferritina_example">Ferritina 65 ng/mL</string>
+
+    <string name="gloss_ecg_title">ECG (Elettrocardiogramma) &amp; Holter</string>
+    <string name="gloss_ecg_summary">L\'ECG registra l\'attività elettrica del cuore in pochi secondi. L\'Holter cardiaco o pressorio la registra continuamente per 24-48 ore.</string>
+    <string name="gloss_ecg_why">Permette di rilevare aritmie, ischemie o sbalzi di pressione durante la vita quotidiana.</string>
+    <string name="gloss_ecg_example">Ritmo sinusale regolare a 68 bpm</string>
+
+    <string name="gloss_ecocardio_title">Ecocardiogramma &amp; Ecocolordoppler</string>
+    <string name="gloss_ecocardio_summary">Esame ad ultrasuoni (innocuo e senza radiazioni) che mostra in tempo reale le valvole cardiache, la forza di contrazione (FE%) o il flusso nei vasi.</string>
+    <string name="gloss_ecocardio_why">Controlla la salute meccanica del cuore, delle carotidi o delle vene delle gambe.</string>
+    <string name="gloss_ecocardio_example">Frazione di eiezione (FE) 60% • Valvole continenti</string>
+
+    <string name="gloss_tac_title">TC / TAC &amp; Mezzo di Contrasto (MdC)</string>
+    <string name="gloss_tac_summary">La Tomografia Computerizzata (TAC) usa raggi X per immagini dettagliate a sezioni. A volte richiede un liquido per via endovenosa (Mezzo di Contrasto iodato).</string>
+    <string name="gloss_tac_why">Prima di una TAC con contrasto si controllano creatinina/eGFR ed eventuali allergie allo iodio o terapie come la Metformina.</string>
+    <string name="gloss_tac_example">TC torace con MdC (richiede digiuno e creatinina recente)</string>
+
+    <string name="gloss_rmn_title">RMN (Risonanza Magnetica Nucleare)</string>
+    <string name="gloss_rmn_summary">Esame ad altissima definizione basato su potenti campi magnetici e onde radio (senza raggi X).</string>
+    <string name="gloss_rmn_why">È vietata o richiede procedure speciali in presenza di pacemaker non compatibili, schegge metalliche o impianti elettronici.</string>
+    <string name="gloss_rmn_example">RMN ginocchio destro senza mezzo di contrasto</string>
+
+    <string name="gloss_spirometria_title">Spirometria &amp; Test Broncodinamiche</string>
+    <string name="gloss_spirometria_summary">Esame del respiro che misura quanta aria entra ed esce dai polmoni e con quale velocità (es. FEV1, FVC).</string>
+    <string name="gloss_spirometria_why">Serve per diagnosticare e monitorare asma bronchiale o BPCO.</string>
+    <string name="gloss_spirometria_example">Spirometria semplice senza segni di ostruzione</string>
+
+    <string name="gloss_pa_title">Pressione Arteriosa (Sistolica / Diastolica) &amp; FC</string>
+    <string name="gloss_pa_summary">La Sistolica (\'massima\') misura la pressione quando il cuore si contrae; la Diastolica (\'minima\') quando il cuore si rilassa. FC è la Frequenza Cardiaca (battiti/min).</string>
+    <string name="gloss_pa_why">Valori tipici a riposo nell\'adulto sono intorno a 120/80 mmHg e 60-100 bpm.</string>
+    <string name="gloss_pa_example">124/79 mmHg • FC 68 bpm</string>
+
+    <string name="gloss_glicemia_title">Glicemia (mg/dL)</string>
+    <string name="gloss_glicemia_summary">Misura la quantità di zucchero (glucosio) presente nel sangue in milligrammi per decilitro.</string>
+    <string name="gloss_glicemia_why">A digiuno i valori normali sono in genere tra 70 e 99 mg/dL. Valori sotto 70 indicano ipoglicemia.</string>
+    <string name="gloss_glicemia_example">91 mg/dL a digiuno</string>
+
+    <string name="gloss_spo2_title">Saturazione O2 (SpO2) &amp; BMI</string>
+    <string name="gloss_spo2_summary">La SpO2 indica la percentuale di ossigeno nel sangue (normale: 95%-100%). Il BMI è l\'Indice di Massa Corporea (peso in kg diviso altezza in metri al quadrato).</string>
+    <string name="gloss_spo2_why">Un calo di SpO2 sotto il 94% a riposo richiede una valutazione medica.</string>
+    <string name="gloss_spo2_example">SpO2 98% • BMI 23.9</string>
+
+    <string name="gloss_gruppo_rh_title">Gruppo Sanguigno e Fattore Rh</string>
+    <string name="gloss_gruppo_rh_summary">Indica la compatibilità del sangue (A, B, AB, 0) e la presenza del fattore Rh (positivo + o negativo -).</string>
+    <string name="gloss_gruppo_rh_why">Dato essenziale prima di trasfusioni, interventi chirurgici o in gravidanza.</string>
+    <string name="gloss_gruppo_rh_example">A+, 0-, AB+</string>
+
+    <string name="gloss_ipertensione_title">Ipertensione &amp; Ipotensione</string>
+    <string name="gloss_ipertensione_summary">Ipertensione significa pressione arteriosa stabilmente alta (es. &gt;= 140/90 mmHg a riposo). Ipotensione indica pressione bassa che può dare capogiri.</string>
+    <string name="gloss_ipertensione_why">Tenere un diario dei valori aiuta il medico a verificare l\'efficacia della terapia.</string>
+    <string name="gloss_ipertensione_example">Esenzione 026 per ipertensione arteriosa essenziale</string>
+
+    <string name="gloss_tachicardia_title">Tachicardia, Bradicardia &amp; Aritmia</string>
+    <string name="gloss_tachicardia_summary">Tachicardia = battito veloce (&gt;100 bpm a riposo); Bradicardia = battito lento (&lt;60 bpm); Aritmia = battito irregolare (es. Fibrillazione Atriale).</string>
+    <string name="gloss_tachicardia_why">Annotare quando compaiono palpitazioni aiuta a correlarle con ECG o visite cardiologiche.</string>
+    <string name="gloss_tachicardia_example">Episodio di tachicardia a riposo (FC 118 bpm)</string>
+
+    <string name="gloss_edema_title">Edema &amp; Dispnea</string>
+    <string name="gloss_edema_summary">Edema è un gonfiore dovuto ad accumulo di liquidi (spesso a caviglie o palpebre). Dispnea indica sensazione di fiato corto o difficoltà a respirare.</string>
+    <string name="gloss_edema_why">Sono sintomi importanti da segnalare subito se compaiono all\'improvviso o peggiorano rapidamente.</string>
+    <string name="gloss_edema_example">Lieve edema serale alle caviglie</string>
+
+    <string name="gloss_anamnesi_title">Anamnesi (Patologica, Remota e Familiare)</string>
+    <string name="gloss_anamnesi_summary">È la storia clinica completa della persona: malattie attuali, interventi passati (remota) e patologie presenti nei genitori o fratelli (familiare).</string>
+    <string name="gloss_anamnesi_why">È la prima serie di domande che ogni medico fa durante una nuova visita specialistica.</string>
+    <string name="gloss_anamnesi_example">Appendicectomia 2012 • Familiarità per diabete</string>
+
+    <string name="gloss_principio_title">Principio Attivo &amp; Farmaco Equivalente</string>
+    <string name="gloss_principio_summary">Il principio attivo è la molecola chimica che produce l\'effetto terapeutico (es. Ramipril), uguale sia nel farmaco di marca sia nel generico/equivalente.</string>
+    <string name="gloss_principio_why">Conoscerlo evita doppie assunzioni accidentali dello stesso farmaco con nomi commerciali diversi.</string>
+    <string name="gloss_principio_example">Triatec e Ramipril generico hanno lo stesso principio attivo</string>
+
+    <string name="gloss_posologia_title">Posologia, Titolazione &amp; PRN (\'Al bisogno\')</string>
+    <string name="gloss_posologia_summary">La posologia indica dose, frequenza e momento della giornata. PRN (\'pro re nata\') significa assumere il farmaco solo al bisogno entro la dose massima giornaliera.</string>
+    <string name="gloss_posologia_why">Seguirla con precisione garantisce efficacia e riduce il rischio di sovradosaggio.</string>
+    <string name="gloss_posologia_example">1 cp da 5 mg alle 08:00 • Paracetamolo 1000 mg PRN max 3/die</string>
+
+    <string name="gloss_anticoagulante_title">Anticoagulanti (TAO / NAO) &amp; Antiaggreganti</string>
+    <string name="gloss_anticoagulante_summary">Fluidificano il sangue per prevenire trombi e ictus. TAO (es. Warfarin) richiede controlli INR; NAO/DOAC (es. Apixaban, Rivaroxaban) hanno dose fissa.</string>
+    <string name="gloss_anticoagulante_why">Sono farmaci critici salvavita: vanno sempre segnalati prima di estrazioni dentarie, esami invasivi o traumi.</string>
+    <string name="gloss_anticoagulante_example">Eliquis 5 mg (Apixaban) [SALVAVITA / CRITICO]</string>
+
+    <string name="gloss_fans_title">FANS (Antinfiammatori Non Steroidei)</string>
+    <string name="gloss_fans_summary">Farmaci antidolorifici e antinfiammatori comuni come Ibuprofene, Ketoprofene, Diclofenac o Naprossene.</string>
+    <string name="gloss_fans_why">Un uso frequente può irritare lo stomaco o interagire con antipertensivi, anticoagulanti e funzione renale.</string>
+    <string name="gloss_fans_example">Ibuprofene 400 mg dopo i pasti</string>
+
+    <string name="gloss_corticosteroidi_title">Corticosteroidi (Cortisonici)</string>
+    <string name="gloss_corticosteroidi_summary">Potenti farmaci antinfiammatori e immunosoppressori (es. Prednisone, Betametasone) usati per allergie gravi, asma o malattie autoimmuni.</string>
+    <string name="gloss_corticosteroidi_why">Le terapie prolungate non vanno mai interrotte bruscamente senza indicazione medica (serve riduzione graduale).</string>
+    <string name="gloss_corticosteroidi_example">Prednisone 25 mg a scalare secondo schema medico</string>
+
+    <string name="gloss_effetti_title">Reazione Avversa vs Allergia a Farmaco</string>
+    <string name="gloss_effetti_summary">Un effetto collaterale (es. nausea, sonnolenza) è un disturbo noto del farmaco; un\'allergia coinvolge il sistema immunitario (orticaria, edema, shock).</string>
+    <string name="gloss_effetti_why">Distinguere i due casi permette al medico di scegliere terapie sicure senza escludere inutilmente farmaci utili.</string>
+    <string name="gloss_effetti_example">Ibuprofene -&gt; gastrite (effetto avverso) vs Penicillina -&gt; edema (allergia)</string>
+
+    <string name="gloss_anafilassi_title">Allergia Critica / Anafilassi</string>
+    <string name="gloss_anafilassi_summary">L\'anafilassi è una reazione allergica grave e rapida che può causare gonfiore alle vie respiratorie o calo brusco della pressione.</string>
+    <string name="gloss_anafilassi_why">Segnare le allergie critiche permette ai soccorritori di evitare farmaci pericolosi o usare subito l\'autoiniettore di adrenalina.</string>
+    <string name="gloss_anafilassi_example">Penicillina -&gt; Edema glottide; Arachidi -&gt; Adrenalina</string>
+
+    <string name="gloss_alert_rmn_title">Dispositivi Impiantati &amp; Alert RMN</string>
+    <string name="gloss_alert_rmn_summary">Indica protesi, pacemaker, defibrillatori (ICD), stent o impianti cocleari che possono interagire con i campi magnetici della Risonanza Magnetica (RMN).</string>
+    <string name="gloss_alert_rmn_why">In Modalità Emergenza avvisa immediatamente i soccorritori di verificare la compatibilità RMN.</string>
+    <string name="gloss_alert_rmn_example">Pacemaker bicamerale [ALERT RMN]</string>
+
+    <string name="gloss_ice_title">Contatti ICE (In Case of Emergency)</string>
+    <string name="gloss_ice_summary">ICE è lo standard internazionale per indicare i numeri di telefono delle persone da contattare subito in caso di emergenza medica.</string>
+    <string name="gloss_ice_why">Nella Modalità Emergenza di CryptoCare compaiono in forma anonimizzata (\'Contatto ICE 1\') per tutelare la privacy.</string>
+    <string name="gloss_ice_example">Contatto ICE 1: 000-DEMO-0002</string>
+
+    <string name="gloss_nue112_title">NUE 112 &amp; 118 (Emergenza Sanitaria)</string>
+    <string name="gloss_nue112_summary">Il 112 è il Numero Unico di Emergenza europeo attivo in quasi tutta Italia (smista verso 118 emergenza sanitaria, Vigili del Fuoco, Forze dell\'Ordine). Per consigli medici non urgenti esiste il 116117 (Continuità Assistenziale / Guardia Medica).</string>
+    <string name="gloss_nue112_why">CryptoCare è solo un archivio: in caso di malore acuto chiama sempre subito il 112 o il 118.</string>
+    <string name="gloss_nue112_example">112 Emergenze • 116117 Guardia Medica</string>
+</resources>

@@ -1,0 +1,1437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CryptoCare</string>
+
+    <!-- Common Actions & Labels -->
+    <string name="common_save">Save</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_close">Close</string>
+    <string name="common_add">Add</string>
+    <string name="common_ok">Ok</string>
+    <string name="common_understood">Got it</string>
+    <string name="common_back">Back</string>
+    <string name="common_continue">Continue</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_unlock">Unlock</string>
+    <string name="common_yes">Yes</string>
+    <string name="common_no">No</string>
+    <string name="common_active">Active</string>
+    <string name="common_inactive">Inactive</string>
+    <string name="common_active_f">Active</string>
+    <string name="common_not_available">N/A</string>
+    <string name="common_not_specified">Not specified</string>
+    <string name="common_not_specified_f">Not specified</string>
+    <string name="common_not_entered">Not entered</string>
+    <string name="common_not_entered_f">Not entered</string>
+    <string name="common_not_registered">Not recorded</string>
+    <string name="common_none">None</string>
+    <string name="common_none_f">None</string>
+    <string name="common_all">All</string>
+    <string name="common_all_f">All</string>
+    <string name="common_unlimited">Unlimited</string>
+    <string name="common_unknown">Unknown</string>
+    <string name="common_remove_item">Remove %1$s</string>
+    <string name="common_plus">+</string>
+    <string name="common_hour_sep">at</string>
+    <string name="common_select_date">Select date</string>
+    <string name="common_select_date_btn">Select</string>
+    <string name="common_clear_date">Clear date</string>
+    <string name="common_open_calendar_for">Open calendar for %1$s</string>
+    <string name="common_unlimited_expiry">No Expiration</string>
+    <string name="common_confirm_date">Confirm Date</string>
+    <string name="common_select_time">Select Time</string>
+    <string name="common_confirm_time">Confirm Time</string>
+    <string name="common_show_suggestions_for">Show suggestions for %1$s</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_record">Records</string>
+    <string name="tab_calendar">Calendar</string>
+    <string name="tab_assistant">Assistant</string>
+    <string name="tab_privacy">Config &amp; GDPR</string>
+
+    <!-- Domain Enums -->
+    <string name="legal_basis_titolare_label">Primary Holder (Me)</string>
+    <string name="legal_basis_titolare_note">Direct management of personal health data under Art. 9(2)(a) GDPR.</string>
+    <string name="legal_basis_minor_label">Minor child</string>
+    <string name="legal_basis_minor_note">Data entered under parental responsibility (Art. 8 GDPR &amp; Art. 2-quinquies Italian Privacy Code).</string>
+    <string name="legal_basis_delegated_label">Consenting Relative / Spouse</string>
+    <string name="legal_basis_delegated_note">Managed under delegation and explicit consent of the adult data subject (Art. 9 GDPR).</string>
+    <string name="legal_basis_guardian_label">Legal Guardian / Support Administrator</string>
+    <string name="legal_basis_guardian_note">Managed as a legally appointed guardian or support administrator.</string>
+
+    <string name="severity_critical">Critical / Anaphylaxis</string>
+    <string name="severity_moderate">Moderate</string>
+    <string name="severity_mild">Mild / Intolerance</string>
+
+    <string name="appt_cat_cup_ssn">Public Booking (CUP / SSN)</string>
+    <string name="appt_cat_private">Private Specialist Visit</string>
+    <string name="appt_cat_diagnostic">Diagnostic Exam / Lab / Vaccine</string>
+
+    <string name="recurrence_none">No recurrence</string>
+    <string name="recurrence_single">One-time</string>
+    <string name="recurrence_weekly">Weekly</string>
+    <string name="recurrence_monthly">Monthly</string>
+    <string name="recurrence_every_3_months">Every 3 months</string>
+    <string name="recurrence_every_6_months">Every 6 months</string>
+    <string name="recurrence_yearly">Yearly</string>
+
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- Family Switcher -->
+    <string name="family_open_glossary">Open Medical &amp; SSN Glossary</string>
+    <string name="family_open_emergency">Open Emergency Mode</string>
+    <string name="family_lock_vault">Lock Vault</string>
+    <string name="family_add_member_chip">Member</string>
+    <string name="family_protected_profile_title">Protected Profile: %1$s</string>
+    <string name="family_protected_profile_prompt">Enter the personal PIN set for this adult family member.</string>
+    <string name="family_profile_pin_label">Profile PIN</string>
+    <string name="family_pin_wrong">Wrong PIN</string>
+    <string name="family_new_record_title">New Family Health Record</string>
+    <string name="family_full_name_label">Full Name</string>
+    <string name="family_relation_label">Relationship</string>
+    <string name="family_birth_year_range_label">Birth Year (1900-2026)</string>
+    <string name="family_birth_year_validator_label">Birth Year</string>
+    <string name="family_legal_basis_title">Legal Basis (GDPR Art. 8/9):</string>
+    <string name="family_protect_adult_pin">Protect this adult profile with a separate PIN</string>
+    <string name="family_optional_pin_label">Optional PIN (4-6 digits)</string>
+    <string name="family_create_record_btn">Create Record</string>
+    <string name="family_default_relation_spouse">Spouse / Partner</string>
+    <string name="family_default_relation_child">Child</string>
+    <string name="family_default_relation_holder">Primary Holder</string>
+
+    <!-- Onboarding Wizard -->
+    <string name="onboarding_logo_cd">CryptoCare Logo</string>
+    <string name="onboarding_title">CryptoCare — Initial Setup</string>
+    <string name="onboarding_step_subtitle">Step %1$d of 4 • Privacy by Design (100%% Local)</string>
+    <string name="onboarding_restore_card_title">Switching device or restoring a backup?</string>
+    <string name="onboarding_restore_card_desc">You can immediately import an encrypted .enc file exported from CryptoCare using its backup password or your offline Recovery Key.</string>
+    <string name="onboarding_restore_enc_btn">Restore Encrypted Backup (.enc)</string>
+    <string name="onboarding_restore_empty_error">Backup file is empty or unreadable.</string>
+    <string name="onboarding_create_vault_cd">Create Vault</string>
+    <string name="onboarding_create_vault_btn">Create Encrypted Vault</string>
+    <string name="onboarding_restore_dialog_title">Restore Vault from Backup (.enc)</string>
+    <string name="onboarding_restore_dialog_desc">Choose how to decrypt the .enc file and set a new 6-digit local PIN on this device.</string>
+    <string name="onboarding_chip_password">Password</string>
+    <string name="onboarding_chip_recovery_key">Recovery Key</string>
+    <string name="onboarding_label_recovery_key">Recovery Key (XXXX-XXXX-...)</string>
+    <string name="onboarding_label_backup_password">Backup password</string>
+    <string name="onboarding_label_new_local_pin">New local PIN (6 digits)</string>
+    <string name="onboarding_decrypt_restore_btn">Decrypt and Restore</string>
+    <string name="onboarding_decrypt_fallback_error">Unable to decrypt backup.</string>
+    <string name="onboarding_backup_error_title">Backup Error</string>
+    <string name="onboarding_disclaimer_title">Clinical &amp; Regulatory Disclaimer</string>
+    <string name="onboarding_disclaimer_mdr_ref">Regulation (EU) 2017/745 (MDR)</string>
+    <string name="onboarding_disclaimer_body">CryptoCare is an open-source educational project (MIT License) designed as a passive encrypted personal archive on your device. It is NOT a medical device under Regulation (EU) 2017/745 (MDR) and performs no diagnosis, triage, or clinical evaluation.</string>
+    <string name="onboarding_disclaimer_alert_title">Does not replace EHR or 112 / Emergency Services</string>
+    <string name="onboarding_disclaimer_alert_body">CryptoCare does not replace national Electronic Health Records (FSE 2.0) or emergency services (112/118). In a medical emergency, always call 112 immediately. You are solely responsible for the accuracy and updates of entered data.</string>
+    <string name="onboarding_disclaimer_license_title">Open Source License (MIT) &amp; Educational Project</string>
+    <string name="onboarding_disclaimer_license_body">Open-source software distributed under the MIT License (\"AS IS\", without warranty of any kind) solely for educational and demonstrative purposes. The author expressly disclaims any liability arising from misuse, improper use, clinical decisions, or data loss.</string>
+    <string name="onboarding_privacy_notice_title">Privacy Notice (Arts. 13-14 GDPR)</string>
+    <string name="onboarding_privacy_bullet_1">• Health and biometric data (Art. 9 GDPR): 100% local encrypted storage with a key derived from your PIN. Strict prohibition of dissemination; zero transmission to external servers or third-party clouds.</string>
+    <string name="onboarding_privacy_bullet_2">• Family Legal Basis (Art. 8 GDPR): for minor children you declare parental responsibility; for spouses, elderly parents, or other adults you declare explicit consent/delegation or legal guardianship.</string>
+    <string name="onboarding_consents_header">Granular Consents (Art. 7 GDPR)</string>
+    <string name="onboarding_consent_disclaimer_title">[Required] Clinical Disclaimer, MIT License &amp; Terms of Use</string>
+    <string name="onboarding_consent_disclaimer_sub">I confirm that CryptoCare is an educational open-source project (MIT License), does not replace EHR or 112/118, and the author is exempt from any liability for misuse.</string>
+    <string name="onboarding_consent_art9_title">[Required] Local Encrypted Health Data Processing (Art. 9(2)(a) GDPR)</string>
+    <string name="onboarding_consent_art9_sub">I consent to local encrypted storage on this device for special categories of personal health data.</string>
+    <string name="onboarding_consent_emergency_title">[Optional] Anonymized Emergency Mode from Lock Screen</string>
+    <string name="onboarding_consent_emergency_sub">Allows responders to view blood group, critical allergies, implanted devices (MRI alert), and ICE contacts without a PIN, while hiding personal identifiers.</string>
+    <string name="onboarding_consent_llm_title">[Optional] 100% Offline Local AI Assistant (EU AI Act 2024/1689)</string>
+    <string name="onboarding_consent_llm_sub">Enables strictly offline summaries and queries on your clinical data. Local models can be configured in Settings with zero external servers (Art. 50 &amp; Art. 14 AI Act).</string>
+    <string name="onboarding_security_title">Local Security &amp; Encryption (Art. 32 GDPR)</string>
+    <string name="onboarding_security_desc">Your 6-digit PIN derives an encryption key via PBKDF2-HMAC-SHA256 (120,000 iterations) to wrap the AES-256-GCM Master Key.</string>
+    <string name="onboarding_pin_label">6-digit local PIN</string>
+    <string name="onboarding_pin_confirm_label">Confirm PIN (6 digits)</string>
+    <string name="onboarding_pin_mismatch">PINs do not match</string>
+    <string name="onboarding_biometric_title">Local Biometric Unlock</string>
+    <string name="onboarding_biometric_sub">Device Fingerprint / Face ID (with PIN fallback)</string>
+    <string name="onboarding_autolock_title">Inactivity Auto-Lock Timer</string>
+    <string name="onboarding_autolock_bg">Background</string>
+    <string name="onboarding_autolock_1m">1 min</string>
+    <string name="onboarding_autolock_2m">2 min</string>
+    <string name="onboarding_autolock_5m">5 min</string>
+    <string name="onboarding_recovery_card_title">Offline Recovery Key (Vault Recovery)</string>
+    <string name="onboarding_recovery_card_desc">Store this key in a safe place (paper or password manager). It lets you decrypt the vault and reset your PIN offline if forgotten.</string>
+    <string name="onboarding_copy_recovery_cd">Copy Recovery Key</string>
+    <string name="onboarding_copied">Copied!</string>
+    <string name="onboarding_copy_key">Copy Key</string>
+    <string name="onboarding_recovery_saved_confirm">I confirm I have saved the Recovery Key offline.</string>
+    <string name="onboarding_sample_family_title">Recommended Quick Test</string>
+    <string name="onboarding_sample_family_desc">Quickly populate CryptoCare with a complete demo family (Primary Mario + Minor Sofia + Father Antonio) including sample bookings, exemptions, allergies, and therapies.</string>
+    <string name="onboarding_sample_family_btn">Load Sample Family Household</string>
+    <string name="onboarding_default_demo_holder_name">Mario Rossi</string>
+    <string name="onboarding_create_holder_title">Or create your Primary Holder Profile</string>
+    <string name="onboarding_holder_name_label">Primary Holder Full Name</string>
+    <string name="onboarding_birth_year_hint">Birth year (e.g. 1985)</string>
+    <string name="onboarding_other_members_count">Other household members (%1$d)</string>
+    <string name="onboarding_remove_member_cd">Remove member</string>
+    <string name="onboarding_add_member_title">Add Family Member</string>
+    <string name="onboarding_member_full_name">Full name</string>
+    <string name="onboarding_member_relation_hint">Relationship (e.g. Child, Spouse, Parent)</string>
+    <string name="onboarding_member_birth_year_label">Birth year (1900–2026)</string>
+    <string name="onboarding_legal_basis_prompt">Legal basis (Art. 8/9 GDPR):</string>
+
+    <!-- Lock Screen & Biometrics -->
+    <string name="lock_emergency_cd">Emergency</string>
+    <string name="lock_emergency_btn">EMERGENCY MODE (1 TAP)</string>
+    <string name="lock_vault_cd">Encrypted Vault</string>
+    <string name="lock_title">CryptoCare Protected</string>
+    <string name="lock_subtitle">Enter your 6-digit PIN to decrypt the archive</string>
+    <string name="lock_biometric_cd">Biometric unlock</string>
+    <string name="lock_biometric_invalidated">System biometrics changed: unlock with your PIN to re-bind the hardware key.</string>
+    <string name="lock_biometric_unavailable">Hardware biometric unlock unavailable or not enrolled. Use your PIN.</string>
+    <string name="lock_pin_backspace_cd">Delete digit</string>
+    <string name="lock_forgot_pin_btn">Forgot PIN? Use offline Recovery Key</string>
+    <string name="lock_recovery_dialog_title">Recover Vault with Recovery Key</string>
+    <string name="lock_recovery_dialog_desc">Enter your offline Recovery Key and choose a new 6-digit PIN.</string>
+    <string name="lock_recovery_new_pin_label">New PIN (6 digits)</string>
+    <string name="lock_recovery_confirm_btn">Unlock &amp; Reset</string>
+    <string name="biometric_prompt_title">CryptoCare Biometric Unlock</string>
+    <string name="biometric_prompt_subtitle">Verify your identity to unlock the Keystore hardware key</string>
+    <string name="biometric_prompt_negative">Use PIN</string>
+    <string name="biometric_fallback_pin_msg">Enter your 6-digit PIN.</string>
+    <string name="biometric_cipher_null_msg">Biometric crypto object not returned by the system. Use your PIN.</string>
+    <string name="biometric_cancelled_msg">Authentication cancelled</string>
+    <string name="biometric_strong_unavailable_msg">Strong hardware biometrics unavailable or not configured. Use your 6-digit PIN.</string>
+
+    <!-- Emergency 112 View -->
+    <string name="emergency_back_cd">Back</string>
+    <string name="emergency_header_title">EMERGENCY ICE CARD</string>
+    <string name="emergency_lang_switch_btn">EN → IT</string>
+    <string name="emergency_anonymization_notice">GDPR Art. 5(1)(c) Anonymized View: Name, Tax ID, Health Card, Address &amp; Reports are strictly hidden.</string>
+    <string name="emergency_no_data">No emergency profile data available.</string>
+    <string name="emergency_blood_group_label">BLOOD GROUP / Rh</string>
+    <string name="emergency_birth_year_label">BIRTH YEAR</string>
+    <string name="emergency_implanted_devices_title">IMPLANTED DEVICES (MRI CHECK)</string>
+    <string name="emergency_critical_allergies_title">CRITICAL ALLERGIES</string>
+    <string name="emergency_none_reported">None reported</string>
+    <string name="emergency_life_conditions_title">LIFE-THREATENING CONDITIONS</string>
+    <string name="emergency_critical_meds_title">CRITICAL MEDICATIONS</string>
+    <string name="emergency_no_critical_meds">None reported</string>
+    <string name="emergency_ice_contacts_title">ICE EMERGENCY CONTACTS (ANONYMIZED)</string>
+    <string name="emergency_no_ice_contacts">No ICE contacts saved</string>
+    <string name="emergency_ice_contact_fallback">ICE Contact %1$d</string>
+    <string name="emergency_call_112_btn">CALL EMERGENCY 112</string>
+    <string name="emergency_tab_minor">Minor Dependent Emergency</string>
+    <string name="emergency_tab_holder">Primary Holder Emergency</string>
+
+    <!-- Health Record Dashboard -->
+    <string name="filter_all">All</string>
+    <string name="filter_admin">Administrative</string>
+    <string name="filter_clinical">Clinical Summary</string>
+    <string name="filter_therapies">Therapies</string>
+    <string name="filter_vaccines">Vaccines</string>
+    <string name="filter_documents">Reports</string>
+    <string name="filter_vitals">Vitals</string>
+    <string name="filter_donation_ice">Donation &amp; ICE</string>
+    <string name="dashboard_search_placeholder">Search drugs, reports, allergies, exemptions...</string>
+    <string name="dashboard_clear_search_cd">Clear search</string>
+    <string name="dashboard_open_wizard_cd">Open Compilation Wizard</string>
+    <string name="dashboard_wizard_chip">Wizard</string>
+    <string name="dashboard_wizard_banner_title">Guided Compilation (%1$d/%2$d)</string>
+    <string name="dashboard_wizard_banner_skip">Skip / Hide</string>
+    <string name="dashboard_wizard_banner_complete">All 6 core areas for %1$s have data. You can reopen the guided wizard anytime to add or update entries.</string>
+    <string name="dashboard_wizard_banner_incomplete">Fill in IDs, allergies, medications, vitals, and ICE contacts step by step for %1$s. Every step is optional and skippable.</string>
+    <string name="dashboard_wizard_btn_start">Start Compilation Wizard</string>
+    <string name="dashboard_wizard_btn_update">Update via Guided Wizard</string>
+    <string name="dashboard_wizard_btn_resume">Resume Wizard (%1$d/%2$d)</string>
+    <string name="dashboard_glossary_banner">Unsure about medical or SSN terms (TEAM, NRE, SpO2, DAT)? Tap (?) next to fields or open the Glossary.</string>
+
+    <string name="section_admin_title">1. Administrative &amp; Care Details</string>
+    <string name="admin_cf_label">Tax Code (Codice Fiscale)</string>
+    <string name="admin_team_label">Health Card (TEAM)</string>
+    <string name="admin_team_value">%1$s (Exp: %2$s)</string>
+    <string name="admin_asl_label">Local Health Authority (ASL)</string>
+    <string name="admin_mmg_label">GP / Pediatrician (MMG/PLS)</string>
+    <string name="admin_hours_value">Hours: %1$s</string>
+    <string name="admin_exemptions_title">Ticket Exemption Codes</string>
+    <string name="admin_add_exemption_btn">+ Exemption</string>
+    <string name="admin_no_exemptions">No exemptions recorded.</string>
+    <string name="admin_exemption_row">• [%1$s] %2$s (Exp: %3$s)</string>
+    <string name="admin_delete_exemption_cd">Delete exemption</string>
+    <string name="banner_exemption_removed">Exemption removed</string>
+
+    <string name="section_clinical_title">2. Clinical Profile &amp; History</string>
+    <string name="clinical_action_anamnesis">History</string>
+    <string name="clinical_blood_group_label">Blood Group / Rh</string>
+    <string name="clinical_chronic_label">Chronic Conditions</string>
+    <string name="clinical_past_surgeries_label">Past Conditions / Surgeries</string>
+    <string name="clinical_family_history_label">Family History</string>
+    <string name="clinical_allergies_title">Allergies &amp; Intolerances</string>
+    <string name="clinical_add_allergy_btn">+ Allergy</string>
+    <string name="clinical_no_allergies">No allergies recorded.</string>
+    <string name="clinical_delete_allergy_cd">Remove allergy</string>
+    <string name="banner_allergy_removed">Allergy removed</string>
+    <string name="clinical_devices_title">Implanted Devices &amp; Prostheses</string>
+    <string name="clinical_add_device_btn">+ Device</string>
+    <string name="clinical_device_mri_tag"> [MRI ALERT]</string>
+    <string name="clinical_delete_device_cd">Remove device</string>
+    <string name="banner_device_removed">Device removed</string>
+
+    <string name="section_therapies_title">3. Medications &amp; Supplements</string>
+    <string name="therapies_add_btn">+ Drug</string>
+    <string name="therapies_empty">No medications recorded.</string>
+    <string name="therapies_lifesaving_tag"> [CRITICAL]</string>
+    <string name="therapies_notes_prefix">Notes: %1$s</string>
+    <string name="therapies_delete_cd">Delete medication</string>
+    <string name="banner_therapy_removed">Medication removed</string>
+
+    <string name="section_vaccines_title">4. Vaccination Record</string>
+    <string name="vaccines_add_btn">+ Vaccine</string>
+    <string name="vaccines_empty">No vaccinations recorded.</string>
+    <string name="vaccines_mandatory_tag">(Mandatory)</string>
+    <string name="vaccines_optional_tag">(Optional)</string>
+    <string name="vaccines_administered">Administered: %1$s</string>
+    <string name="vaccines_booster_suffix"> • Booster: %1$s</string>
+    <string name="vaccines_delete_cd">Delete vaccine</string>
+    <string name="banner_vaccine_removed">Vaccination removed</string>
+
+    <string name="section_documents_title">5. Medical Reports &amp; Documents</string>
+    <string name="documents_add_btn">+ Report</string>
+    <string name="documents_empty">No reports found.</string>
+
+    <string name="section_vitals_title">6. Vitals &amp; Symptoms Log</string>
+    <string name="vitals_add_btn">+ Measurement</string>
+    <string name="vitals_legend_label">Legend:</string>
+    <string name="vitals_legend_pa_fc">BP/HR</string>
+    <string name="vitals_legend_glucose">Glucose</string>
+    <string name="vitals_legend_spo2_bmi">SpO2/BMI</string>
+    <string name="vitals_empty">No vital signs recorded. Add blood pressure, glucose, weight, or SpO2.</string>
+    <string name="vitals_bmi_fmt"> • BMI %1$.1f</string>
+    <string name="vitals_row_fmt">• [%1$s] BP: %2$s/%3$s | HR: %4$s | Gluc: %5$s | SpO2: %6$s%%%7$s%8$s</string>
+    <string name="vitals_chart_title">Blood Pressure Trend (mmHg)</string>
+
+    <string name="section_donation_ice_title">7. Wishes, Organ Donation &amp; ICE Contacts</string>
+    <string name="donation_edit_btn">Edit Wishes</string>
+    <string name="donation_organs_label">Organ / Tissue Donation</string>
+    <string name="donation_card_ref_label">Donor Card Ref</string>
+    <string name="donation_dat_notes_label">Advance Directives</string>
+    <string name="ice_section_title">ICE Contacts (Emergency)</string>
+    <string name="ice_add_btn">+ ICE</string>
+    <string name="ice_delete_cd">Remove ICE</string>
+    <string name="banner_ice_removed">ICE contact removed</string>
+
+    <!-- Health Record Banners & Dialogs -->
+    <string name="banner_admin_saved">Administrative data saved.</string>
+    <string name="banner_exemption_added">Exemption added.</string>
+    <string name="banner_allergy_added">Allergy added.</string>
+    <string name="banner_device_added">Device added.</string>
+    <string name="banner_therapy_added">Medication added.</string>
+    <string name="banner_vaccine_added">Vaccination added.</string>
+    <string name="banner_document_archived">Report archived.</string>
+    <string name="banner_vital_saved">Vital measurement recorded.</string>
+    <string name="banner_ice_saved">ICE contact saved.</string>
+    <string name="banner_clinical_updated">Clinical profile updated.</string>
+    <string name="banner_donation_saved">Wishes and directives saved.</string>
+
+    <string name="dialog_add_ice_title">Add ICE Contact</string>
+    <string name="dialog_ice_role_anonymized">Role (anonymized in emergency)</string>
+    <string name="dialog_ice_phone_hint">Phone number (e.g. +39 000 0000000)</string>
+    <string name="dialog_edit_clinical_title">Edit Clinical Profile</string>
+    <string name="dialog_chronic_list_label">Chronic conditions:</string>
+    <string name="dialog_add_chronic_label">Add condition</string>
+    <string name="dialog_family_history_input">Family history (comma-separated)</string>
+    <string name="dialog_edit_donation_title">Organ Donation &amp; Advance Directives</string>
+    <string name="dialog_donation_declaration_label">Declaration status</string>
+    <string name="dialog_donation_card_ref_input">Donor Card Reference (AIDO / ID)</string>
+    <string name="dialog_dat_notes_input">Advance Directive Notes</string>
+
+    <string name="dialog_admin_title">Administrative &amp; GP/Pediatrician</string>
+    <string name="dialog_cf_input">Tax Code (16 chars)</string>
+    <string name="dialog_team_input">Health Card Number (TEAM)</string>
+    <string name="dialog_team_exp_input">TEAM Expiration</string>
+    <string name="dialog_asl_input">Health Authority / District</string>
+    <string name="dialog_mmg_input">Doctor (GP) / Pediatrician</string>
+    <string name="dialog_mmg_phone_input">Clinic Phone</string>
+    <string name="dialog_mmg_hours_input">Clinic Hours</string>
+
+    <string name="dialog_exemption_title">Add Ticket Exemption</string>
+    <string name="dialog_exemption_code_input">Code (e.g. E01, 026, 048)</string>
+    <string name="dialog_exemption_desc_input">Condition / income description</string>
+    <string name="dialog_exemption_exp_input">Exemption expiration</string>
+
+    <string name="dialog_allergy_title">New Allergy / Intolerance</string>
+    <string name="dialog_allergy_allergen_input">Allergen (pick or type)</string>
+    <string name="dialog_allergy_cat_input">Allergen category</string>
+    <string name="dialog_allergy_severity_label">Clinical severity:</string>
+    <string name="dialog_allergy_reaction_input">Observed clinical reaction</string>
+
+    <string name="dialog_device_title">Implanted Device / Prosthesis</string>
+    <string name="dialog_device_name_input">Device name (pick or type)</string>
+    <string name="dialog_device_lot_input">Model / Lot</string>
+    <string name="dialog_device_mri_checkbox">Show MRI ALERT in Emergency Mode</string>
+
+    <string name="dialog_medication_title">New Medication / Supplement</string>
+    <string name="dialog_medication_drug_input">Medication name</string>
+    <string name="dialog_medication_ingredient_input">Active ingredient</string>
+    <string name="dialog_medication_dosage_input">Dosage (e.g. 1 tablet)</string>
+    <string name="dialog_medication_schedule_input">Schedule / Timing</string>
+    <string name="dialog_medication_notes_input">Notes or adverse effects</string>
+    <string name="dialog_medication_critical_checkbox">Life-saving / critical drug (e.g. anticoagulant, insulin)</string>
+
+    <string name="dialog_vaccine_title">New Vaccination</string>
+    <string name="dialog_vaccine_name_input">Vaccine name</string>
+    <string name="dialog_vaccine_date_input">Administration date</string>
+    <string name="dialog_vaccine_booster_input">Booster due date (optional)</string>
+    <string name="dialog_vaccine_mandatory_checkbox">Mandatory vaccination</string>
+
+    <string name="dialog_document_title">Archive Medical Report / Document</string>
+    <string name="dialog_document_title_input">Report title</string>
+    <string name="dialog_document_specialty_input">Medical specialty</string>
+    <string name="dialog_document_type_input">Document type</string>
+    <string name="dialog_document_date_input">Report date</string>
+    <string name="dialog_document_facility_input">Facility / Doctor</string>
+    <string name="dialog_document_summary_input">Report summary / findings (searchable)</string>
+    <string name="dialog_document_archive_btn">Archive</string>
+    <string name="dialog_document_default_specialty">Cardiology</string>
+
+    <string name="dialog_vital_title">Record Vital Signs</string>
+    <string name="dialog_vital_sys_input">Systolic BP (50-260)</string>
+    <string name="dialog_vital_dia_input">Diastolic BP (30-160)</string>
+    <string name="dialog_vital_hr_input">HR bpm (25-240)</string>
+    <string name="dialog_vital_glucose_input">Glucose (20-600)</string>
+    <string name="dialog_vital_weight_input">Weight kg</string>
+    <string name="dialog_vital_height_input">Height cm</string>
+    <string name="dialog_vital_spo2_input">SpO2 %% (50-100)</string>
+    <string name="dialog_vital_temp_input">Temp °C (33-43)</string>
+    <string name="dialog_vital_notes_input">Symptoms / Acute episodes</string>
+    <string name="validator_label_sys">Systolic BP</string>
+    <string name="validator_label_dia">Diastolic BP</string>
+    <string name="validator_label_sys_short">Sys BP</string>
+    <string name="validator_label_dia_short">Dia BP</string>
+    <string name="validator_label_hr">HR</string>
+    <string name="validator_label_glucose">Glucose</string>
+    <string name="validator_label_weight">Weight</string>
+    <string name="validator_label_height">Height</string>
+    <string name="validator_label_spo2">SpO2</string>
+    <string name="validator_label_temp">Temp.</string>
+    <string name="validator_label_pa">BP</string>
+
+    <!-- Health Record Compilation Wizard -->
+    <string name="wizard_step_admin">IDs &amp; Doctor</string>
+    <string name="wizard_step_clinical">Blood &amp; Conditions</string>
+    <string name="wizard_step_allergies">Allergies &amp; Devices</string>
+    <string name="wizard_step_therapies">Active Therapies</string>
+    <string name="wizard_step_vitals">Vitals &amp; Vaccines</string>
+    <string name="wizard_step_ice">ICE &amp; Exemptions</string>
+    <string name="wizard_header_title">Guided Wizard • %1$s</string>
+    <string name="wizard_header_step">Step %1$d of %2$d — %3$s</string>
+    <string name="wizard_skip_all_btn">Skip all</string>
+    <string name="wizard_prev_step_cd">Previous step</string>
+    <string name="wizard_skip_step_btn">Skip step</string>
+    <string name="wizard_save_continue_btn">Save &amp; continue</string>
+    <string name="wizard_save_finish_btn">Save &amp; finish</string>
+    <string name="wizard_saved_banner">Guided setup saved for %1$s.</string>
+    <string name="wizard_step0_hint">Enter your health IDs and primary care doctor. You can skip this step and complete it later.</string>
+    <string name="wizard_team_20_label">Health Card TEAM Number (20 digits)</string>
+    <string name="wizard_chronic_add_label">Add chronic condition</string>
+    <string name="wizard_family_history_hint">Family history (e.g. Diabetes, Heart disease)</string>
+    <string name="wizard_allergies_registered">Recorded allergies (%1$d):</string>
+    <string name="wizard_new_allergy_label">New allergy / intolerance</string>
+    <string name="wizard_category_label">Category</string>
+    <string name="wizard_reaction_label">Observed reaction</string>
+    <string name="wizard_add_allergy_to_list">+ Add Allergy to list</string>
+    <string name="wizard_devices_registered">Implanted devices (%1$d):</string>
+    <string name="wizard_new_device_label">New device / prosthesis</string>
+    <string name="wizard_mri_alert_emergency">MRI alert in emergency</string>
+    <string name="wizard_therapies_registered">Recorded active therapies (%1$d):</string>
+    <string name="wizard_drug_name_hint">Drug name (pick or type)</string>
+    <string name="wizard_dosage_label">Dosage</string>
+    <string name="wizard_critical_drug">Life-saving / critical drug</string>
+    <string name="wizard_add_another_drug">+ Add another drug</string>
+    <string name="wizard_first_vitals_label">Initial vital signs reading (optional):</string>
+    <string name="wizard_sys_short">Sys BP</string>
+    <string name="wizard_dia_short">Dia BP</string>
+    <string name="wizard_hr_short">HR bpm</string>
+    <string name="wizard_glucose_short">Glucose</string>
+    <string name="wizard_spo2_short">SpO2 %%</string>
+    <string name="wizard_weight_short">Weight kg</string>
+    <string name="wizard_temp_short">Temp °C</string>
+    <string name="wizard_vaccine_optional">Vaccination (optional):</string>
+    <string name="wizard_ice_section_label">Emergency Contact (ICE):</string>
+    <string name="wizard_ice_role_label">ICE contact role</string>
+    <string name="wizard_ice_phone_label">ICE phone number</string>
+    <string name="wizard_organ_donation_label">Organ / Tissue Donation</string>
+    <string name="wizard_dat_notes_optional">Advance directive notes (optional)</string>
+    <string name="wizard_exemption_optional">Ticket Exemption (optional):</string>
+    <string name="wizard_exemption_code_hint">Exemption code (e.g. E01, 026)</string>
+    <string name="wizard_exemption_desc_label">Exemption description</string>
+
+    <!-- Appointments Calendar & Export/Share -->
+    <string name="calendar_fab_new">New Visit / Booking</string>
+    <string name="calendar_family_unified">Unified Family View</string>
+    <string name="calendar_only_profile">%1$s Only</string>
+    <string name="calendar_import_ics_btn">Import .ics</string>
+    <string name="calendar_export_btn">Export</string>
+    <string name="calendar_all_count">All (%1$d)</string>
+    <string name="calendar_empty_title">No appointments scheduled.</string>
+    <string name="calendar_empty_sub">Add a public CUP/SSN booking, private specialist visit, or exam.</string>
+    <string name="calendar_import_ics_success">Imported %1$d appointments from calendar (.ics).</string>
+    <string name="calendar_import_ics_empty">No valid .ics events found in selected file.</string>
+    <string name="calendar_notif_perm_granted">Notification permission granted. You can receive local reminders.</string>
+    <string name="calendar_notif_perm_denied">Notification permission denied: you can still export events to calendar (.ics).</string>
+    <string name="calendar_notif_reminder_title">Reminder: %1$s</string>
+    <string name="calendar_notif_body_dt">%1$s (%2$s)</string>
+    <string name="calendar_notif_body_cup"> • CUP: %1$s</string>
+    <string name="calendar_notif_body_prep"> • Prep: %1$s</string>
+    <string name="calendar_notif_sent">Local reminder notification sent!</string>
+    <string name="calendar_notif_check_perm">Check notification permissions.</string>
+    <string name="calendar_date_time_line">Date &amp; time: %1$s • %2$s</string>
+    <string name="calendar_cup_nre_line">CUP: %1$s  |  NRE: %2$s</string>
+    <string name="calendar_facility_line">Facility: %1$s (%2$s)</string>
+    <string name="calendar_ticket_line">Copay/Exemption: %1$s</string>
+    <string name="calendar_specialist_line">Specialist: %1$s — %2$s</string>
+    <string name="calendar_clinic_line">Clinic: %1$s • Tel: %2$s</string>
+    <string name="calendar_cost_line">Estimated cost: %1$s</string>
+    <string name="calendar_prep_checklist_title">Exam Preparation Checklist:</string>
+    <string name="calendar_export_ics_btn">Calendar (.ics)</string>
+    <string name="calendar_notify_btn">Remind</string>
+    <string name="calendar_delete_cd">Delete appointment</string>
+    <string name="dialog_appt_title">New Medical Appointment</string>
+    <string name="dialog_appt_visit_title">Visit / exam title</string>
+    <string name="dialog_appt_datetime_label">Appointment date &amp; time</string>
+    <string name="dialog_appt_category_label">Booking category:</string>
+    <string name="dialog_appt_cup_code">CUP Booking Code</string>
+    <string name="dialog_appt_nre_code">Electronic Prescription (NRE)</string>
+    <string name="dialog_appt_facility">Hospital / Health District</string>
+    <string name="dialog_appt_department">Department / Clinic</string>
+    <string name="dialog_appt_ticket">Copay / Exemption</string>
+    <string name="dialog_appt_specialist">Specialist Name</string>
+    <string name="dialog_appt_specialty">Specialty</string>
+    <string name="dialog_appt_address">Clinic / Address</string>
+    <string name="dialog_appt_sec_phone">Reception Phone</string>
+    <string name="dialog_appt_cost">Estimated cost (€)</string>
+    <string name="dialog_appt_recurrence">Recurrence:</string>
+    <string name="dialog_appt_prep_label">Exam preparation (semicolon-separated)</string>
+    <string name="dialog_appt_default_prep">Bring NRE prescription and previous reports</string>
+    <string name="dialog_appt_reminders_label">Multiple reminders (.ics &amp; notifications):</string>
+    <string name="dialog_appt_rem_7d">7 d</string>
+    <string name="dialog_appt_rem_24h">24 h</string>
+    <string name="dialog_appt_rem_2h">2 h</string>
+
+    <string name="share_add_to_calendar">Add to Calendar</string>
+    <string name="share_export_ics">Export calendar event (.ics)</string>
+    <string name="notif_channel_name">Visit &amp; Exam Reminders</string>
+    <string name="notif_channel_desc">Encrypted local notifications for CUP bookings, specialists, and vaccinations</string>
+
+    <!-- Local LLM Assistant Screen & Service -->
+    <string name="assistant_disabled_title">Local AI Assistant Disabled</string>
+    <string name="assistant_disabled_desc">You have not enabled optional consent for the 100% Offline Local Health Assistant (Art. 7 GDPR &amp; Reg. EU 2024/1689). Your data remains encrypted in Records.</string>
+    <string name="assistant_enable_btn">Enable Offline Assistant</string>
+    <string name="assistant_quick_prompt_1">Prepare clinical summary for next visit</string>
+    <string name="assistant_quick_prompt_2">Add severe Penicillin allergy</string>
+    <string name="assistant_quick_prompt_3">Add blood pressure 125/80</string>
+    <string name="assistant_quick_prompt_4">Add medication Eutirox</string>
+    <string name="assistant_quick_prompt_5">What upcoming CUP or specialist appointments do I have?</string>
+    <string name="assistant_quick_prompt_6">Check allergies, exemptions and active medications</string>
+    <string name="assistant_ai_act_badge_cd">Offline AI Act Compliance</string>
+    <string name="assistant_offline_header">100%% Offline • %1$s</string>
+    <string name="assistant_ai_act_header_sub">AI Act Art. 50: passive support, no diagnosis</string>
+    <string name="assistant_filter_sections_cd">Filter record sections (%1$d)</string>
+    <string name="assistant_ai_act_info_cd">AI Act compliance notice</string>
+    <string name="assistant_manage_models_cd">Manage or download local models</string>
+    <string name="assistant_included_sections">Included sections (%1$d/%2$d) for %3$s:</string>
+    <string name="assistant_welcome_title">Offline Assistant — %1$s</string>
+    <string name="assistant_welcome_desc">Query on-device data or ask to add entries (e.g. \"Add allergy...\", \"Add pressure 125/80\"). Every entry requires your confirmation before encrypted saving.</string>
+    <string name="assistant_saved_chip">Saved to %1$s\'s record</string>
+    <string name="assistant_open_form_btn">Open form: %1$s</string>
+    <string name="assistant_confirm_save_btn">Confirm &amp; Save</string>
+    <string name="assistant_edit_btn">Edit</string>
+    <string name="assistant_thinking">Processing locally offline...</string>
+    <string name="assistant_input_placeholder">Ask or add data for %1$s...</string>
+    <string name="assistant_send_cd">Send offline query</string>
+    <string name="assistant_ai_act_dialog_title">%1$s Compliance</string>
+    <string name="assistant_ice_dialog_title">Emergency Contact (ICE)</string>
+    <string name="assistant_ice_relation_input">Name / Relationship</string>
+    <string name="assistant_ice_phone_input">Phone number</string>
+    <string name="assistant_chronic_dialog_title">Add Chronic Condition</string>
+    <string name="assistant_chronic_input_label">Chronic condition</string>
+    <string name="assistant_banner_allergy_added">Allergy \'%1$s\' added.</string>
+    <string name="assistant_banner_med_saved">Medication \'%1$s\' saved.</string>
+    <string name="assistant_banner_vital_saved">Vital signs saved.</string>
+    <string name="assistant_banner_exemption_added">Exemption %1$s added.</string>
+    <string name="assistant_banner_vaccine_saved">Vaccination \'%1$s\' saved.</string>
+    <string name="assistant_banner_device_added">Device \'%1$s\' added.</string>
+    <string name="assistant_banner_chronic_saved">Condition \'%1$s\' saved.</string>
+
+    <string name="assistant_sec_anamnesis">Clinical Profile &amp; Allergies</string>
+    <string name="assistant_sec_therapies">Drug Therapies</string>
+    <string name="assistant_sec_admin">Exemptions &amp; GP/Ped</string>
+    <string name="assistant_sec_documents">Reports &amp; Documents</string>
+    <string name="assistant_sec_vitals">Vital Signs</string>
+    <string name="assistant_sec_appointments">CUP / Specialist Appointments</string>
+
+    <string name="assistant_form_allergy">New Allergy / Intolerance</string>
+    <string name="assistant_form_medication">New Therapy / Medication</string>
+    <string name="assistant_form_vital">New Vital Signs</string>
+    <string name="assistant_form_exemption">New Ticket Exemption</string>
+    <string name="assistant_form_vaccination">New Vaccination</string>
+    <string name="assistant_form_device">New Implanted Device</string>
+    <string name="assistant_form_appointment">New Medical Appointment</string>
+    <string name="assistant_form_ice">New ICE Emergency Contact</string>
+    <string name="assistant_form_clinical">Chronic Condition</string>
+
+    <string name="ai_act_regulation_ref">Regulation (EU) 2024/1689 (EU AI Act)</string>
+    <string name="ai_act_risk_classification">Limited-risk / passive organizational support system. NOT a medical device (MDR EU 2017/745) and NOT a high-risk diagnosis/triage AI system (AI Act Annex III).</string>
+    <string name="ai_act_transparency_art50">Transparency (Art. 50 AI Act): you are interacting with a 100% offline automated assistant. Each answer explicitly states the active local engine and the record sections consulted.</string>
+    <string name="ai_act_human_oversight_art14">Human Oversight (Art. 14 AI Act): summaries and assisted entries solely support the user; no change is saved without your explicit human confirmation.</string>
+    <string name="ai_act_air_gapped">100% Offline Processing (Air-Gapped): no open network ports, no external server URLs, and 0 bytes of health data sent outside the device during queries.</string>
+
+    <!-- Local LLM Service Responses -->
+    <string name="llm_engine_offline_label">100%% Offline • %1$s</string>
+    <string name="llm_engine_fallback_label">100%% Offline • %1$s (fallback)</string>
+    <string name="llm_notice_art14">Art. 14 AI Act (Human Oversight): verify detected fields and tap \'Confirm &amp; Save\' or \'Edit\'.</string>
+    <string name="llm_source_assisted_input">Local Assisted Entry</string>
+    <string name="llm_notice_art50">Art. 50 AI Act: Output generated offline from your local data — not medical advice.</string>
+    <string name="llm_action_header">OFFLINE ASSISTED ENTRY — %1$s</string>
+    <string name="llm_action_source_line">[Source: Local Assisted Entry]</string>
+    <string name="llm_action_allergy_intro">I prepared the new allergy entry for the health record:</string>
+    <string name="llm_action_allergy_allergen">• Allergen: %1$s</string>
+    <string name="llm_action_allergy_cat">• Category: %1$s</string>
+    <string name="llm_action_allergy_sev">• Severity: %1$s</string>
+    <string name="llm_action_allergy_react">• Reaction: %1$s</string>
+    <string name="llm_action_med_intro">I prepared the new medication therapy:</string>
+    <string name="llm_action_med_drug">• Drug: %1$s</string>
+    <string name="llm_action_med_ing">• Active ingredient: %1$s</string>
+    <string name="llm_action_med_dosage">• Dosage: %1$s</string>
+    <string name="llm_action_med_sched">• Schedule: %1$s</string>
+    <string name="llm_action_med_crit">• Classification: Life-saving / critical drug</string>
+    <string name="llm_action_vital_intro">I detected these vital signs:</string>
+    <string name="llm_action_vital_bp">• Blood Pressure: %1$s/%2$s mmHg</string>
+    <string name="llm_action_vital_hr">• Heart Rate: %1$d bpm</string>
+    <string name="llm_action_vital_glucose">• Blood Glucose: %1$d mg/dL</string>
+    <string name="llm_action_vital_spo2">• SpO2 Saturation: %1$d %%</string>
+    <string name="llm_action_vital_temp">• Temperature: %1$s °C</string>
+    <string name="llm_action_vital_weight">• Weight: %1$s kg</string>
+    <string name="llm_action_exemption_intro">I prepared the ticket exemption code:</string>
+    <string name="llm_action_exemption_code">• Code: %1$s</string>
+    <string name="llm_action_exemption_desc">• Description: %1$s</string>
+    <string name="llm_action_exemption_exp">• Expiration: %1$s</string>
+    <string name="llm_action_vac_intro">I prepared the new vaccination entry:</string>
+    <string name="llm_action_vac_name">• Vaccine: %1$s</string>
+    <string name="llm_action_vac_date">• Administration date: %1$s</string>
+    <string name="llm_action_vac_mandatory">• Mandatory schedule: %1$s</string>
+    <string name="llm_action_dev_intro">I prepared the implanted device entry:</string>
+    <string name="llm_action_dev_name">• Device: %1$s</string>
+    <string name="llm_action_dev_mri">• MRI Alert: %1$s</string>
+    <string name="llm_action_appt_intro">I prepared the new medical appointment:</string>
+    <string name="llm_action_appt_title">• Service: %1$s</string>
+    <string name="llm_action_appt_type">• Category: %1$s</string>
+    <string name="llm_action_appt_dt">• Date &amp; time: %1$s</string>
+    <string name="llm_action_ice_intro">I prepared the new ICE contact:</string>
+    <string name="llm_action_ice_rel">• Relationship: %1$s</string>
+    <string name="llm_action_ice_phone">• Phone: %1$s</string>
+    <string name="llm_action_chronic_intro">I prepared the chronic condition entry:</string>
+    <string name="llm_action_chronic_name">• Condition: %1$s</string>
+    <string name="llm_action_open_form_hint">To enter \'%1$s\' with full validation and guided pickers, open the guided form below or type full details directly in chat (e.g. \"Add severe Penicillin allergy\" or \"Add blood pressure 125/80\").</string>
+    <string name="llm_action_footer">— Processed locally (%1$s) • Confirm below to save in the encrypted vault.</string>
+    <string name="llm_ctx_profile">Profile: %1$s (%2$s, birth year %3$d)</string>
+    <string name="llm_ctx_mmg">- GP/Ped: %1$s %2$s</string>
+    <string name="llm_ctx_exemption_item">%1$s (%2$s, exp: %3$s)</string>
+    <string name="llm_ctx_exemptions">- Ticket exemptions: %1$s</string>
+    <string name="llm_ctx_blood">- Blood group: %1$s</string>
+    <string name="llm_ctx_allergies">- Allergies: %1$s</string>
+    <string name="llm_ctx_allergies_none">None recorded</string>
+    <string name="llm_ctx_chronic">- Chronic conditions: %1$s</string>
+    <string name="llm_ctx_devices">- Implanted devices: %1$s</string>
+    <string name="llm_ctx_therapies">- Active medications: %1$s</string>
+    <string name="llm_ctx_docs">- Recent reports: %1$s</string>
+    <string name="llm_ctx_vitals">- Latest vitals (%1$s): BP %2$s/%3$s mmHg, HR %4$s bpm, Glucose %5$s mg/dL, SpO2 %6$s%%</string>
+    <string name="llm_ctx_appts">- Upcoming appointments: %1$s</string>
+    <string name="llm_summary_title">CLINICAL SUMMARY FOR NEXT VISIT — %1$s (%2$d)</string>
+    <string name="llm_source_fmt">[Source: %1$s]</string>
+    <string name="llm_summary_blood">• Blood Group: %1$s</string>
+    <string name="llm_summary_allergies">• Critical/Known Allergies: %1$s</string>
+    <string name="llm_summary_chronic">• Chronic Conditions: %1$s</string>
+    <string name="llm_summary_mri_alerts">• MRI / DEVICE ALERT: %1$s</string>
+    <string name="llm_summary_active_meds">• Active Medications (%1$d):</string>
+    <string name="llm_summary_no_active_meds">  - No active medications</string>
+    <string name="llm_summary_latest_vitals">• Latest Vitals (%1$s): BP %2$s/%3$s mmHg | HR %4$s bpm | Glucose %5$s mg/dL</string>
+    <string name="llm_summary_recent_docs">• Recent reports to bring:</string>
+    <string name="llm_appts_title">CUP &amp; SPECIALIST SCHEDULE — %1$s</string>
+    <string name="llm_appts_excluded">The \'Appointments\' section is currently excluded from the selected context. Enable it above to inspect it.</string>
+    <string name="llm_appts_none">No upcoming appointments recorded for this profile.</string>
+    <string name="llm_appts_type">  Type: %1$s</string>
+    <string name="llm_appts_codes">  CUP: %1$s | NRE: %2$s | Copay: %3$s</string>
+    <string name="llm_appts_facility">  Facility: %1$s (%2$s)</string>
+    <string name="llm_appts_specialist">  Specialist: %1$s - %2$s</string>
+    <string name="llm_appts_prep">  Preparation: %1$s</string>
+    <string name="llm_check_title">ALLERGIES, EXEMPTIONS &amp; THERAPIES CHECK — %1$s</string>
+    <string name="llm_check_no_allergies">• No allergies recorded.</string>
+    <string name="llm_check_no_exemptions">• No exemption codes recorded.</string>
+    <string name="llm_check_exemption_item">• Code %1$s: %2$s (Exp: %3$s)</string>
+    <string name="llm_check_no_meds">• No active medications.</string>
+    <string name="llm_check_med_crit"> [CRITICAL/LIFE-SAVING]</string>
+    <string name="llm_vitals_title">VITAL SIGNS TREND — %1$s</string>
+    <string name="llm_vitals_excluded">The \'Vital Signs\' section is excluded from the selected context.</string>
+    <string name="llm_vitals_none">No vital signs recorded for this profile.</string>
+    <string name="llm_vitals_latest">• Latest reading (%1$s): BP %2$s/%3$s mmHg | HR %4$s bpm | Glucose %5$s mg/dL | SpO2 %6$s%%</string>
+    <string name="llm_vitals_avg_bp">• Average BP (%1$d readings): %2$d/%3$d mmHg</string>
+    <string name="llm_vitals_avg_glu">• Average glucose (%1$d readings): %2$d mg/dL</string>
+    <string name="llm_docs_title">REPORTS &amp; VACCINATIONS SEARCH — %1$s</string>
+    <string name="llm_docs_excluded">The \'Reports &amp; Documents\' section is excluded from the selected context.</string>
+    <string name="llm_docs_none">No reports saved.</string>
+    <string name="llm_docs_vacs_header">Recorded vaccinations:</string>
+    <string name="llm_docs_vac_booster"> — Booster: %1$s</string>
+    <string name="llm_default_title">LOCAL SUMMARY SHEET — %1$s (%2$s)</string>
+    <string name="llm_default_source">[Source: Selected sections: %1$s]</string>
+    <string name="llm_default_tip">Tip: you can request summaries or add data by typing e.g. \'Add severe Penicillin allergy\', \'Add pressure 125/80\', or \'Add medication Eutirox\'.</string>
+    <string name="llm_analyze_footer">— Processed locally (%1$s) • AI Act Notice: always verify original records with your doctor.</string>
+    <string name="llm_ice_default_rel">ICE Relative</string>
+    <string name="llm_exemption_default_desc">Exemption code %1$s</string>
+    <string name="llm_default_dosage">1 tablet</string>
+
+    <!-- Local Models & System Requirements -->
+    <string name="model_builtin_name">Built-in Offline Clinical Engine</string>
+    <string name="model_builtin_quant">Deterministic • Zero Download</string>
+    <string name="model_builtin_license">Built into CryptoCare</string>
+    <string name="model_builtin_desc">100% offline structured search and summary engine already bundled in the app. Reads from the encrypted vault with zero network connections.</string>
+    <string name="model_llama_desc">Compact open-weights model optimized for smartphones with at least 3-4 GB RAM and 64-bit CPU.</string>
+    <string name="model_qwen_desc">High-fidelity multilingual Italian/English model for structured local summaries of reports and therapies.</string>
+    <string name="model_gemma_desc">Advanced 4-bit quantized 2B model for devices with at least 5-6 GB RAM and ample free storage.</string>
+    <string name="model_custom_quant">Imported local file</string>
+    <string name="model_custom_license">User imported</string>
+    <string name="model_custom_desc">Offline model manually imported from device storage (%1$s).</string>
+    <string name="model_custom_label">%1$s (Local)</string>
+    <string name="model_err_requirements">System requirements not met — %1$s</string>
+    <string name="model_err_incompatible">incompatible device</string>
+    <string name="model_err_no_url">Model has no download URL.</string>
+    <string name="model_err_invalid_name">Invalid filename.</string>
+    <string name="model_err_http">Download failed (HTTP %1$d). Check your connection or import a local .gguf/.task file.</string>
+    <string name="model_err_empty_body">Empty response from weights repository.</string>
+    <string name="model_err_offline">Device offline or download interrupted (%1$s). You can keep using the Built-in Offline Engine or import a local file.</string>
+    <string name="model_err_unsupported_ext">Unsupported format: select an offline weights file (.gguf, .task, .bin, or .tflite).</string>
+    <string name="model_err_cannot_open">Unable to open selected file.</string>
+    <string name="model_err_empty_file">Selected file is empty.</string>
+
+    <string name="sysreq_unknown_abi">unknown</string>
+    <string name="sysreq_ready_title">Ready locally</string>
+    <string name="sysreq_ready_detail">Requires no download or extra hardware requirements.</string>
+    <string name="sysreq_storage_title">Free Storage</string>
+    <string name="sysreq_storage_detail">Available %1$s • Required min. %2$s (~%3$d MB weights + margin)</string>
+    <string name="sysreq_ram_title">RAM Memory</string>
+    <string name="sysreq_ram_detail">Total %1$s (free %2$d MB)%3$s • Min %4$s (recommended %5$s)</string>
+    <string name="sysreq_cpu_title">Processor &amp; 64-bit ABI</string>
+    <string name="sysreq_cpu_detail">%1$s • %2$d cores (%3$s)</string>
+    <string name="sysreq_cpu_64bit">64-bit supported</string>
+    <string name="sysreq_cpu_32bit">32-bit only</string>
+    <string name="sysreq_os_title">Android OS Version</string>
+    <string name="sysreq_os_detail">API %1$d • Required API %2$d+</string>
+    <string name="sysreq_net_title">Download Network</string>
+    <string name="sysreq_net_offline">Device offline: connect to the Internet to download weights (~%1$d MB).</string>
+    <string name="sysreq_net_metered">Metered / cellular network detected: Wi-Fi recommended for ~%1$d MB.</string>
+    <string name="sysreq_net_wifi">Wi-Fi / unmetered connection active for initial download.</string>
+
+    <!-- Privacy, Accessibility & GDPR Center -->
+    <string name="privacy_file_empty_error">The selected file is empty or unreadable.</string>
+    <string name="privacy_a11y_title">Accessibility &amp; Readability (WCAG)</string>
+    <string name="privacy_a11y_desc">Customize text size, high contrast, button touch targets, and animations.</string>
+    <string name="privacy_a11y_font_label">Text size:</string>
+    <string name="privacy_a11y_font_std">Standard</string>
+    <string name="privacy_a11y_font_large">Large</string>
+    <string name="privacy_a11y_font_xlarge">Very large</string>
+    <string name="privacy_a11y_font_extra">Extra</string>
+    <string name="privacy_a11y_contrast_title">High Contrast (WCAG AAA)</string>
+    <string name="privacy_a11y_contrast_sub">Maximizes color contrast of text, borders, and clinical cards.</string>
+    <string name="privacy_a11y_targets_title">Enlarged Touch Targets (≥ 58 dp)</string>
+    <string name="privacy_a11y_targets_sub">Increases minimum height of primary buttons for easier tapping.</string>
+    <string name="privacy_a11y_motion_title">Reduce Animations</string>
+    <string name="privacy_a11y_motion_sub">Disables animated transitions between steps and panels.</string>
+    <string name="privacy_a11y_theme_label">Appearance Theme:</string>
+
+    <string name="privacy_llm_title">Offline Local LLM &amp; AI Act (Reg. EU 2024/1689)</string>
+    <string name="privacy_llm_ai_act_box_title">EU AI Act &amp; Privacy by Design Compliance</string>
+    <string name="privacy_sys_caps_title">Detected Device Requirements</string>
+    <string name="privacy_refresh_btn">Refresh</string>
+    <string name="privacy_net_offline">Offline</string>
+    <string name="privacy_net_wifi">Wi-Fi / Unmetered</string>
+    <string name="privacy_net_mobile">Mobile Network (metered)</string>
+    <string name="privacy_sys_caps_summary">• RAM: %1$s total (%2$d MB free)%3$s\n• Free storage: %4$s\n• CPU: %5$s (%6$d cores • %7$s) • Android API %8$d\n• Current network: %9$s</string>
+    <string name="privacy_llm_select_prompt">Select, verify requirements, and download a model on-device (zero servers):</string>
+    <string name="privacy_import_local_model_btn">Import Model from Local File (.gguf / .task / .bin)</string>
+
+    <string name="privacy_wizard_title">Health Record Compilation Wizard</string>
+    <string name="privacy_wizard_banner_toggle">Show guide banner in Records</string>
+    <string name="privacy_wizard_banner_sub">Shows or hides the progress and quick-start card to fill data step by step.</string>
+    <string name="privacy_wizard_launch_btn">Launch Wizard for %1$s</string>
+
+    <string name="privacy_consents_title">Consent Management &amp; Withdrawal (Art. 7(3) GDPR)</string>
+    <string name="privacy_consent_emergency_title">Emergency Mode (Lock Screen)</string>
+    <string name="privacy_consent_emergency_sub">If disabled, the emergency card is immediately deleted.</string>
+    <string name="privacy_consent_llm_title">Local AI Assistant (100% Offline)</string>
+    <string name="privacy_consent_llm_sub">Strictly offline queries on saved data (AI Act Reg. EU 2024/1689).</string>
+    <string name="privacy_consent_bio_title">Local Biometric Unlock</string>
+    <string name="privacy_consent_bio_sub">Fingerprint / local device authentication.</string>
+    <string name="privacy_autolock_label">Auto-Lock Timer:</string>
+    <string name="privacy_autolock_1m">1m</string>
+    <string name="privacy_autolock_2m">2m</string>
+    <string name="privacy_autolock_5m">5m</string>
+
+    <string name="privacy_portability_title">Portability: Clinical Export &amp; Import (Art. 15 &amp; 20 GDPR)</string>
+    <string name="privacy_export_whole_family">Export entire Family Household (%1$d)</string>
+    <string name="privacy_export_single_profile">Export only: %1$s</string>
+    <string name="privacy_preview_json_title">Structured JSON Preview</string>
+    <string name="privacy_preview_fhir_title">HL7 FHIR R4 Bundle Preview</string>
+    <string name="privacy_preview_hl7_title">HL7 v2.x Preview</string>
+    <string name="privacy_btn_json">JSON</string>
+    <string name="privacy_btn_fhir">FHIR R4</string>
+    <string name="privacy_btn_hl7">HL7 v2</string>
+    <string name="privacy_import_hint">Import previously exported files (CryptoCare JSON, HL7 FHIR R4, HL7 v2.x, or .ics Calendar):</string>
+    <string name="privacy_import_clinical_btn">Import Data (JSON / FHIR R4 / HL7 v2 / .ics)</string>
+
+    <string name="privacy_enc_backup_title">Portable Encrypted Backup (.enc)</string>
+    <string name="privacy_enc_backup_desc">Export or restore the entire vault protected by AES-256-GCM encryption. Each .enc file can be decrypted using either your chosen password or your offline Recovery Key.</string>
+    <string name="privacy_export_enc_btn">Export .enc</string>
+    <string name="privacy_import_enc_btn">Import .enc</string>
+
+    <string name="privacy_audit_title">Consents &amp; Models Audit Log (Local)</string>
+    <string name="privacy_audit_empty">No events recorded.</string>
+
+    <string name="privacy_oblio_title">Right to Erasure (Art. 17 GDPR)</string>
+    <string name="privacy_delete_profile_btn">Delete Profile Data (%1$s)</string>
+    <string name="privacy_wipe_app_btn">Erase all application data</string>
+    <string name="privacy_license_title">Open Source License (MIT) &amp; Educational Disclaimer</string>
+    <string name="privacy_license_body">CryptoCare is an open-source educational project released under the MIT License (\"AS IS\", without warranty of any kind). It is not a medical device and does not replace EHR or 112/118. The author expressly disclaims any liability for misuse, improper operation, or data loss.</string>
+
+    <string name="privacy_share_export_chooser">Share / Save CryptoCare Export</string>
+    <string name="privacy_download_share_btn">Download / Share</string>
+    <string name="privacy_export_enc_dialog_title">Export Encrypted Backup (.enc)</string>
+    <string name="privacy_export_enc_dialog_desc">Choose a password (min 6 characters) to encrypt the portable AES-256-GCM file. The backup also includes a secure envelope for future recovery via your offline Recovery Key.</string>
+    <string name="privacy_export_enc_pwd_label">Password (min 6 chars)</string>
+    <string name="privacy_save_enc_chooser">Save CryptoCare Encrypted Backup (.enc)</string>
+    <string name="privacy_encrypt_export_btn">Encrypt &amp; Export</string>
+    <string name="privacy_import_enc_dialog_title">Decrypt Encrypted Backup (.enc)</string>
+    <string name="privacy_import_enc_method_label">Choose decryption method:</string>
+    <string name="privacy_import_enc_recovery_label">Offline Recovery Key (XXXX-XXXX-...)</string>
+    <string name="privacy_import_enc_pwd_label">Backup password</string>
+    <string name="privacy_import_enc_recovery_note">The recovery private key inside the .enc file is unlocked locally using your Recovery Key without a password.</string>
+    <string name="privacy_import_clinical_title">Import %1$s</string>
+    <string name="privacy_import_ics_note">Found appointments will be added to %1$s\'s calendar (skipping duplicates).</string>
+    <string name="privacy_import_profiles_note">You can merge clinical data into the active record (%1$s) avoiding duplicates, or add them as new family profile(s).</string>
+    <string name="privacy_import_ics_confirm">Import to Calendar</string>
+    <string name="privacy_import_merge_confirm">Merge into %1$s</string>
+    <string name="privacy_import_new_profiles_confirm">Add as New Profile(s)</string>
+    <string name="privacy_import_error_title">Import Failed</string>
+    <string name="privacy_delete_profile_dialog_title">Delete Profile %1$s?</string>
+    <string name="privacy_delete_profile_dialog_body">All clinical data, reports, and appointments for this member will be permanently erased (Art. 17 GDPR).</string>
+    <string name="privacy_delete_forever_btn">Delete Permanently</string>
+    <string name="privacy_wipe_dialog_body">All saved profiles, encrypted documents, downloaded local models, the emergency card, and app preferences will be removed from this device. This cannot be undone.</string>
+    <string name="privacy_wipe_confirm_word">ERASE</string>
+    <string name="privacy_wipe_confirm_label">Type ERASE to confirm</string>
+    <string name="privacy_wipe_execute_btn">Erase data</string>
+
+    <string name="privacy_req_dialog_title">Requirements Check — %1$s</string>
+    <string name="privacy_req_dialog_subtitle">Checking hardware, RAM, and storage before authorizing download (~%1$d MB):</string>
+    <string name="privacy_req_blocked_banner">Download blocked: device does not meet minimum requirements. Use the Built-in Offline Clinical Engine (0 MB) or free up space / check your connection.</string>
+    <string name="privacy_req_start_download">Start Offline Download</string>
+    <string name="privacy_req_insufficient">Insufficient Requirements</string>
+    <string name="privacy_req_retry">Re-check</string>
+
+    <string name="model_row_builtin_size">Built-in (0 MB)</string>
+    <string name="model_row_meta_fmt">%1$s • %2$s • %3$s</string>
+    <string name="model_row_badge_fail">Requirements not met</string>
+    <string name="model_row_badge_warn">Compatible with warnings</string>
+    <string name="model_row_badge_ok">Requirements OK</string>
+    <string name="model_row_reqs_line">Min reqs: RAM %1$s • Storage %2$s • 64-bit → %3$s</string>
+    <string name="model_row_activate_builtin">Activate Built-in Engine</string>
+    <string name="model_row_verify_blocked">Check Requirements (Blocked)</string>
+    <string name="model_row_verify_download">Check Requirements &amp; Download</string>
+    <string name="model_row_downloading">Downloading: %1$d MB%2$s</string>
+    <string name="model_row_installed_sandbox">Installed in private sandbox (%1$d MB)</string>
+    <string name="model_row_use_offline">Use Offline</string>
+    <string name="model_row_delete_cd">Delete model %1$s</string>
+    <string name="model_row_retry_verify">Re-check &amp; Download</string>
+
+    <!-- DataImporter Formats & Summaries -->
+    <string name="import_fmt_json">CryptoCare Structured JSON</string>
+    <string name="import_fmt_fhir">HL7 FHIR R4 Bundle</string>
+    <string name="import_fmt_hl7">HL7 v2.x</string>
+    <string name="import_fmt_ics">Calendar (.ics)</string>
+    <string name="import_fmt_enc">Encrypted Backup (.enc)</string>
+    <string name="import_fmt_unknown">Unrecognized format</string>
+    <string name="import_empty_file">Empty file.</string>
+    <string name="import_enc_detected">AES-256-GCM encrypted backup detected.</string>
+    <string name="import_ics_count_one">%1$d appointment from .ics calendar</string>
+    <string name="import_ics_count_many">%1$d appointments from .ics calendar</string>
+    <string name="import_unknown_msg">Unrecognized format. Use JSON, FHIR R4, HL7 v2, .ics, or .enc files exported by CryptoCare.</string>
+    <string name="import_no_clinical_data">No clinical data detected.</string>
+    <string name="import_profiles_summary_one">%1$d profile (%2$s) • %3$d allergies, %4$d medications, %5$d vaccines, %6$d appointments</string>
+    <string name="import_profiles_summary_many">%1$d profiles (%2$s) • %3$d allergies, %4$d medications, %5$d vaccines, %6$d appointments</string>
+    <string name="import_default_profile_name">Imported Profile</string>
+    <string name="import_default_holder">Primary Holder</string>
+    <string name="import_default_relative">Family Member</string>
+    <string name="import_default_hl7_name">HL7 Profile %1$d</string>
+    <string name="import_default_allergy_cat">Medication</string>
+
+    <!-- ViewModel Banners & Audit Logs -->
+    <string name="vm_err_wrong_pin">Incorrect PIN. Try again.</string>
+    <string name="vm_err_biometric_decrypt">Unable to decrypt via biometrics. Use your 6-digit PIN.</string>
+    <string name="vm_banner_vault_recovered">Vault recovered with Recovery Key and new PIN set.</string>
+    <string name="vm_err_invalid_recovery">Invalid Recovery Key.</string>
+    <string name="vm_banner_profile_created">%1$s\'s health record created.</string>
+    <string name="vm_banner_appt_recurring">Appointment saved with %1$d recurring occurrences.</string>
+    <string name="vm_banner_appt_saved">Appointment saved to local calendar.</string>
+    <string name="vm_banner_appt_removed">Appointment removed.</string>
+    <string name="vm_banner_privacy_updated">Privacy preferences and consent log updated.</string>
+    <string name="vm_banner_wizard_enabled">Compilation Wizard prompt enabled.</string>
+    <string name="vm_banner_wizard_disabled">Wizard prompt hidden (re-enable in Config &amp; GDPR).</string>
+    <string name="vm_banner_a11y_applied">Accessibility preferences applied.</string>
+    <string name="vm_banner_model_missing">Download or import the local model first to activate it.</string>
+    <string name="vm_banner_model_active">Active offline model: %1$s</string>
+    <string name="vm_banner_download_blocked">Download blocked: %1$s</string>
+    <string name="vm_err_requirements_unmet">requirements not met</string>
+    <string name="vm_banner_model_downloaded">%1$s downloaded and activated for 100%% offline use.</string>
+    <string name="vm_err_download_failed">Download failed: built-in offline engine remains active.</string>
+    <string name="vm_banner_model_imported">Local model \'%1$s\' imported and activated.</string>
+    <string name="vm_err_model_import_failed">Unable to import model file.</string>
+    <string name="vm_banner_model_deleted">Model \'%1$s\' removed from device.</string>
+    <string name="vm_banner_profile_deleted">Profile %1$s permanently deleted.</string>
+    <string name="vm_banner_backup_imported">Encrypted backup imported via %1$s (%2$d profiles).</string>
+    <string name="vm_err_backup_recovery">Unable to decrypt backup: wrong Recovery Key or not associated with this .enc file.</string>
+    <string name="vm_err_backup_password">Backup decryption error: wrong password/key or corrupted file.</string>
+    <string name="vm_banner_vault_restored">Vault restored from .enc backup (%1$d profiles).</string>
+    <string name="vm_err_onboarding_recovery">Wrong Recovery Key or unsupported .enc file.</string>
+    <string name="vm_err_onboarding_password">Wrong password or corrupted .enc file.</string>
+    <string name="vm_err_no_importable_clinical">No importable clinical data found in file.</string>
+    <string name="vm_fallback_active_profile">active profile</string>
+    <string name="vm_banner_clinical_merged">Data (%1$s) merged into %2$s\'s record.</string>
+    <string name="vm_banner_clinical_imported_one">Imported 1 profile from %1$s.</string>
+    <string name="vm_banner_clinical_imported_many">Imported %1$d profiles from %2$s.</string>
+    <string name="vm_err_no_valid_ics">No valid events found in .ics file.</string>
+    <string name="vm_banner_ics_already_present">All appointments in the .ics file were already present.</string>
+    <string name="vm_banner_ics_imported">Imported %1$d appointments from .ics file.</string>
+    <string name="vm_banner_info_added">Information added to health record.</string>
+    <string name="vm_banner_appt_added_assistant">Appointment \'%1$s\' added.</string>
+    <string name="vm_method_recovery_key">Recovery Key</string>
+    <string name="vm_method_password">password</string>
+    <string name="vm_banner_ice_saved">ICE contact \'%1$s\' saved.</string>
+
+    <string name="audit_onboarding_mdr">Accepted EU MDR 2017/745 disclaimer</string>
+    <string name="audit_onboarding_art9">Explicit consent for local encrypted health data processing</string>
+    <string name="audit_onboarding_emergency_on">Anonymized emergency card enabled</string>
+    <string name="audit_onboarding_emergency_off">Emergency mode not enabled</string>
+    <string name="audit_onboarding_llm_on">Local LLM assistant enabled</string>
+    <string name="audit_onboarding_llm_off">Local LLM assistant not enabled</string>
+    <string name="audit_profile_added">Added profile \'%1$s\' (%2$s)</string>
+    <string name="audit_emergency_enabled">Anonymized emergency card enabled.</string>
+    <string name="audit_emergency_revoked">Consent withdrawn: lock screen emergency card immediately deleted.</string>
+    <string name="audit_llm_enabled">Local LLM assistant re-enabled.</string>
+    <string name="audit_llm_revoked">Local LLM assistant disabled due to consent withdrawal.</string>
+    <string name="audit_bio_updated">Local biometric unlock preference updated.</string>
+    <string name="audit_autolock_bg">Immediate Auto-Lock on background</string>
+    <string name="audit_autolock_min">Auto-Lock set to %1$d minutes</string>
+    <string name="audit_llm_selected">Activated 100%% offline local model: %1$s (AI Act Art. 50).</string>
+    <string name="audit_llm_blocked">Download of \'%1$s\' blocked due to unmet system requirements: %2$s</string>
+    <string name="audit_llm_downloaded">Requirements passed and downloaded offline package \'%1$s\' (%2$s).</string>
+    <string name="audit_llm_imported">Imported local model \'%1$s\' (%2$s) for offline inference.</string>
+    <string name="audit_llm_deleted">Removed local model \'%1$s\' from device storage.</string>
+    <string name="audit_profile_deleted">Permanently deleted profile \'%1$s\' (Right to erasure Art. 17 GDPR).</string>
+    <string name="audit_backup_imported">Restored portable encrypted backup (.enc) via %1$s with %2$d profiles.</string>
+    <string name="audit_backup_restored">Vault initialized from .enc backup decrypted via %1$s (%2$d profiles).</string>
+    <string name="audit_clinical_imported">%1$s — %2$s (%3$d source profiles).</string>
+    <string name="audit_clinical_merge">Merged into active profile</string>
+    <string name="audit_clinical_new">Added as new profiles</string>
+    <string name="audit_ics_imported">Imported %1$d new appointments from .ics file into %2$s\'s record.</string>
+    <string name="audit_assistant_default">Assisted entry confirmed by user.</string>
+    <string name="audit_assistant_allergy">Allergy \'%1$s\' (%2$s) added via Assistant.</string>
+    <string name="audit_assistant_med">Medication \'%1$s\' added via Assistant.</string>
+    <string name="audit_assistant_vital">Vital signs recorded via Assistant.</string>
+    <string name="audit_assistant_exemption">Exemption code \'%1$s\' added via Assistant.</string>
+    <string name="audit_assistant_vaccine">Vaccination \'%1$s\' added via Assistant.</string>
+    <string name="audit_assistant_device">Device \'%1$s\' added via Assistant.</string>
+    <string name="audit_assistant_appt">Appointment \'%1$s\' (%2$s) added via Assistant.</string>
+    <string name="audit_assistant_ice">ICE contact \'%1$s\' added via Assistant.</string>
+    <string name="audit_assistant_chronic">Chronic condition \'%1$s\' added via Assistant.</string>
+
+    <!-- Field Validators -->
+    <string name="val_cf_required">Tax Code is required</string>
+    <string name="val_cf_length">Tax Code must be 16 characters (%1$d/16)</string>
+    <string name="val_cf_format">Invalid Tax Code format (16 alphanumeric characters)</string>
+    <string name="val_cf_valid">Tax Code format is valid</string>
+    <string name="val_cf_cin_warn">Valid structure (expected check letter: %1$s — check for typos)</string>
+    <string name="val_team_digits">Enter digits only</string>
+    <string name="val_team_length">TEAM Health Card requires 20 digits (%1$d/20)</string>
+    <string name="val_team_prefix">Italian TEAM cards start with 80380</string>
+    <string name="val_team_valid">Valid TEAM number (20 digits)</string>
+    <string name="val_nre_format">NRE must contain exactly 15 alphanumeric characters (%1$d/15)</string>
+    <string name="val_nre_valid">Valid NRE code</string>
+    <string name="val_cup_format">Invalid CUP code (min. 5 alphanumeric characters, no spaces)</string>
+    <string name="val_exemption_required">Exemption code is required</string>
+    <string name="val_exemption_format">Use 3-6 alphanumeric characters (e.g. E01, 026, 048, C01)</string>
+    <string name="val_phone_required">Phone number is required</string>
+    <string name="val_phone_format">Invalid phone format (e.g. +39 000 0000000)</string>
+    <string name="val_date_required">Select a date</string>
+    <string name="val_date_format">Select a valid date (YYYY-MM-DD)</string>
+    <string name="val_date_month">Invalid month</string>
+    <string name="val_date_day">Invalid day</string>
+    <string name="val_date_calendar">Invalid calendar date</string>
+    <string name="val_int_invalid">%1$s: enter a whole number</string>
+    <string name="val_int_range">%1$s out of plausible range (%2$d–%3$d)</string>
+    <string name="val_double_invalid">%1$s: enter a numeric value</string>
+    <string name="val_double_range">%1$s out of plausible range (%2$s–%3$s)</string>
+    <string name="val_bp_pair">Systolic BP must be greater than Diastolic BP</string>
+
+    <!-- Clinical Presets Arrays -->
+    <string-array name="preset_blood_groups">
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>0+</item>
+        <item>0-</item>
+        <item>Unknown</item>
+    </string-array>
+
+    <string-array name="preset_organ_donation_statuses">
+        <item>Yes - Registered consent (ID / AIDO)</item>
+        <item>Yes - Written declaration / Health Authority</item>
+        <item>No - Expressed refusal</item>
+        <item>Not expressed</item>
+    </string-array>
+
+    <string-array name="preset_allergy_categories">
+        <item>Medication</item>
+        <item>Food</item>
+        <item>Latex</item>
+        <item>Insect sting</item>
+        <item>Pollen / Dust mites</item>
+        <item>Contrast media</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="preset_common_allergens">
+        <item>Penicillin / Amoxicillin</item>
+        <item>NSAIDs (Ibuprofen / Aspirin)</item>
+        <item>Sulfonamides</item>
+        <item>Iodinated contrast media</item>
+        <item>Natural latex</item>
+        <item>Peanuts</item>
+        <item>Tree nuts (Walnuts / Hazelnuts)</item>
+        <item>Shellfish / Fish</item>
+        <item>Milk / Lactose</item>
+        <item>Egg</item>
+        <item>Gluten / Wheat</item>
+        <item>Hymenoptera venom (Bees / Wasps)</item>
+        <item>Nickel</item>
+        <item>Pollen / Grasses</item>
+        <item>Dust mites</item>
+    </string-array>
+
+    <string-array name="preset_allergy_reactions">
+        <item>Anaphylaxis / Anaphylactic shock</item>
+        <item>Glottic edema / Breathing difficulty</item>
+        <item>Generalized urticaria / Angioedema</item>
+        <item>Skin rash / Itching</item>
+        <item>Bronchospasm / Asthma</item>
+        <item>Gastrointestinal symptoms</item>
+    </string-array>
+
+    <string-array name="preset_common_dosages">
+        <item>1 tablet</item>
+        <item>1/2 tablet</item>
+        <item>2 tablets</item>
+        <item>1 sachet</item>
+        <item>2 puffs (inhaler)</item>
+        <item>10 drops</item>
+        <item>1 vial</item>
+        <item>Per INR schedule</item>
+    </string-array>
+
+    <string-array name="preset_common_posologies">
+        <item>08:00 every morning</item>
+        <item>07:00 fasting</item>
+        <item>21:00 every evening</item>
+        <item>Every 12 hours (08:00 - 20:00)</item>
+        <item>Every 8 hours</item>
+        <item>After main meals</item>
+        <item>As needed (PRN)</item>
+    </string-array>
+
+    <string-array name="preset_medical_specialties">
+        <item>General Medicine</item>
+        <item>Pediatrics</item>
+        <item>Cardiology</item>
+        <item>Endocrinology / Diabetology</item>
+        <item>Orthopedics</item>
+        <item>Neurology</item>
+        <item>Pulmonology</item>
+        <item>Ophthalmology</item>
+        <item>ENT (Otolaryngology)</item>
+        <item>Dermatology</item>
+        <item>Gynecology</item>
+        <item>Urology</item>
+        <item>Radiology / Diagnostics</item>
+        <item>Clinical Laboratory</item>
+    </string-array>
+
+    <string-array name="preset_document_types">
+        <item>Blood Test</item>
+        <item>Specialist Visit</item>
+        <item>Imaging (MRI / CT / X-Ray)</item>
+        <item>Ultrasound / Doppler</item>
+        <item>Electrocardiogram (ECG)</item>
+        <item>Discharge Summary</item>
+        <item>Emergency Room</item>
+        <item>Medical Certificate</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="preset_chronic_conditions">
+        <item>Essential hypertension</item>
+        <item>Type 2 diabetes mellitus</item>
+        <item>Bronchial asthma</item>
+        <item>Hypothyroidism</item>
+        <item>Dyslipidemia / Hypercholesterolemia</item>
+        <item>Atrial fibrillation</item>
+        <item>Gastroesophageal reflux (GERD)</item>
+        <item>Osteoporosis</item>
+        <item>COPD</item>
+        <item>Celiac disease</item>
+    </string-array>
+
+    <string-array name="preset_ice_relations">
+        <item>Spouse / Partner</item>
+        <item>Child</item>
+        <item>Mother</item>
+        <item>Father</item>
+        <item>Sibling</item>
+        <item>Trusted Physician</item>
+        <item>Caregiver / Guardian</item>
+    </string-array>
+
+    <string-array name="preset_family_relations">
+        <item>Child</item>
+        <item>Spouse / Partner</item>
+        <item>Mother</item>
+        <item>Father</item>
+        <item>Grandparent</item>
+        <item>Relative / Ward</item>
+    </string-array>
+
+    <string-array name="preset_appointment_titles">
+        <item>Cardiology Checkup + ECG</item>
+        <item>Blood Draw (Routine Lab Panel)</item>
+        <item>Endocrinology / Diabetes Visit</item>
+        <item>Ophthalmology Visit</item>
+        <item>Complete Abdominal Ultrasound</item>
+        <item>Orthopedic Consultation</item>
+        <item>Pediatric Health Checkup</item>
+        <item>Seasonal Vaccination / Booster</item>
+        <item>Dermatology Visit (Mole Check)</item>
+    </string-array>
+
+    <string-array name="preset_device_names">
+        <item>Dual-chamber pacemaker</item>
+        <item>Implantable cardioverter-defibrillator (ICD)</item>
+        <item>Cochlear implant</item>
+        <item>Spinal cord neurostimulator</item>
+        <item>Implantable insulin pump</item>
+        <item>Drug-eluting coronary stent</item>
+        <item>Mechanical heart valve</item>
+        <item>Titanium hip / knee prosthesis</item>
+        <item>Orthopedic plates / screws</item>
+    </string-array>
+
+    <string-array name="preset_exemption_descriptions">
+        <item>Age &lt; 6 or &gt; 65 years with household income &lt; €36,151.98</item>
+        <item>Unemployed &amp; dependents (income below threshold)</item>
+        <item>Social allowance / pension holder</item>
+        <item>Minimum pension holder &gt; 60 years</item>
+        <item>Diabetes mellitus</item>
+        <item>Essential hypertension with organ damage</item>
+        <item>Essential hypertension without organ damage</item>
+        <item>Bronchial asthma</item>
+        <item>Oncology / neoplastic conditions</item>
+        <item>Inflammatory bowel disease (Crohn\'s / UC)</item>
+        <item>100% civil disability with allowance</item>
+    </string-array>
+
+    <string-array name="preset_vaccine_names">
+        <item>Hexavalent (DTaP-IPV-HBV-Hib)</item>
+        <item>MMRV (Measles-Mumps-Rubella-Varicella)</item>
+        <item>Tetanus - Diphtheria - Pertussis (Tdap)</item>
+        <item>Meningococcal B</item>
+        <item>Pneumococcal (PCV20)</item>
+        <item>Seasonal Influenza</item>
+        <item>COVID-19 mRNA</item>
+        <item>Herpes Zoster (Shingles)</item>
+        <item>Human Papillomavirus (HPV)</item>
+        <item>Hepatitis B (HBV)</item>
+    </string-array>
+
+    <string-array name="preset_drug_active_ingredients">
+        <item>Paracetamol</item>
+        <item>Acetylsalicylic acid</item>
+        <item>Ramipril</item>
+        <item>Levothyroxine</item>
+        <item>Metformin</item>
+        <item>Apixaban</item>
+        <item>Warfarin</item>
+        <item>Atorvastatin</item>
+        <item>Pantoprazole</item>
+        <item>Furosemide</item>
+        <item>Salbutamol</item>
+        <item>Insulin glargine</item>
+    </string-array>
+
+    <string-array name="preset_drug_dosages">
+        <item>1 tablet</item>
+        <item>1 tablet</item>
+        <item>1 tablet</item>
+        <item>1 tablet</item>
+        <item>1 tablet</item>
+        <item>1 tablet</item>
+        <item>Per INR schedule</item>
+        <item>1 tablet</item>
+        <item>1 tablet</item>
+        <item>1 tablet</item>
+        <item>2 puffs</item>
+        <item>Prescribed IU</item>
+    </string-array>
+
+    <string-array name="preset_drug_schedules">
+        <item>As needed (max 3/day)</item>
+        <item>12:30 after lunch</item>
+        <item>08:00 every morning</item>
+        <item>07:00 fasting</item>
+        <item>With meals</item>
+        <item>08:00 and 20:00</item>
+        <item>18:00 every evening</item>
+        <item>21:00 every evening</item>
+        <item>07:30 before breakfast</item>
+        <item>08:00 every morning</item>
+        <item>As needed for bronchospasm</item>
+        <item>22:00 every evening</item>
+    </string-array>
+
+    <!-- Medical Glossary UI & Categories -->
+    <string name="glossary_cat_all">All</string>
+    <string name="glossary_cat_ssn_docs">SSN &amp; Documents</string>
+    <string name="glossary_cat_lab_exams">Labs &amp; Imaging</string>
+    <string name="glossary_cat_clinical_signs">Clinical Signs</string>
+    <string name="glossary_cat_medications">Drugs &amp; Therapies</string>
+    <string name="glossary_cat_emergency">Emergency</string>
+    <string name="glossary_explain_term_cd">Explain term %1$s</string>
+    <string name="glossary_plain_words_label">In simple words</string>
+    <string name="glossary_where_why_label">What it is for / Where to find it</string>
+    <string name="glossary_example_fmt">Example: %1$s</string>
+    <string name="glossary_dialog_title">Clinical Glossary (%1$d)</string>
+    <string name="glossary_close_cd">Close glossary</string>
+    <string name="glossary_dialog_subtitle">Tap a term to read plain explanations, clinical relevance, and examples.</string>
+    <string name="glossary_search_placeholder">Search term or acronym (e.g. HbA1c, eGFR, INR)...</string>
+
+    <!-- Medical Glossary Entries -->
+    <string name="gloss_mmg_pls_title">MMG / PLS (General Practitioner or Pediatrician)</string>
+    <string name="gloss_mmg_pls_summary">MMG refers to your General Practitioner (family doctor for adults). PLS refers to the Free-Choice Pediatrician (for children up to 14–16 years old).</string>
+    <string name="gloss_mmg_pls_why">Keeping clinic hours and phone number handy makes requesting prescriptions, referrals, and certificates effortless.</string>
+    <string name="gloss_mmg_pls_example">Dr. Elena Conti (GP) — Mon-Fri 09:00-12:30</string>
+
+    <string name="gloss_team_title">European Health Insurance Card (TEAM)</string>
+    <string name="gloss_team_summary">TEAM is the European Health Insurance Card (Tessera Sanitaria), the blue chip card issued for public healthcare coverage.</string>
+    <string name="gloss_team_why">The 20-digit identification number (starting with 80380) and expiration date are printed on the back of the card.</string>
+    <string name="gloss_team_example">80380000000000000000 (20 digits, exp. YYYY-MM-DD)</string>
+
+    <string name="gloss_esenzione_title">Copay Exemption Code (Esenzione)</string>
+    <string name="gloss_esenzione_summary">An alphanumeric code assigned by your health authority granting full or partial exemption from public copayments for visits, tests, and medications.</string>
+    <string name="gloss_esenzione_why">It may apply based on age/income (E01-E04), chronic conditions (013 diabetes, 026 hypertension, 048 oncology), or disability (C01).</string>
+    <string name="gloss_esenzione_example">Code 026 (Hypertension) or E01 (&gt;65 yrs)</string>
+
+    <string name="gloss_cup_title">CUP Booking Code</string>
+    <string name="gloss_cup_summary">CUP (Central Booking System) is the regional public service used to schedule specialist visits and diagnostic tests under national healthcare.</string>
+    <string name="gloss_cup_why">The booking code identifies your appointment on receipts issued by pharmacies, health counters, or regional portals.</string>
+    <string name="gloss_cup_example">DEMO-CUP-000001</string>
+
+    <string name="gloss_nre_title">NRE (Electronic Prescription Number)</string>
+    <string name="gloss_nre_summary">The 15-character code of a dematerialized digital medical prescription issued by your doctor instead of paper slips.</string>
+    <string name="gloss_nre_why">Found at the top right of the prescription printout or in your doctor\'s PDF/SMS beneath the barcodes.</string>
+    <string name="gloss_nre_example">0000A0000000000 (15 characters)</string>
+
+    <string name="gloss_impegnativa_title">Referral Priority Classes (U, B, D, P)</string>
+    <string name="gloss_impegnativa_summary">Indicate how urgently a visit must take place: U (Urgent, within 72h), B (Short, within 10 days), D (Deferrable, within 30–60 days), P (Scheduled, within 120 days).</string>
+    <string name="gloss_impegnativa_why">Checked by the doctor on electronic referrals to set maximum waiting times in public booking.</string>
+    <string name="gloss_impegnativa_example">Class B = visit guaranteed within 10 days</string>
+
+    <string name="gloss_fse_title">FSE 2.0 (Electronic Health Record)</string>
+    <string name="gloss_fse_summary">The regional public digital archive collecting lab reports, prescriptions, vaccinations, and hospital discharge letters.</string>
+    <string name="gloss_fse_why">Accessed online via digital ID (SPID/CIE); CryptoCare does not replace it, but provides an always-available offline encrypted vault.</string>
+    <string name="gloss_fse_example">Regional Health Portal access via SPID/CIE</string>
+
+    <string name="gloss_dimissione_title">Hospital Discharge Summary</string>
+    <string name="gloss_dimissione_summary">Document issued after hospital admission or ER stay detailing diagnosis, tests performed, home therapy, and follow-up plan.</string>
+    <string name="gloss_dimissione_why">Should always be shared with your primary doctor and brought to subsequent specialist appointments.</string>
+    <string name="gloss_dimissione_example">Discharge therapy + cardiology follow-up in 30 days</string>
+
+    <string name="gloss_dat_title">DAT (Advance Healthcare Directives)</string>
+    <string name="gloss_dat_summary">Also known as a living will, advance directives express an adult\'s wishes regarding medical treatments they accept or refuse in advance.</string>
+    <string name="gloss_dat_why">Can be deposited with your local municipality or notary and noted here as a reference.</string>
+    <string name="gloss_dat_example">Advance directives filed at Municipality</string>
+
+    <string name="gloss_hl7_title">HL7 FHIR R4 &amp; HL7 v2 Export</string>
+    <string name="gloss_hl7_summary">International healthcare interoperability standards used by hospitals, labs, and EHR systems to exchange clinical records.</string>
+    <string name="gloss_hl7_why">Guarantees GDPR Art. 20 data portability in structured machine-readable clinical formats.</string>
+    <string name="gloss_hl7_example">FHIR R4 Bundle (Patient, AllergyIntolerance, Appointment)</string>
+
+    <string name="gloss_emocromo_title">Complete Blood Count (CBC: RBC, WBC, Hb, PLT)</string>
+    <string name="gloss_emocromo_summary">Core blood panel measuring red blood cells (RBC), hemoglobin (Hb, oxygen transport), white blood cells (WBC, immunity), and platelets (PLT, clotting).</string>
+    <string name="gloss_emocromo_why">Most common blood test to detect anemia, infections, or platelet abnormalities.</string>
+    <string name="gloss_emocromo_example">Hb 14.2 g/dL • WBC 6,500/mm³ • PLT 240,000/mm³</string>
+
+    <string name="gloss_hba1c_title">Glycated Hemoglobin (HbA1c)</string>
+    <string name="gloss_hba1c_summary">Reflects average blood sugar levels over the past 2–3 months in % or mmol/mol, unlike a single morning fasting glucose check.</string>
+    <string name="gloss_hba1c_why">Primary benchmark used by physicians and endocrinologists to assess medium-term diabetes control.</string>
+    <string name="gloss_hba1c_example">HbA1c 5.6% (38 mmol/mol)</string>
+
+    <string name="gloss_colesterolo_title">Lipid Panel (LDL, HDL, Triglycerides)</string>
+    <string name="gloss_colesterolo_summary">LDL is \'bad\' cholesterol that can build up in arteries; HDL is \'good\' cholesterol that clears it; triglycerides are blood fats linked to diet and sugar intake.</string>
+    <string name="gloss_colesterolo_why">Used by clinicians to assess and prevent cardiovascular risk.</string>
+    <string name="gloss_colesterolo_example">Total cholesterol 185 • LDL 98 • HDL 58 mg/dL</string>
+
+    <string name="gloss_creatinina_title">Creatinine &amp; eGFR (Kidney Function)</string>
+    <string name="gloss_creatinina_summary">Creatinine is a waste product filtered by the kidneys. eGFR (estimated glomerular filtration rate) estimates overall kidney function.</string>
+    <string name="gloss_creatinina_why">Frequently required before CT/MRI contrast scans and for dosing many medications safely.</string>
+    <string name="gloss_creatinina_example">Creatinine 0.9 mg/dL • eGFR &gt; 90 mL/min</string>
+
+    <string name="gloss_transaminasi_title">Transaminases (AST/GOT, ALT/GPT) &amp; GGT</string>
+    <string name="gloss_transaminasi_summary">Liver enzymes whose elevation in blood may indicate hepatic strain, fatty liver, medication effects, or inflammation.</string>
+    <string name="gloss_transaminasi_why">Useful in routine checkups or during long-term drug therapies.</string>
+    <string name="gloss_transaminasi_example">AST 22 U/L • ALT 24 U/L</string>
+
+    <string name="gloss_tsh_title">TSH, FT3 &amp; FT4 (Thyroid Panel)</string>
+    <string name="gloss_tsh_summary">TSH is the pituitary hormone regulating the thyroid; FT3 and FT4 are free circulating thyroid hormones.</string>
+    <string name="gloss_tsh_why">High TSH suggests hypothyroidism (underactive thyroid), while low TSH suggests hyperthyroidism.</string>
+    <string name="gloss_tsh_example">TSH 2.1 mIU/L (within normal range)</string>
+
+    <string name="gloss_pcr_title">CRP (C-Reactive Protein) &amp; ESR</string>
+    <string name="gloss_pcr_summary">General blood markers of inflammation or infection. CRP rises and falls faster than ESR.</string>
+    <string name="gloss_pcr_why">Helps doctors check for acute or chronic inflammatory activity alongside clinical symptoms.</string>
+    <string name="gloss_pcr_example">CRP &lt; 0.5 mg/dL</string>
+
+    <string name="gloss_inr_title">PT / INR &amp; aPTT (Coagulation)</string>
+    <string name="gloss_inr_summary">Measure how quickly blood clots. INR is crucial for patients taking vitamin K antagonists such as Warfarin (Coumadin).</string>
+    <string name="gloss_inr_why">Needed before dental/surgical procedures or to adjust anticoagulation therapy.</string>
+    <string name="gloss_inr_example">INR 1.0 (normal off therapy) or 2.0-3.0 (on Warfarin)</string>
+
+    <string name="gloss_ferritina_title">Serum Iron &amp; Ferritin (Iron Stores)</string>
+    <string name="gloss_ferritina_summary">Serum iron reflects circulating iron at draw time; ferritin measures stored iron reserves in the body.</string>
+    <string name="gloss_ferritina_why">Low ferritin is the earliest sign of iron deficiency even before hemoglobin drops.</string>
+    <string name="gloss_ferritina_example">Ferritin 65 ng/mL</string>
+
+    <string name="gloss_ecg_title">ECG (Electrocardiogram) &amp; Holter</string>
+    <string name="gloss_ecg_summary">ECG records the heart\'s electrical activity in seconds. Cardiac or blood pressure Holter monitors continuously for 24–48 hours.</string>
+    <string name="gloss_ecg_why">Detects arrhythmias, ischemia, or blood pressure fluctuations during daily activities.</string>
+    <string name="gloss_ecg_example">Regular sinus rhythm at 68 bpm</string>
+
+    <string name="gloss_ecocardio_title">Echocardiogram &amp; Color Doppler</string>
+    <string name="gloss_ecocardio_summary">Radiation-free ultrasound exam visualizing heart valves, pumping strength (EF%), or blood flow through arteries and veins.</string>
+    <string name="gloss_ecocardio_why">Checks mechanical cardiac function, carotid arteries, or leg veins.</string>
+    <string name="gloss_ecocardio_example">Ejection fraction (EF) 60% • Competent valves</string>
+
+    <string name="gloss_tac_title">CT Scan &amp; Contrast Media</string>
+    <string name="gloss_tac_summary">Computed Tomography (CT) uses X-rays for detailed cross-sectional imaging, sometimes with intravenous iodinated contrast dye.</string>
+    <string name="gloss_tac_why">Before contrast CT, doctors check creatinine/eGFR, iodine allergies, and medications such as Metformin.</string>
+    <string name="gloss_tac_example">Chest CT with contrast (requires fasting and recent creatinine)</string>
+
+    <string name="gloss_rmn_title">MRI (Magnetic Resonance Imaging)</string>
+    <string name="gloss_rmn_summary">High-definition imaging using strong magnetic fields and radio waves (no X-rays).</string>
+    <string name="gloss_rmn_why">Contraindicated or requires special protocols with non-MRI-conditional pacemakers, metallic fragments, or electronic implants.</string>
+    <string name="gloss_rmn_example">Right knee MRI without contrast</string>
+
+    <string name="gloss_spirometria_title">Spirometry &amp; Lung Function Tests</string>
+    <string name="gloss_spirometria_summary">Breathing test measuring how much air enters and leaves the lungs and how fast (e.g. FEV1, FVC).</string>
+    <string name="gloss_spirometria_why">Used to diagnose and monitor bronchial asthma or COPD.</string>
+    <string name="gloss_spirometria_example">Simple spirometry with no airway obstruction</string>
+
+    <string name="gloss_pa_title">Blood Pressure (Systolic / Diastolic) &amp; HR</string>
+    <string name="gloss_pa_summary">Systolic is pressure when the heart contracts; Diastolic is pressure when it relaxes. HR is Heart Rate in beats per minute.</string>
+    <string name="gloss_pa_why">Typical resting adult values are around 120/80 mmHg and 60–100 bpm.</string>
+    <string name="gloss_pa_example">124/79 mmHg • HR 68 bpm</string>
+
+    <string name="gloss_glicemia_title">Blood Glucose (mg/dL)</string>
+    <string name="gloss_glicemia_summary">Measures the concentration of glucose (sugar) in blood in milligrams per deciliter.</string>
+    <string name="gloss_glicemia_why">Normal fasting values are generally 70–99 mg/dL. Values below 70 indicate hypoglycemia.</string>
+    <string name="gloss_glicemia_example">91 mg/dL fasting</string>
+
+    <string name="gloss_spo2_title">Oxygen Saturation (SpO2) &amp; BMI</string>
+    <string name="gloss_spo2_summary">SpO2 shows blood oxygen percentage (normal: 95%–100%). BMI is Body Mass Index (weight in kg divided by height in meters squared).</string>
+    <string name="gloss_spo2_why">Resting SpO2 below 94% warrants medical evaluation.</string>
+    <string name="gloss_spo2_example">SpO2 98% • BMI 23.9</string>
+
+    <string name="gloss_gruppo_rh_title">Blood Group &amp; Rh Factor</string>
+    <string name="gloss_gruppo_rh_summary">Indicates blood type compatibility (A, B, AB, O) and Rh factor (positive + or negative -).</string>
+    <string name="gloss_gruppo_rh_why">Essential before blood transfusions, surgeries, or during pregnancy.</string>
+    <string name="gloss_gruppo_rh_example">A+, 0-, AB+</string>
+
+    <string name="gloss_ipertensione_title">Hypertension &amp; Hypotension</string>
+    <string name="gloss_ipertensione_summary">Hypertension means persistently elevated blood pressure (e.g. &gt;= 140/90 mmHg at rest). Hypotension means low blood pressure, which may cause dizziness.</string>
+    <string name="gloss_ipertensione_why">Keeping a blood pressure log helps your doctor evaluate treatment effectiveness.</string>
+    <string name="gloss_ipertensione_example">Exemption 026 for essential arterial hypertension</string>
+
+    <string name="gloss_tachicardia_title">Tachycardia, Bradycardia &amp; Arrhythmia</string>
+    <string name="gloss_tachicardia_summary">Tachycardia = fast resting heart rate (&gt;100 bpm); Bradycardia = slow rate (&lt;60 bpm); Arrhythmia = irregular heartbeat (e.g. Atrial Fibrillation).</string>
+    <string name="gloss_tachicardia_why">Noting palpitation episodes helps correlate symptoms with ECGs or cardiology visits.</string>
+    <string name="gloss_tachicardia_example">Resting tachycardia episode (HR 118 bpm)</string>
+
+    <string name="gloss_edema_title">Edema &amp; Dyspnea</string>
+    <string name="gloss_edema_summary">Edema is fluid swelling (often ankles or eyelids). Dyspnea means shortness of breath or breathing difficulty.</string>
+    <string name="gloss_edema_why">Important symptoms to report promptly if sudden or worsening.</string>
+    <string name="gloss_edema_example">Mild evening ankle edema</string>
+
+    <string name="gloss_anamnesi_title">Medical History (Active, Past &amp; Family)</string>
+    <string name="gloss_anamnesi_summary">A person\'s full clinical background: current conditions, past surgeries, and hereditary conditions in parents or siblings.</string>
+    <string name="gloss_anamnesi_why">Typically the first set of questions asked at any new specialist consultation.</string>
+    <string name="gloss_anamnesi_example">Appendectomy 2012 • Family history of diabetes</string>
+
+    <string name="gloss_principio_title">Active Ingredient &amp; Generic Drug</string>
+    <string name="gloss_principio_summary">The active ingredient is the chemical molecule producing the therapeutic effect (e.g. Ramipril), identical across brand-name and generic drugs.</string>
+    <string name="gloss_principio_why">Knowing it prevents accidental double-dosing of identical drugs under different brand names.</string>
+    <string name="gloss_principio_example">Brand and generic Ramipril contain the same active ingredient</string>
+
+    <string name="gloss_posologia_title">Dosage Schedule &amp; PRN (\'As Needed\')</string>
+    <string name="gloss_posologia_summary">Posology specifies dose, frequency, and timing. PRN means taking the medication only when needed within the maximum daily dose.</string>
+    <string name="gloss_posologia_why">Following schedules accurately ensures efficacy and prevents accidental overdose.</string>
+    <string name="gloss_posologia_example">1 tab 5 mg at 08:00 • Paracetamol 1000 mg PRN max 3/day</string>
+
+    <string name="gloss_anticoagulante_title">Anticoagulants (VKA / DOAC) &amp; Antiplatelets</string>
+    <string name="gloss_anticoagulante_summary">Blood thinners preventing clots and strokes. VKAs (e.g. Warfarin) require INR checks; DOACs (e.g. Apixaban, Rivaroxaban) use fixed doses.</string>
+    <string name="gloss_anticoagulante_why">Critical medications that must always be disclosed before dental extractions, invasive tests, or trauma.</string>
+    <string name="gloss_anticoagulante_example">Eliquis 5 mg (Apixaban) [CRITICAL]</string>
+
+    <string name="gloss_fans_title">NSAIDs (Non-Steroidal Anti-Inflammatory Drugs)</string>
+    <string name="gloss_fans_summary">Common pain relievers and anti-inflammatories such as Ibuprofen, Ketoprofen, Diclofenac, or Naproxen.</string>
+    <string name="gloss_fans_why">Frequent use can irritate the stomach or interact with blood pressure drugs, anticoagulants, and kidneys.</string>
+    <string name="gloss_fans_example">Ibuprofen 400 mg after meals</string>
+
+    <string name="gloss_corticosteroidi_title">Corticosteroids</string>
+    <string name="gloss_corticosteroidi_summary">Potent anti-inflammatory and immunosuppressive drugs (e.g. Prednisone, Betamethasone) for severe allergies, asthma, or autoimmune conditions.</string>
+    <string name="gloss_corticosteroidi_why">Long-term courses must never be stopped abruptly without medical tapering instructions.</string>
+    <string name="gloss_corticosteroidi_example">Prednisone 25 mg tapered per doctor schedule</string>
+
+    <string name="gloss_effetti_title">Adverse Effect vs Drug Allergy</string>
+    <string name="gloss_effetti_summary">An adverse effect (e.g. nausea, drowsiness) is a known non-allergic reaction; a drug allergy involves the immune system (hives, swelling, anaphylaxis).</string>
+    <string name="gloss_effetti_why">Distinguishing them helps doctors pick safe treatments without needlessly excluding helpful drugs.</string>
+    <string name="gloss_effetti_example">Ibuprofen -&gt; gastritis (adverse effect) vs Penicillin -&gt; edema (allergy)</string>
+
+    <string name="gloss_anafilassi_title">Critical Allergy / Anaphylaxis</string>
+    <string name="gloss_anafilassi_summary">Anaphylaxis is a severe, rapid allergic reaction that can cause airway swelling or sudden blood pressure drop.</string>
+    <string name="gloss_anafilassi_why">Marking critical allergies helps responders avoid dangerous medications or administer epinephrine immediately.</string>
+    <string name="gloss_anafilassi_example">Penicillin -&gt; Glottic edema; Peanuts -&gt; Epinephrine</string>
+
+    <string name="gloss_alert_rmn_title">Implanted Devices &amp; MRI Alert</string>
+    <string name="gloss_alert_rmn_summary">Indicates prostheses, pacemakers, ICDs, stents, or cochlear implants that may interact with MRI magnetic fields.</string>
+    <string name="gloss_alert_rmn_why">Immediately warns emergency responders to verify MRI compatibility before scanning.</string>
+    <string name="gloss_alert_rmn_example">Dual-chamber pacemaker [MRI ALERT]</string>
+
+    <string name="gloss_ice_title">ICE Contacts (In Case of Emergency)</string>
+    <string name="gloss_ice_summary">ICE is the international standard identifying phone numbers of people to contact immediately during a medical emergency.</string>
+    <string name="gloss_ice_why">In CryptoCare Emergency Mode they appear anonymized (\'ICE Contact 1\') to protect family privacy.</string>
+    <string name="gloss_ice_example">ICE Contact 1: 000-DEMO-0002</string>
+
+    <string name="gloss_nue112_title">112 Emergency &amp; Non-Urgent Medical Care</string>
+    <string name="gloss_nue112_summary">112 is the European Single Emergency Number routing to medical EMS (118), fire, and police. For non-urgent medical advice, 116117 connects to on-call primary care.</string>
+    <string name="gloss_nue112_why">CryptoCare is strictly an archive: in any acute medical emergency always call 112 immediately.</string>
+    <string name="gloss_nue112_example">112 Emergencies • 116117 On-call Doctor</string>
+</resources>
